@@ -1,19 +1,42 @@
 ---
 name: paperarc-argument
-description: "Assess research novelty, formulate scientific questions, align contributions with evidence, and review manuscripts from a critical scholarly perspective."
+description: Develop a precise research question, evaluate novelty, connect contributions with evidence, and review a manuscript's scientific argument.
 ---
 
-# Argument: Scientific contribution
+# Scientific argument
 
-- Identify the precise task, object, motivation, closest existing approach, its limiting assumption, the unresolved question and the proposed advance. Identify the scientific finding or methodological advance contributed by the application.
-- For each claimed contribution, identify the specific gap, new mechanism or result, strongest supporting evidence and where it appears. Compare against the logically closest prior work; look for earlier results that could subsume the claim.
-- Classify contributions by type: method, theory, data or benchmark, empirical finding, and implementation. Present the key discovery in the main paper.
-- Organize the story as task → existing knowledge → exact limitation → question → advance → evidence → scientific meaning. Prune tangential sections and restructure only when asked or when the argument requires it.
-- Identify the most consequential reviewer objection: missing assumptions, confounded comparisons, untested mechanism, unsupported generalization or a known result presented as novel. Explain the page/section and impact; propose the smallest scientifically meaningful repair. In review-only mode, don't edit the source.
-- For proof-driven claims, use paperarc-proof; for empirical claims, use paperarc-evidence. For prose, use paperarc-narrative.
+Read the manuscript and its strongest evidence. Identify the research object, task, closest methods, unresolved question, proposed advance and resulting scientific insight. Make the paper's main contribution apparent from the title, abstract and introduction.
 
-Read [the detailed guide](references/guide.md) for claim/evidence mapping, concrete novelty tests and reviewer reasoning.
+## Research framing
 
-## How to choose the paper's strongest story
-Compare the closest one to three works using five concrete dimensions: task, available information, assumption, mechanism, and established result. Then determine the smallest genuine difference. If a known theorem subsumes the result, identify the extra condition that creates a new result, or describe it accurately as a specialization. If a model combines familiar components, identify the failure that the combination corrects and the controlled comparison showing why. If the novelty is a dataset or evaluation, identify what previously could not be measured and the new observation made possible.
-Select the strongest result that directly answers the main question. Organize remaining evidence around that result. Present the strongest supported finding alongside material evidence that changes its interpretation. Keep the abstract centered on the research contribution. Example: if two methods have similar average accuracy but differ in how they respond to a changed condition, the scientific question may concern sensitivity to that condition.
+1. Compare one to three closest works by task, information, assumptions, objective, mechanism, guarantee and evaluation. Identify the exact advance in the current manuscript.
+2. Formulate the research question as a testable comparison or mathematical proposition. Identify the finding that would answer it.
+3. Build the story: research problem → established knowledge → unresolved question → contribution → evidence → significance.
+4. Select the appropriate contribution type: theoretical result, method, benchmark, scientific finding or application insight. Describe the property contributed by an implementation and its supporting results.
+5. Align each contribution with a theorem, figure, table or experiment. Present the decisive evidence early.
+
+## Review and refinement
+
+Explain each substantive concern using its location, concrete evidence, impact on the argument and a practical revision. Prioritize issues that affect a conclusion. For an empirical claim, call paperarc-evidence; for a formal claim, call paperarc-proof; for writing, call paperarc-narrative.
+
+Use these questions:
+
+| Contribution type | Central question |
+| --- | --- |
+| Theory | Which new property follows, and under which mathematical assumptions? |
+| Method | Which mechanism produces the measured advance? |
+| Data or benchmark | Which phenomenon or ability becomes measurable? |
+| Empirical finding | Which observation changes the existing understanding? |
+| Application | What new scientific or engineering insight follows from the setting? |
+
+If a prior theorem directly implies the result, state the mapping and identify the actual extension. For a mechanism paper, isolate its effect through a matched ablation. For multiple experiments, choose those that illuminate the same question.
+
+## Example
+
+An ablation preserves overall accuracy and reduces large errors on difficult samples. Define the difficult subset and the error criterion, then frame the result as a change in failure behavior supported by that comparison.
+
+## Working template
+
+Task | Closest work | Unresolved question | Contribution | Evidence location | Interpretation
+
+Deliver a contribution-oriented argument or prioritized scholarly review, as requested.
