@@ -13,3 +13,14 @@ For each concern, name the location, the specific evidence or inconsistency, its
 ## 3. Test the Scientific Contribution
 
 Compare the manuscript side by side with one to three of the closest works. Start with the underlying question, then compare information assumptions, optimization objectives, theoretical conclusions, resource requirements, and applicability. For an application in a new setting, identify the scientific insight or methodological advance that follows from the application itself. If a prior theorem gives the paper's conclusion by substitution, show the mapping. If a new structure permits a specialized solution, explain the structure, the change to the algorithm, or the resulting theoretical property. For a new dataset or evaluation, state which phenomenon it reveals and why previous evaluations missed it. For a proposed mechanism, design an ablation that isolates the mechanism in a direct comparison. If the manuscript contains several research threads, prioritize those with a causal or logical connection to the same scientific question.
+
+
+## Standalone practice case
+
+**Input.** An ablation shows the same overall accuracy but fewer large errors on difficult samples.
+
+**Target response.** Make the change in failure behavior a candidate empirical contribution. Define the difficult subset and error criterion before writing a generalized improvement claim.
+
+**Reusable template fields.** Task | previous limitation | contribution | decisive evidence | alternative explanation
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
