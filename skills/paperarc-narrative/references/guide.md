@@ -99,3 +99,14 @@ These examples illustrate sentence structure. Draw manuscript facts from the stu
 
 ## 17. Sentence structure and punctuation
 State the research object, action and finding directly. When a sentence has several concessions or contrasts, express the central point in a complete sentence and give the supporting evidence in the next. Organize clauses with commas, full stops, colons and parentheses. Keep technical hyphens, mathematical minus signs and notation. Replace exaggerated adjectives and repeated summaries with mechanisms, experimental conditions, statistics or findings. Use verbs consistent with the evidence and preserve the paper's terminology and citations.
+
+
+## Standalone practice case
+
+**Input.** A long abstract spends its first half explaining broad AI trends and leaves the main estimate until the last sentence.
+
+**Target response.** Open on the specific research object, then the closest limitation. Introduce the new mechanism and place the strongest supported result near the conclusion of the abstract.
+
+**Reusable template fields.** Context | gap | method | main finding | scientific meaning
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
