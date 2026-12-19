@@ -32,3 +32,15 @@ The PaperArc-specific skill instructions, detailed guides, installer, citation-k
 The local installer, citation-key reader, and paired-effect helper use the Python standard library. The interval-plot helper requires [Matplotlib](https://matplotlib.org/). The GitHub CLI provides an optional installation route. GitHub Actions runs the repository tests using its checkout and Python setup actions.
 
 PaperArc's package license is provided in [LICENSE](LICENSE). Each referenced project retains its own copyright and licensing terms; the upstream license links above identify the terms of those resources.
+
+## Case-library and benchmark design references
+
+| Resource | Role in the expanded PaperArc library |
+|---|---|
+| [FeijiangHan/Top-Conference-Best-Papers](https://github.com/FeijiangHan/Top-Conference-Best-Papers) | Discovery index for award-winning papers; the PaperArc catalog records independently checked conference announcements and original publications |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Design reference for structured research workflows, examples, evaluation cases, and an explicit distinction between tooling tests and model evaluation |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | Reference for Codex-native research workflow organization |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | Reference for task-oriented writing and scientific visualization examples |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Reference for lightweight Markdown workflow design and reproducible research iterations |
+
+The worked cases, templates, benchmark questions, reference answers and scoring code in this expansion are independently authored. The award case library links to publications and official conference announcements. It does not redistribute paper text, figures, external skill folders, or code. None of the referenced projects is a required runtime dependency.

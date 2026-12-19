@@ -14,7 +14,8 @@
   <a href="README.zh-CN.md">中文</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#skill-index">Skill index</a> ·
-  <a href="#example-prompts">Examples</a>
+  <a href="#example-prompts">Examples</a> ·
+  <a href="#paperarc-benchmark">Benchmark</a>
 </p>
 
 **PaperArc is an open-source research toolkit for AI coding and writing agents, covering the scientific argument, evidence, manuscript, figures, and submission materials.** It connects nine composable Agent Skills into a single workflow. Each specialist can also be called directly for an individual research task, from a mathematical proof to a figure or a bibliography.
@@ -121,7 +122,26 @@ Start with the coordinator for a multi-stage task, or name a specialist for a fo
 | Fix the supplement | Use `$paperarc-discovery` to update only the supplement's bibliography according to the venue's actual reference convention. |
 | Prepare a revision | Use `$paperarc-submit` to address the reviewer comments and reconcile the revised manuscript, supplement, and response letter. |
 
-More: [coordinator examples](skills/paperarc/references/examples.md).
+## Learning from published work
+
+The expanded reference collection moves beyond general prompts:
+
+| Resource | Contents |
+| --- | --- |
+| [Award-paper study library](skills/paperarc/references/award-cases.md) | 37 conference-awarded papers from 2022–2026 across ICLR, NeurIPS, ICML, ACL, EMNLP, NAACL, and AAAI; each entry includes its recognition, source, methodological focus, and a transfer question. |
+| [Research templates](skills/paperarc/references/templates.md) | 20 fillable templates covering research framing, proof, experimental design, manuscript sections, figures, reviewer responses and final files. |
+| [Worked research cases](skills/paperarc/references/examples.md) | 18 concrete, independently authored synthetic cases with prompts and worked outcomes, two per skill, plus eight specialist practice cases in the individual guides. |
+
+## PaperArc benchmark
+
+The [benchmark suite](benchmarks/README.md) contains 36 structured research tasks (four per skill) with 91 independently checkable answer fields. It includes an offline evaluator, answer keys, per-skill breakdown, and a separate human artifact-quality rubric.
+
+```bash
+python benchmarks/evaluate.py --self-check
+python benchmarks/evaluate.py --predictions predictions.jsonl --output evaluation.json
+```
+
+The evaluator reference fixture passes all 36 tasks and an empty fixture passes none. These are tooling checks, not live-model performance scores. To evaluate a model or compare skill configurations, provide the tasks without the reference answers, use matched settings, and run the scorer on the resulting predictions.
 
 ## Runnable helpers
 
@@ -145,6 +165,7 @@ PaperArc/
 ├── tests/               # Installer and helper tests
 ├── docs/                # Design and workflow notes
 ├── examples/            # Synthetic helper inputs
+├── benchmarks/          # Research tasks, reference answers and scorer
 ├── .github/workflows/   # Continuous integration
 ├── README.md
 ├── README.zh-CN.md

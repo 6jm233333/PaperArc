@@ -14,7 +14,8 @@
   <a href="README.md">English</a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#技能导航">技能导航</a> ·
-  <a href="#使用示例">使用示例</a>
+  <a href="#使用示例">使用示例</a> ·
+  <a href="#paperarc-benchmark">Benchmark</a>
 </p>
 
 **PaperArc 是一套面向 AI 智能体的开源科研技能库，覆盖从科学问题、理论与实验到论文写作、科研绘图和投稿的完整过程。**
@@ -123,7 +124,24 @@ gh skill install . --from-local --all --agent codex --scope project
 | 修改附录 | 使用 `$paperarc-discovery` 仅修订补充材料参考文献，遵循目标刊会实际引用格式。 |
 | 整理返修 | 使用 `$paperarc-submit` 逐条处理审稿意见，同步核对修改稿、补充材料和返修信。 |
 
-更多示例：[总入口使用示例](skills/paperarc/references/examples.md)。
+## 科研案例与模板库
+
+| 资源 | 内容 |
+| --- | --- |
+| [顶会获奖论文案例库](skills/paperarc/references/award-cases.md) | 37 篇 2022–2026 年 ICLR、NeurIPS、ICML、ACL、EMNLP、NAACL、AAAI 获奖论文，逐篇给出获奖类别、出处、研究方法及可迁移的科研经验。 |
+| [科研与论文写作模板](skills/paperarc/references/templates.md) | 20 个可直接填写的模板，覆盖科研立题、理论证明、实验设计、论文各章节、科研图表、返修和投稿。 |
+| [科研实践案例](skills/paperarc/references/examples.md) | 18 个原创模拟案例，每个技能对应两个具体问题、调用提示词与示范解法；专门技能的指南另含 8 个独立练习案例。 |
+
+## PaperArc Benchmark
+
+[科研任务评测集](benchmarks/README.md) 提供 36 个结构化任务，每项技能 4 道题，共 91 个可核对的答案字段。配套离线评分脚本、参考答案、分技能统计，以及独立的人工成果质量评价标准。
+
+```bash
+python benchmarks/evaluate.py --self-check
+python benchmarks/evaluate.py --predictions predictions.jsonl --output evaluation.json
+```
+
+评分工具的参考答案样例通过全部 36 道题，空答案通过 0 道。这验证了评测程序的功能，目前未公布实际模型比较成绩。评估不同模型或配置时，先独立生成答案，再使用评分脚本，保持模型、任务信息、工具和预算等条件匹配。
 
 ## 实用脚本
 
@@ -145,6 +163,7 @@ PaperArc/
 ├── tests/               # 安装及脚本测试
 ├── docs/                # 设计与使用说明
 ├── examples/            # 模拟示例输入
+├── benchmarks/          # 科研评测集与评分脚本
 ├── .github/workflows/   # 自动化测试
 ├── README.md
 ├── README.zh-CN.md
