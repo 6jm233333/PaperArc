@@ -4,6 +4,8 @@
 
 The tasks use original illustrative scenarios and structured reference answers. Cases span routing, interpretation, calculation, document dependencies and matched research decisions. The award-paper library provides separate reading material. Scores are obtained from actual agent predictions; the reference answers define the scoring key.
 
+[Same-model comparison](comparison.md) contains a completed comparison using the 54 tasks and an additional six-task practical pilot, with all predictions, raw practical outputs and judge scores in [comparison-results.json](comparison-results.json).
+
 ## Files
 
 - [tasks.jsonl](tasks.jsonl): prompts and expected answer field names; give the agent only this file and the skills during a run.

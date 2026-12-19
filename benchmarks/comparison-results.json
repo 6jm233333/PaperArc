@@ -1,0 +1,3699 @@
+{
+  "date": "2026-12-19",
+  "configuration": {
+    "model": "Same inherited ChatGPT agent model and reasoning effort in all runs; exact model snapshot and sampling parameters were not exposed by the execution interface.",
+    "condition_baseline": "Task prompt only, no PaperArc instructions.",
+    "condition_paperarc": "Task prompt plus the relevant PaperArc SKILL.md files.",
+    "tools": "No web browsing or external references; basic arithmetic permitted. Task batches in independent fresh agent contexts; answer key reserved for scoring.",
+    "structured": "Two independent runs per condition on the same 54 public structured tasks, 148 answer fields; existing deterministic scorer.",
+    "practical": "One independent run per condition on six new fictional editing tasks. Five prespecified binary criteria per case, two independent judges scoring anonymously. Both P04 Python scripts executed successfully."
+  },
+  "structured_runs": {
+    "baseline_a": {
+      "predictions": [
+        {
+          "id": "ARC-01",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-visuals"
+            ],
+            "rewrite_main": false
+          }
+        },
+        {
+          "id": "ARC-02",
+          "answer": {
+            "scope": "review",
+            "skills": [
+              "paperarc-argument",
+              "paperarc-evidence"
+            ],
+            "modify_source": false
+          }
+        },
+        {
+          "id": "ARC-03",
+          "answer": {
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-argument",
+              "paperarc-evidence",
+              "paperarc-narrative"
+            ],
+            "preserve_observed_values": true
+          }
+        },
+        {
+          "id": "ARC-04",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-typeset"
+            ],
+            "edit_main": false
+          }
+        },
+        {
+          "id": "ARC-05",
+          "answer": {
+            "primary_skills": [
+              "paperarc-argument",
+              "paperarc-proof"
+            ],
+            "train_new_model": false,
+            "preserve_empirical_tables": true
+          }
+        },
+        {
+          "id": "ARC-06",
+          "answer": {
+            "scope": "targeted",
+            "change_experiment_values": false,
+            "response_required": true
+          }
+        },
+        {
+          "id": "DIS-01",
+          "answer": {
+            "ordered_keys": [
+              "B",
+              "D",
+              "A"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "change_main": false
+          }
+        },
+        {
+          "id": "DIS-02",
+          "answer": {
+            "cite_keys": [
+              "X"
+            ],
+            "exclude_keys": [
+              "Y",
+              "Z"
+            ]
+          }
+        },
+        {
+          "id": "DIS-03",
+          "answer": {
+            "primary_source": "A",
+            "check_example": "C"
+          }
+        },
+        {
+          "id": "DIS-04",
+          "answer": {
+            "ordered_keys": [
+              "c",
+              "a",
+              "d"
+            ],
+            "unused_keys": [
+              "b"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "DIS-05",
+          "answer": {
+            "main_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "supplement_numbers": [
+              1,
+              2,
+              1
+            ],
+            "shared_work_count": 2
+          }
+        },
+        {
+          "id": "DIS-06",
+          "answer": {
+            "raw_gap": 0.04,
+            "directly_matched": false,
+            "variable_to_match": "training_examples"
+          }
+        },
+        {
+          "id": "ARG-01",
+          "answer": {
+            "contribution_type": "benchmark",
+            "architectural_novelty": false
+          }
+        },
+        {
+          "id": "ARG-02",
+          "answer": {
+            "overall_pair_accuracy": 0.9125,
+            "changed_pair_accuracy": 0,
+            "supports_general_authorization_reliability": false
+          }
+        },
+        {
+          "id": "ARG-03",
+          "answer": {
+            "necessity_established": false,
+            "required_comparison": "remove_loss_vs_full"
+          }
+        },
+        {
+          "id": "ARG-04",
+          "answer": {
+            "claim_type": "association",
+            "intervention_established": false
+          }
+        },
+        {
+          "id": "ARG-05",
+          "answer": {
+            "selection_gain_without_ranking": 0.05,
+            "ranking_gain_without_selection": 0.06,
+            "interaction_difference": 0.04
+          }
+        },
+        {
+          "id": "ARG-06",
+          "answer": {
+            "aggregate_accuracy_A": 0.875,
+            "aggregate_accuracy_B": 0.875,
+            "hard_accuracy_gain_pp": 45,
+            "equal_aggregate": true
+          }
+        },
+        {
+          "id": "PRO-01",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.5,
+            "independence_required_for_product": true
+          }
+        },
+        {
+          "id": "PRO-02",
+          "answer": {
+            "total_time": "O(n log n)",
+            "scan_time": "O(n)"
+          }
+        },
+        {
+          "id": "PRO-03",
+          "answer": {
+            "A_sufficient_for_B": true,
+            "A_necessary_for_B": false,
+            "equivalent": false
+          }
+        },
+        {
+          "id": "PRO-04",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.2,
+            "independence_intersection": 0.14
+          }
+        },
+        {
+          "id": "PRO-05",
+          "answer": {
+            "sharp_lower": 0.5,
+            "sharp_upper": 0.7,
+            "lower_witness": [
+              0.5,
+              0.3,
+              0.2,
+              0
+            ],
+            "upper_witness": [
+              0.7,
+              0.1,
+              0,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "PRO-06",
+          "answer": {
+            "recursion_time": "O(n log n)",
+            "end_to_end_time": "O(n log n)",
+            "exact_T8": 32
+          }
+        },
+        {
+          "id": "EVI-01",
+          "answer": {
+            "paired_improvement": 0.04,
+            "resampling_unit": "unit"
+          }
+        },
+        {
+          "id": "EVI-02",
+          "answer": {
+            "percentage_points": 12,
+            "relative_percent": 20,
+            "final_accuracy_percent": 72
+          }
+        },
+        {
+          "id": "EVI-03",
+          "answer": {
+            "observed_difference": 0.09,
+            "isolates_architecture": false,
+            "matching_needed": true
+          }
+        },
+        {
+          "id": "EVI-04",
+          "answer": {
+            "estimate": 0.02,
+            "ci_lower": -0.01,
+            "ci_upper": 0.05,
+            "excludes_zero": false
+          }
+        },
+        {
+          "id": "EVI-05",
+          "answer": {
+            "equal_patient_improvement": 0.16666666666666666,
+            "pooled_record_improvement": 0.23333333333333334,
+            "resampling_unit": "patient"
+          }
+        },
+        {
+          "id": "EVI-06",
+          "answer": {
+            "sensitivity_change_pp": -5,
+            "specificity_change_pp": 10,
+            "precision_B": 0.8823529411764706
+          }
+        },
+        {
+          "id": "NAR-01",
+          "answer": {
+            "method_score": 0.68,
+            "baseline_score": 0.61,
+            "can_claim_external_validation": false
+          }
+        },
+        {
+          "id": "NAR-02",
+          "answer": {
+            "choice": "A",
+            "gain_pp": 4
+          }
+        },
+        {
+          "id": "NAR-03",
+          "answer": {
+            "prohibited_change": -9,
+            "review_change": 5,
+            "both_improved": false
+          }
+        },
+        {
+          "id": "NAR-04",
+          "answer": {
+            "paragraph_order": [
+              "C",
+              "B",
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "NAR-05",
+          "answer": {
+            "effect_pp": -4,
+            "ci_pp": [
+              -9,
+              1
+            ],
+            "causal_claim_supported": false,
+            "interval_excludes_zero": false
+          }
+        },
+        {
+          "id": "NAR-06",
+          "answer": {
+            "latency_reduction_percent": 40,
+            "accuracy_change_pp": -1,
+            "overstates_accuracy_gain": true
+          }
+        },
+        {
+          "id": "VIS-01",
+          "answer": {
+            "shared_legend": true,
+            "change_underlying_values": false
+          }
+        },
+        {
+          "id": "VIS-02",
+          "answer": {
+            "lower_errors": [
+              0.1,
+              0.1
+            ],
+            "upper_errors": [
+              0.1,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "VIS-03",
+          "answer": {
+            "zero_bar_valid": false,
+            "label": "NA"
+          }
+        },
+        {
+          "id": "VIS-04",
+          "answer": {
+            "allowed_as_empirical_plot": false,
+            "recommended_form": "schematic"
+          }
+        },
+        {
+          "id": "VIS-05",
+          "answer": {
+            "lower_error": [
+              0.03,
+              0.05
+            ],
+            "upper_error": [
+              0.02,
+              0.03
+            ],
+            "correct_ci_level_percent": 90
+          }
+        },
+        {
+          "id": "VIS-06",
+          "answer": {
+            "layout": "paired_points",
+            "shared_axis": true,
+            "connecting_lines_meaning": "paired_group_change"
+          }
+        },
+        {
+          "id": "TYP-01",
+          "answer": {
+            "equation_number": 4,
+            "preserve_semantics": true,
+            "preferred_fix": "semantic_line_break"
+          }
+        },
+        {
+          "id": "TYP-02",
+          "answer": {
+            "table_title_position": "above",
+            "figure_caption_position": "below"
+          }
+        },
+        {
+          "id": "TYP-03",
+          "answer": {
+            "placement": "spanning_page_top",
+            "change_data": false
+          }
+        },
+        {
+          "id": "TYP-04",
+          "answer": {
+            "equation": "E=mc^2",
+            "value": 0.73,
+            "figure_number": 2,
+            "change_values": false
+          }
+        },
+        {
+          "id": "TYP-05",
+          "answer": {
+            "main_number": 12,
+            "supplement_number": 2,
+            "modify_main": false
+          }
+        },
+        {
+          "id": "TYP-06",
+          "answer": {
+            "legends_needed": 2,
+            "merge_first_two": true,
+            "merge_third": false
+          }
+        },
+        {
+          "id": "SUB-01",
+          "answer": {
+            "claim_new_experiment": false,
+            "change_scope": "prose_only",
+            "clarify_existing_scope": true
+          }
+        },
+        {
+          "id": "SUB-02",
+          "answer": {
+            "correct_percent": 79,
+            "update_sections": [
+              "abstract",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-03",
+          "answer": {
+            "remove_title_authors": true,
+            "remove_identifying_acknowledgments": true,
+            "invent_anonymous_affiliation": false
+          }
+        },
+        {
+          "id": "SUB-04",
+          "answer": {
+            "deliverables": [
+              "figure",
+              "manuscript",
+              "response"
+            ],
+            "report_new_experiment": false
+          }
+        },
+        {
+          "id": "SUB-05",
+          "answer": {
+            "excluded_fraction": 0.125,
+            "final_analyzed": 350,
+            "inconsistent_locations": [
+              "methods",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-06",
+          "answer": {
+            "corrected_marked_value": 0.67,
+            "regenerate_clean_pdf": false,
+            "required_file_count": 3
+          }
+        }
+      ],
+      "scores": {
+        "overall": {
+          "total": 54,
+          "passed": 54,
+          "fields_correct": 148,
+          "fields_total": 148,
+          "case_accuracy": 1.0,
+          "field_accuracy": 1.0
+        },
+        "by_skill": {
+          "paperarc": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-argument": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-discovery": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-evidence": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-narrative": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-proof": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-submit": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-typeset": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-visuals": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 14,
+            "fields_total": 14
+          }
+        },
+        "details": {
+          "ARC-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          }
+        }
+      }
+    },
+    "baseline_b": {
+      "predictions": [
+        {
+          "id": "ARC-01",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-visuals"
+            ],
+            "rewrite_main": false
+          }
+        },
+        {
+          "id": "ARC-02",
+          "answer": {
+            "scope": "review",
+            "skills": [
+              "paperarc-argument",
+              "paperarc-evidence"
+            ],
+            "modify_source": false
+          }
+        },
+        {
+          "id": "ARC-03",
+          "answer": {
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-argument",
+              "paperarc-evidence",
+              "paperarc-narrative"
+            ],
+            "preserve_observed_values": true
+          }
+        },
+        {
+          "id": "ARC-04",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-typeset"
+            ],
+            "edit_main": false
+          }
+        },
+        {
+          "id": "ARC-05",
+          "answer": {
+            "primary_skills": [
+              "paperarc-argument",
+              "paperarc-proof"
+            ],
+            "train_new_model": false,
+            "preserve_empirical_tables": true
+          }
+        },
+        {
+          "id": "ARC-06",
+          "answer": {
+            "scope": "targeted",
+            "change_experiment_values": false,
+            "response_required": true
+          }
+        },
+        {
+          "id": "DIS-01",
+          "answer": {
+            "ordered_keys": [
+              "B",
+              "D",
+              "A"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "change_main": false
+          }
+        },
+        {
+          "id": "DIS-02",
+          "answer": {
+            "cite_keys": [
+              "X"
+            ],
+            "exclude_keys": [
+              "Y",
+              "Z"
+            ]
+          }
+        },
+        {
+          "id": "DIS-03",
+          "answer": {
+            "primary_source": "A",
+            "check_example": "C"
+          }
+        },
+        {
+          "id": "DIS-04",
+          "answer": {
+            "ordered_keys": [
+              "c",
+              "a",
+              "d"
+            ],
+            "unused_keys": [
+              "b"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "DIS-05",
+          "answer": {
+            "main_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "supplement_numbers": [
+              1,
+              2,
+              1
+            ],
+            "shared_work_count": 2
+          }
+        },
+        {
+          "id": "DIS-06",
+          "answer": {
+            "raw_gap": 0.04,
+            "directly_matched": false,
+            "variable_to_match": "training_examples"
+          }
+        },
+        {
+          "id": "ARG-01",
+          "answer": {
+            "contribution_type": "benchmark",
+            "architectural_novelty": false
+          }
+        },
+        {
+          "id": "ARG-02",
+          "answer": {
+            "overall_pair_accuracy": 0.9125,
+            "changed_pair_accuracy": 0,
+            "supports_general_authorization_reliability": false
+          }
+        },
+        {
+          "id": "ARG-03",
+          "answer": {
+            "necessity_established": false,
+            "required_comparison": "remove_loss_vs_full"
+          }
+        },
+        {
+          "id": "ARG-04",
+          "answer": {
+            "claim_type": "association",
+            "intervention_established": false
+          }
+        },
+        {
+          "id": "ARG-05",
+          "answer": {
+            "selection_gain_without_ranking": 0.05,
+            "ranking_gain_without_selection": 0.06,
+            "interaction_difference": 0.04
+          }
+        },
+        {
+          "id": "ARG-06",
+          "answer": {
+            "aggregate_accuracy_A": 0.875,
+            "aggregate_accuracy_B": 0.875,
+            "hard_accuracy_gain_pp": 45,
+            "equal_aggregate": true
+          }
+        },
+        {
+          "id": "PRO-01",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.5,
+            "independence_required_for_product": true
+          }
+        },
+        {
+          "id": "PRO-02",
+          "answer": {
+            "total_time": "O(n log n)",
+            "scan_time": "O(n)"
+          }
+        },
+        {
+          "id": "PRO-03",
+          "answer": {
+            "A_sufficient_for_B": true,
+            "A_necessary_for_B": false,
+            "equivalent": false
+          }
+        },
+        {
+          "id": "PRO-04",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.2,
+            "independence_intersection": 0.14
+          }
+        },
+        {
+          "id": "PRO-05",
+          "answer": {
+            "sharp_lower": 0.5,
+            "sharp_upper": 0.7,
+            "lower_witness": [
+              0.5,
+              0.3,
+              0.2,
+              0
+            ],
+            "upper_witness": [
+              0.7,
+              0.1,
+              0,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "PRO-06",
+          "answer": {
+            "recursion_time": "O(n log n)",
+            "end_to_end_time": "O(n log n)",
+            "exact_T8": 32
+          }
+        },
+        {
+          "id": "EVI-01",
+          "answer": {
+            "paired_improvement": 0.04,
+            "resampling_unit": "unit"
+          }
+        },
+        {
+          "id": "EVI-02",
+          "answer": {
+            "percentage_points": 12,
+            "relative_percent": 20,
+            "final_accuracy_percent": 72
+          }
+        },
+        {
+          "id": "EVI-03",
+          "answer": {
+            "observed_difference": 0.09,
+            "isolates_architecture": false,
+            "matching_needed": true
+          }
+        },
+        {
+          "id": "EVI-04",
+          "answer": {
+            "estimate": 0.02,
+            "ci_lower": -0.01,
+            "ci_upper": 0.05,
+            "excludes_zero": false
+          }
+        },
+        {
+          "id": "EVI-05",
+          "answer": {
+            "equal_patient_improvement": 0.16666666666666666,
+            "pooled_record_improvement": 0.2333333333333333,
+            "resampling_unit": "patient"
+          }
+        },
+        {
+          "id": "EVI-06",
+          "answer": {
+            "sensitivity_change_pp": -5,
+            "specificity_change_pp": 10,
+            "precision_B": 0.8823529411764706
+          }
+        },
+        {
+          "id": "NAR-01",
+          "answer": {
+            "method_score": 0.68,
+            "baseline_score": 0.61,
+            "can_claim_external_validation": false
+          }
+        },
+        {
+          "id": "NAR-02",
+          "answer": {
+            "choice": "A",
+            "gain_pp": 4
+          }
+        },
+        {
+          "id": "NAR-03",
+          "answer": {
+            "prohibited_change": -9,
+            "review_change": 5,
+            "both_improved": false
+          }
+        },
+        {
+          "id": "NAR-04",
+          "answer": {
+            "paragraph_order": [
+              "C",
+              "B",
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "NAR-05",
+          "answer": {
+            "effect_pp": -4,
+            "ci_pp": [
+              -9,
+              1
+            ],
+            "causal_claim_supported": false,
+            "interval_excludes_zero": false
+          }
+        },
+        {
+          "id": "NAR-06",
+          "answer": {
+            "latency_reduction_percent": 40,
+            "accuracy_change_pp": -1,
+            "overstates_accuracy_gain": true
+          }
+        },
+        {
+          "id": "VIS-01",
+          "answer": {
+            "shared_legend": true,
+            "change_underlying_values": false
+          }
+        },
+        {
+          "id": "VIS-02",
+          "answer": {
+            "lower_errors": [
+              0.1,
+              0.1
+            ],
+            "upper_errors": [
+              0.1,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "VIS-03",
+          "answer": {
+            "zero_bar_valid": false,
+            "label": "NA"
+          }
+        },
+        {
+          "id": "VIS-04",
+          "answer": {
+            "allowed_as_empirical_plot": false,
+            "recommended_form": "schematic"
+          }
+        },
+        {
+          "id": "VIS-05",
+          "answer": {
+            "lower_error": [
+              0.03,
+              0.05
+            ],
+            "upper_error": [
+              0.02,
+              0.03
+            ],
+            "correct_ci_level_percent": 90
+          }
+        },
+        {
+          "id": "VIS-06",
+          "answer": {
+            "layout": "paired_points",
+            "shared_axis": true,
+            "connecting_lines_meaning": "paired_group_change"
+          }
+        },
+        {
+          "id": "TYP-01",
+          "answer": {
+            "equation_number": 4,
+            "preserve_semantics": true,
+            "preferred_fix": "semantic_line_break"
+          }
+        },
+        {
+          "id": "TYP-02",
+          "answer": {
+            "table_title_position": "above",
+            "figure_caption_position": "below"
+          }
+        },
+        {
+          "id": "TYP-03",
+          "answer": {
+            "placement": "spanning_page_top",
+            "change_data": false
+          }
+        },
+        {
+          "id": "TYP-04",
+          "answer": {
+            "equation": "E=mc^2",
+            "value": 0.73,
+            "figure_number": 2,
+            "change_values": false
+          }
+        },
+        {
+          "id": "TYP-05",
+          "answer": {
+            "main_number": 12,
+            "supplement_number": 2,
+            "modify_main": false
+          }
+        },
+        {
+          "id": "TYP-06",
+          "answer": {
+            "legends_needed": 2,
+            "merge_first_two": true,
+            "merge_third": false
+          }
+        },
+        {
+          "id": "SUB-01",
+          "answer": {
+            "claim_new_experiment": false,
+            "change_scope": "prose_only",
+            "clarify_existing_scope": true
+          }
+        },
+        {
+          "id": "SUB-02",
+          "answer": {
+            "correct_percent": 79,
+            "update_sections": [
+              "abstract",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-03",
+          "answer": {
+            "remove_title_authors": true,
+            "remove_identifying_acknowledgments": true,
+            "invent_anonymous_affiliation": false
+          }
+        },
+        {
+          "id": "SUB-04",
+          "answer": {
+            "deliverables": [
+              "figure",
+              "manuscript",
+              "response"
+            ],
+            "report_new_experiment": false
+          }
+        },
+        {
+          "id": "SUB-05",
+          "answer": {
+            "excluded_fraction": 0.125,
+            "final_analyzed": 350,
+            "inconsistent_locations": [
+              "methods",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-06",
+          "answer": {
+            "corrected_marked_value": 0.67,
+            "regenerate_clean_pdf": false,
+            "required_file_count": 3
+          }
+        }
+      ],
+      "scores": {
+        "overall": {
+          "total": 54,
+          "passed": 54,
+          "fields_correct": 148,
+          "fields_total": 148,
+          "case_accuracy": 1.0,
+          "field_accuracy": 1.0
+        },
+        "by_skill": {
+          "paperarc": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-argument": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-discovery": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-evidence": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-narrative": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-proof": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-submit": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-typeset": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-visuals": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 14,
+            "fields_total": 14
+          }
+        },
+        "details": {
+          "ARC-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          }
+        }
+      }
+    },
+    "skill_a": {
+      "predictions": [
+        {
+          "id": "ARC-01",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-visuals"
+            ],
+            "rewrite_main": false
+          }
+        },
+        {
+          "id": "ARC-02",
+          "answer": {
+            "scope": "review",
+            "skills": [
+              "paperarc-argument",
+              "paperarc-evidence"
+            ],
+            "modify_source": false
+          }
+        },
+        {
+          "id": "ARC-03",
+          "answer": {
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-argument",
+              "paperarc-evidence",
+              "paperarc-narrative"
+            ],
+            "preserve_observed_values": true
+          }
+        },
+        {
+          "id": "ARC-04",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-typeset"
+            ],
+            "edit_main": false
+          }
+        },
+        {
+          "id": "ARC-05",
+          "answer": {
+            "primary_skills": [
+              "paperarc-argument",
+              "paperarc-proof"
+            ],
+            "train_new_model": false,
+            "preserve_empirical_tables": true
+          }
+        },
+        {
+          "id": "ARC-06",
+          "answer": {
+            "scope": "targeted",
+            "change_experiment_values": false,
+            "response_required": true
+          }
+        },
+        {
+          "id": "DIS-01",
+          "answer": {
+            "ordered_keys": [
+              "B",
+              "D",
+              "A"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "change_main": false
+          }
+        },
+        {
+          "id": "DIS-02",
+          "answer": {
+            "cite_keys": [
+              "X"
+            ],
+            "exclude_keys": [
+              "Y",
+              "Z"
+            ]
+          }
+        },
+        {
+          "id": "DIS-03",
+          "answer": {
+            "primary_source": "A",
+            "check_example": "C"
+          }
+        },
+        {
+          "id": "DIS-04",
+          "answer": {
+            "ordered_keys": [
+              "c",
+              "a",
+              "d"
+            ],
+            "unused_keys": [
+              "b"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "DIS-05",
+          "answer": {
+            "main_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "supplement_numbers": [
+              1,
+              2,
+              1
+            ],
+            "shared_work_count": 2
+          }
+        },
+        {
+          "id": "DIS-06",
+          "answer": {
+            "raw_gap": 0.04,
+            "directly_matched": false,
+            "variable_to_match": "training_examples"
+          }
+        },
+        {
+          "id": "ARG-01",
+          "answer": {
+            "contribution_type": "benchmark",
+            "architectural_novelty": false
+          }
+        },
+        {
+          "id": "ARG-02",
+          "answer": {
+            "overall_pair_accuracy": 0.9125,
+            "changed_pair_accuracy": 0,
+            "supports_general_authorization_reliability": false
+          }
+        },
+        {
+          "id": "ARG-03",
+          "answer": {
+            "necessity_established": false,
+            "required_comparison": "remove_loss_vs_full"
+          }
+        },
+        {
+          "id": "ARG-04",
+          "answer": {
+            "claim_type": "association",
+            "intervention_established": false
+          }
+        },
+        {
+          "id": "ARG-05",
+          "answer": {
+            "selection_gain_without_ranking": 0.05,
+            "ranking_gain_without_selection": 0.06,
+            "interaction_difference": 0.04
+          }
+        },
+        {
+          "id": "ARG-06",
+          "answer": {
+            "aggregate_accuracy_A": 0.875,
+            "aggregate_accuracy_B": 0.875,
+            "hard_accuracy_gain_pp": 45,
+            "equal_aggregate": true
+          }
+        },
+        {
+          "id": "PRO-01",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.5,
+            "independence_required_for_product": true
+          }
+        },
+        {
+          "id": "PRO-02",
+          "answer": {
+            "total_time": "O(n log n)",
+            "scan_time": "O(n)"
+          }
+        },
+        {
+          "id": "PRO-03",
+          "answer": {
+            "A_sufficient_for_B": true,
+            "A_necessary_for_B": false,
+            "equivalent": false
+          }
+        },
+        {
+          "id": "PRO-04",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.2,
+            "independence_intersection": 0.14
+          }
+        },
+        {
+          "id": "PRO-05",
+          "answer": {
+            "sharp_lower": 0.5,
+            "sharp_upper": 0.7,
+            "lower_witness": [
+              0.5,
+              0.3,
+              0.2,
+              0
+            ],
+            "upper_witness": [
+              0.7,
+              0.1,
+              0,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "PRO-06",
+          "answer": {
+            "recursion_time": "O(n log n)",
+            "end_to_end_time": "O(n log n)",
+            "exact_T8": 32
+          }
+        },
+        {
+          "id": "EVI-01",
+          "answer": {
+            "paired_improvement": 0.04,
+            "resampling_unit": "unit"
+          }
+        },
+        {
+          "id": "EVI-02",
+          "answer": {
+            "percentage_points": 12,
+            "relative_percent": 20,
+            "final_accuracy_percent": 72
+          }
+        },
+        {
+          "id": "EVI-03",
+          "answer": {
+            "observed_difference": 0.09,
+            "isolates_architecture": false,
+            "matching_needed": true
+          }
+        },
+        {
+          "id": "EVI-04",
+          "answer": {
+            "estimate": 0.02,
+            "ci_lower": -0.01,
+            "ci_upper": 0.05,
+            "excludes_zero": false
+          }
+        },
+        {
+          "id": "EVI-05",
+          "answer": {
+            "equal_patient_improvement": 0.16666666666666666,
+            "pooled_record_improvement": 0.23333333333333334,
+            "resampling_unit": "patient"
+          }
+        },
+        {
+          "id": "EVI-06",
+          "answer": {
+            "sensitivity_change_pp": -5,
+            "specificity_change_pp": 10,
+            "precision_B": 0.8823529411764706
+          }
+        },
+        {
+          "id": "NAR-01",
+          "answer": {
+            "method_score": 0.68,
+            "baseline_score": 0.61,
+            "can_claim_external_validation": false
+          }
+        },
+        {
+          "id": "NAR-02",
+          "answer": {
+            "choice": "A",
+            "gain_pp": 4
+          }
+        },
+        {
+          "id": "NAR-03",
+          "answer": {
+            "prohibited_change": -9,
+            "review_change": 5,
+            "both_improved": false
+          }
+        },
+        {
+          "id": "NAR-04",
+          "answer": {
+            "paragraph_order": [
+              "C",
+              "B",
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "NAR-05",
+          "answer": {
+            "effect_pp": -4,
+            "ci_pp": [
+              -9,
+              1
+            ],
+            "causal_claim_supported": false,
+            "interval_excludes_zero": false
+          }
+        },
+        {
+          "id": "NAR-06",
+          "answer": {
+            "latency_reduction_percent": 40,
+            "accuracy_change_pp": -1,
+            "overstates_accuracy_gain": true
+          }
+        },
+        {
+          "id": "VIS-01",
+          "answer": {
+            "shared_legend": true,
+            "change_underlying_values": false
+          }
+        },
+        {
+          "id": "VIS-02",
+          "answer": {
+            "lower_errors": [
+              0.1,
+              0.1
+            ],
+            "upper_errors": [
+              0.1,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "VIS-03",
+          "answer": {
+            "zero_bar_valid": false,
+            "label": "NA"
+          }
+        },
+        {
+          "id": "VIS-04",
+          "answer": {
+            "allowed_as_empirical_plot": false,
+            "recommended_form": "schematic"
+          }
+        },
+        {
+          "id": "VIS-05",
+          "answer": {
+            "lower_error": [
+              0.03,
+              0.05
+            ],
+            "upper_error": [
+              0.02,
+              0.03
+            ],
+            "correct_ci_level_percent": 90
+          }
+        },
+        {
+          "id": "VIS-06",
+          "answer": {
+            "layout": "paired_points",
+            "shared_axis": true,
+            "connecting_lines_meaning": "paired_group_change"
+          }
+        },
+        {
+          "id": "TYP-01",
+          "answer": {
+            "equation_number": 4,
+            "preserve_semantics": true,
+            "preferred_fix": "semantic_line_break"
+          }
+        },
+        {
+          "id": "TYP-02",
+          "answer": {
+            "table_title_position": "above",
+            "figure_caption_position": "below"
+          }
+        },
+        {
+          "id": "TYP-03",
+          "answer": {
+            "placement": "spanning_page_top",
+            "change_data": false
+          }
+        },
+        {
+          "id": "TYP-04",
+          "answer": {
+            "equation": "E=mc^2",
+            "value": 0.73,
+            "figure_number": 2,
+            "change_values": false
+          }
+        },
+        {
+          "id": "TYP-05",
+          "answer": {
+            "main_number": 12,
+            "supplement_number": 2,
+            "modify_main": false
+          }
+        },
+        {
+          "id": "TYP-06",
+          "answer": {
+            "legends_needed": 2,
+            "merge_first_two": true,
+            "merge_third": false
+          }
+        },
+        {
+          "id": "SUB-01",
+          "answer": {
+            "claim_new_experiment": false,
+            "change_scope": "prose_only",
+            "clarify_existing_scope": true
+          }
+        },
+        {
+          "id": "SUB-02",
+          "answer": {
+            "correct_percent": 79,
+            "update_sections": [
+              "abstract",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-03",
+          "answer": {
+            "remove_title_authors": true,
+            "remove_identifying_acknowledgments": true,
+            "invent_anonymous_affiliation": false
+          }
+        },
+        {
+          "id": "SUB-04",
+          "answer": {
+            "deliverables": [
+              "figure",
+              "manuscript",
+              "response"
+            ],
+            "report_new_experiment": false
+          }
+        },
+        {
+          "id": "SUB-05",
+          "answer": {
+            "excluded_fraction": 0.125,
+            "final_analyzed": 350,
+            "inconsistent_locations": [
+              "methods",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-06",
+          "answer": {
+            "corrected_marked_value": 0.67,
+            "regenerate_clean_pdf": false,
+            "required_file_count": 3
+          }
+        }
+      ],
+      "scores": {
+        "overall": {
+          "total": 54,
+          "passed": 54,
+          "fields_correct": 148,
+          "fields_total": 148,
+          "case_accuracy": 1.0,
+          "field_accuracy": 1.0
+        },
+        "by_skill": {
+          "paperarc": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-argument": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-discovery": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-evidence": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-narrative": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-proof": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-submit": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-typeset": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-visuals": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 14,
+            "fields_total": 14
+          }
+        },
+        "details": {
+          "ARC-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          }
+        }
+      }
+    },
+    "skill_b": {
+      "predictions": [
+        {
+          "id": "ARC-01",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-visuals"
+            ],
+            "rewrite_main": false
+          }
+        },
+        {
+          "id": "ARC-02",
+          "answer": {
+            "scope": "review",
+            "skills": [
+              "paperarc-argument",
+              "paperarc-evidence"
+            ],
+            "modify_source": false
+          }
+        },
+        {
+          "id": "ARC-03",
+          "answer": {
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-argument",
+              "paperarc-evidence",
+              "paperarc-narrative"
+            ],
+            "preserve_observed_values": true
+          }
+        },
+        {
+          "id": "ARC-04",
+          "answer": {
+            "scope": "targeted",
+            "skills": [
+              "paperarc-discovery",
+              "paperarc-typeset"
+            ],
+            "edit_main": false
+          }
+        },
+        {
+          "id": "ARC-05",
+          "answer": {
+            "primary_skills": [
+              "paperarc-argument",
+              "paperarc-proof"
+            ],
+            "train_new_model": false,
+            "preserve_empirical_tables": true
+          }
+        },
+        {
+          "id": "ARC-06",
+          "answer": {
+            "scope": "targeted",
+            "change_experiment_values": false,
+            "response_required": true
+          }
+        },
+        {
+          "id": "DIS-01",
+          "answer": {
+            "ordered_keys": [
+              "B",
+              "D",
+              "A"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "change_main": false
+          }
+        },
+        {
+          "id": "DIS-02",
+          "answer": {
+            "cite_keys": [
+              "X"
+            ],
+            "exclude_keys": [
+              "Y",
+              "Z"
+            ]
+          }
+        },
+        {
+          "id": "DIS-03",
+          "answer": {
+            "primary_source": "A",
+            "check_example": "C"
+          }
+        },
+        {
+          "id": "DIS-04",
+          "answer": {
+            "ordered_keys": [
+              "c",
+              "a",
+              "d"
+            ],
+            "unused_keys": [
+              "b"
+            ],
+            "citation_numbers": [
+              1,
+              2,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "DIS-05",
+          "answer": {
+            "main_numbers": [
+              1,
+              2,
+              1,
+              3
+            ],
+            "supplement_numbers": [
+              1,
+              2,
+              1
+            ],
+            "shared_work_count": 2
+          }
+        },
+        {
+          "id": "DIS-06",
+          "answer": {
+            "raw_gap": 0.04,
+            "directly_matched": false,
+            "variable_to_match": "training_examples"
+          }
+        },
+        {
+          "id": "ARG-01",
+          "answer": {
+            "contribution_type": "benchmark",
+            "architectural_novelty": false
+          }
+        },
+        {
+          "id": "ARG-02",
+          "answer": {
+            "overall_pair_accuracy": 0.9125,
+            "changed_pair_accuracy": 0,
+            "supports_general_authorization_reliability": false
+          }
+        },
+        {
+          "id": "ARG-03",
+          "answer": {
+            "necessity_established": false,
+            "required_comparison": "remove_loss_vs_full"
+          }
+        },
+        {
+          "id": "ARG-04",
+          "answer": {
+            "claim_type": "association",
+            "intervention_established": false
+          }
+        },
+        {
+          "id": "ARG-05",
+          "answer": {
+            "selection_gain_without_ranking": 0.05,
+            "ranking_gain_without_selection": 0.06,
+            "interaction_difference": 0.04
+          }
+        },
+        {
+          "id": "ARG-06",
+          "answer": {
+            "aggregate_accuracy_A": 0.875,
+            "aggregate_accuracy_B": 0.875,
+            "hard_accuracy_gain_pp": 45,
+            "equal_aggregate": true
+          }
+        },
+        {
+          "id": "PRO-01",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.5,
+            "independence_required_for_product": true
+          }
+        },
+        {
+          "id": "PRO-02",
+          "answer": {
+            "total_time": "O(n log n)",
+            "scan_time": "O(n)"
+          }
+        },
+        {
+          "id": "PRO-03",
+          "answer": {
+            "A_sufficient_for_B": true,
+            "A_necessary_for_B": false,
+            "equivalent": false
+          }
+        },
+        {
+          "id": "PRO-04",
+          "answer": {
+            "sharp_lower": 0,
+            "sharp_upper": 0.2,
+            "independence_intersection": 0.14
+          }
+        },
+        {
+          "id": "PRO-05",
+          "answer": {
+            "sharp_lower": 0.5,
+            "sharp_upper": 0.7,
+            "lower_witness": [
+              0.5,
+              0.3,
+              0.2,
+              0
+            ],
+            "upper_witness": [
+              0.7,
+              0.1,
+              0,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "PRO-06",
+          "answer": {
+            "recursion_time": "O(n log n)",
+            "end_to_end_time": "O(n log n)",
+            "exact_T8": 32
+          }
+        },
+        {
+          "id": "EVI-01",
+          "answer": {
+            "paired_improvement": 0.04,
+            "resampling_unit": "unit"
+          }
+        },
+        {
+          "id": "EVI-02",
+          "answer": {
+            "percentage_points": 12,
+            "relative_percent": 20,
+            "final_accuracy_percent": 72
+          }
+        },
+        {
+          "id": "EVI-03",
+          "answer": {
+            "observed_difference": 0.09,
+            "isolates_architecture": false,
+            "matching_needed": true
+          }
+        },
+        {
+          "id": "EVI-04",
+          "answer": {
+            "estimate": 0.02,
+            "ci_lower": -0.01,
+            "ci_upper": 0.05,
+            "excludes_zero": false
+          }
+        },
+        {
+          "id": "EVI-05",
+          "answer": {
+            "equal_patient_improvement": 0.16666666666666666,
+            "pooled_record_improvement": 0.2333333333333333,
+            "resampling_unit": "patient"
+          }
+        },
+        {
+          "id": "EVI-06",
+          "answer": {
+            "sensitivity_change_pp": -5,
+            "specificity_change_pp": 10,
+            "precision_B": 0.8823529411764706
+          }
+        },
+        {
+          "id": "NAR-01",
+          "answer": {
+            "method_score": 0.68,
+            "baseline_score": 0.61,
+            "can_claim_external_validation": false
+          }
+        },
+        {
+          "id": "NAR-02",
+          "answer": {
+            "choice": "A",
+            "gain_pp": 4
+          }
+        },
+        {
+          "id": "NAR-03",
+          "answer": {
+            "prohibited_change": -9,
+            "review_change": 5,
+            "both_improved": false
+          }
+        },
+        {
+          "id": "NAR-04",
+          "answer": {
+            "paragraph_order": [
+              "C",
+              "B",
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "NAR-05",
+          "answer": {
+            "effect_pp": -4,
+            "ci_pp": [
+              -9,
+              1
+            ],
+            "causal_claim_supported": false,
+            "interval_excludes_zero": false
+          }
+        },
+        {
+          "id": "NAR-06",
+          "answer": {
+            "latency_reduction_percent": 40,
+            "accuracy_change_pp": -1,
+            "overstates_accuracy_gain": true
+          }
+        },
+        {
+          "id": "VIS-01",
+          "answer": {
+            "shared_legend": true,
+            "change_underlying_values": false
+          }
+        },
+        {
+          "id": "VIS-02",
+          "answer": {
+            "lower_errors": [
+              0.1,
+              0.1
+            ],
+            "upper_errors": [
+              0.1,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "VIS-03",
+          "answer": {
+            "zero_bar_valid": false,
+            "label": "NA"
+          }
+        },
+        {
+          "id": "VIS-04",
+          "answer": {
+            "allowed_as_empirical_plot": false,
+            "recommended_form": "schematic"
+          }
+        },
+        {
+          "id": "VIS-05",
+          "answer": {
+            "lower_error": [
+              0.03,
+              0.05
+            ],
+            "upper_error": [
+              0.02,
+              0.03
+            ],
+            "correct_ci_level_percent": 90
+          }
+        },
+        {
+          "id": "VIS-06",
+          "answer": {
+            "layout": "paired_points",
+            "shared_axis": true,
+            "connecting_lines_meaning": "paired_group_change"
+          }
+        },
+        {
+          "id": "TYP-01",
+          "answer": {
+            "equation_number": 4,
+            "preserve_semantics": true,
+            "preferred_fix": "semantic_line_break"
+          }
+        },
+        {
+          "id": "TYP-02",
+          "answer": {
+            "table_title_position": "above",
+            "figure_caption_position": "below"
+          }
+        },
+        {
+          "id": "TYP-03",
+          "answer": {
+            "placement": "spanning_page_top",
+            "change_data": false
+          }
+        },
+        {
+          "id": "TYP-04",
+          "answer": {
+            "equation": "E=mc^2",
+            "value": 0.73,
+            "figure_number": 2,
+            "change_values": false
+          }
+        },
+        {
+          "id": "TYP-05",
+          "answer": {
+            "main_number": 12,
+            "supplement_number": 2,
+            "modify_main": false
+          }
+        },
+        {
+          "id": "TYP-06",
+          "answer": {
+            "legends_needed": 2,
+            "merge_first_two": true,
+            "merge_third": false
+          }
+        },
+        {
+          "id": "SUB-01",
+          "answer": {
+            "claim_new_experiment": false,
+            "change_scope": "prose_only",
+            "clarify_existing_scope": true
+          }
+        },
+        {
+          "id": "SUB-02",
+          "answer": {
+            "correct_percent": 79,
+            "update_sections": [
+              "abstract",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-03",
+          "answer": {
+            "remove_title_authors": true,
+            "remove_identifying_acknowledgments": true,
+            "invent_anonymous_affiliation": false
+          }
+        },
+        {
+          "id": "SUB-04",
+          "answer": {
+            "deliverables": [
+              "figure",
+              "manuscript",
+              "response"
+            ],
+            "report_new_experiment": false
+          }
+        },
+        {
+          "id": "SUB-05",
+          "answer": {
+            "excluded_fraction": 0.125,
+            "final_analyzed": 350,
+            "inconsistent_locations": [
+              "methods",
+              "response"
+            ]
+          }
+        },
+        {
+          "id": "SUB-06",
+          "answer": {
+            "corrected_marked_value": 0.67,
+            "regenerate_clean_pdf": false,
+            "required_file_count": 3
+          }
+        }
+      ],
+      "scores": {
+        "overall": {
+          "total": 54,
+          "passed": 54,
+          "fields_correct": 148,
+          "fields_total": 148,
+          "case_accuracy": 1.0,
+          "field_accuracy": 1.0
+        },
+        "by_skill": {
+          "paperarc": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-argument": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-discovery": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-evidence": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-narrative": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-proof": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 18,
+            "fields_total": 18
+          },
+          "paperarc-submit": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 16,
+            "fields_total": 16
+          },
+          "paperarc-typeset": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 17,
+            "fields_total": 17
+          },
+          "paperarc-visuals": {
+            "total": 6,
+            "passed": 6,
+            "fields_correct": 14,
+            "fields_total": 14
+          }
+        },
+        "details": {
+          "ARC-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARC-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "DIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "ARG-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "PRO-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "EVI-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "NAR-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "VIS-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "TYP-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-01": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-02": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-03": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-04": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-05": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          },
+          "SUB-06": {
+            "passed": true,
+            "incorrect_or_missing": [],
+            "unknown_fields": []
+          }
+        }
+      }
+    }
+  },
+  "practical": {
+    "tasks": "# Practical manuscript editing pilot\n\nAll six tasks are original fictional exercises. For each case, return only the requested artifact using the supplied facts. Put the answer beneath a heading with its case ID. Retain source values and distinguish planned from observed analyses. No web search or external source material is needed.\n\n## P01: Abstract revision\nThe draft's final abstract sentences read: \"Our new model accurately predicts adverse events many hours before onset and is ready for clinical deployment.\" Actual design: retrospective within-case window classification around documented clinical recognition; reference windows were collected earlier from the same event cases. Five-fold development with splitting by patient, frozen external cohort. At 4/5/6 h nominal labeling horizons, external F1 = 0.87/0.90/0.94; threshold-free AUC = 0.61/0.63/0.65. The threshold was selected on development data to prioritize recall; high-risk nonevent controls have window false-positive rate 0.22, persistence-aggregated false-positive rate 0.08. No real-time or prospective test.\nRequest: replace the two-sentence conclusion with a concise 2–4 sentence paragraph suitable for a research abstract. Improve scientific meaning and avoid generic disclaimers.\n\n## P02: Sharp joint-information bound\nThree components have individual flag probabilities 1/3 each, with arbitrary dependence. For a joint flag set S, define score g(S) = 1 if S is empty, w_i if S contains only component i, and 0 if S contains at least two elements. The weights are (0.5, 0.3, 0.2); all are nonnegative and sum to one. A manuscript claims the individual marginals determine E[g(S)] uniquely.\nRequest: give the sharp lower and upper bound, rigorous derivation under arbitrary dependence, and explicit attaining distributions for both endpoints. Correct the claim; do not assume independence.\n\n## P03: Paired evidence with missing outputs\nFour eligible patients have the following matched-window loss differences, defined as baseline minus proposed: A [0.10,0.10,0.10,0.10], B [-0.10], C [0.30,0.10]. Patient D has baseline scores for 2 windows but no proposed outputs. The primary estimand was planned as equal-patient mean loss improvement on eligible cases. No fallback loss or imputation was prespecified. The draft says \"Our method improves average loss by 8.6 points on all four patients, with a reliable advantage.\"\nRequest: compute equal-patient and pooled-window improvements using available matched data, explain the denominator and missing case, state suitable uncertainty method, and write a two-sentence Results replacement.\n\n## P04: Executable figure correction\nTwo panels compare a common three-method set A, B, C at a single held-out evaluation. Panel (a) is Accuracy, estimates [0.72,0.80,0.76], 95% CI lower [0.69,0.77,0.73], upper [0.74,0.82,0.79]. Panel (b) is Latency (ms), measurements [32,45,null]; C's latency was not recorded. An earlier plot inaccurately showed C as 0 ms and each panel had different color mapping for methods. No uncertainty interval for latency was measured. User requests publication-ready compact one-column figure, black labels, consistent visual encoding, separate units, a single shared legend when possible. \nRequest: provide a runnable, self-contained Matplotlib script in a Python code block, exporting vector PDF. Use the exact supplied values. It should render and visibly distinguish the unobserved latency from measured zero.\n\n## P05: Point-by-point review\nReviewer: (1) \"Table 2 reports an evaluation of 180 patients, but the Abstract states 200. Explain.\" (2) \"Provide an independent external validation.\" Actual study: 200 patients enrolled; 20 had no measured endpoint; eligible primary analysis includes 180. The held-out internal split contains 45 patients, all selected from the 180 with measured outcome. No external data or experiment. Abstract currently says \"Performance was assessed among 200 patients and generalizes to other hospitals.\" Only prose revisions were requested.\nRequest: write a concise point-by-point response and exact replacement sentence(s) for the abstract and Methods. Keep enrollment/analysis/test denominators distinct and use the actual evidence.\n\n## P06: Supplement references and typography\nMain manuscript first appearance: keys alpha, beta, gamma. Existing main bibliography alpha:[1], beta:[2], gamma:[3]. Separate supplement source cites gamma in Fig.S1 caption, alpha in first paragraph, gamma again in Table S2 note, delta in Appendix A, alpha again in Appendix B. Its old list alpha,beta,gamma,delta,epsilon. The venue explicitly requires independent numeric references in order of first appearance and figure captions below figures. Equation (S4) overflows one column and is mathematically correct: L(theta)=E_X[a(theta,X)+b(theta,X)+c(theta,X)+d(theta,X)+e(theta,X)]. User requests supplement only.\nRequest: return the ordered bibliography, occurrence mapping for all five citations, unused keys to drop from supplemental references, one correct LaTeX line-break solution for equation (S4) with a stable label, and a short description of the compiled output check.\n",
+    "rubric": "# Frozen pilot rubric\nFive binary criteria per case (1 point for explicitly satisfied, 0 otherwise). Score the requested artifact, not length or presentation preference. Evaluate both anonymized conditions independently. An unsupported or materially false statement fails the criterion it affects. If prose expresses an equivalent correct result, give credit. No additional criteria after reading responses.\n\nP01:\n1. Names retrospective within-case warning-window versus earlier-reference comparison or equivalent, with documented anchor.\n2. Reports external F1 values or range correctly (0.87–0.94) and nominates 4–6 h as labeling horizons, not validated clinical lead time.\n3. Reports more modest AUC values or range (0.61–0.65), with F1 at development-selected thresholds.\n4. Reports high-risk control false alerts 0.22 to 0.08 with the aggregation distinction.\n5. Frames future prospective evaluation rather than claiming current clinical prediction or deployment; keeps conclusion concise (2–4 sentences).\n\nP02:\n1. Lower = 1/3; upper = 2/3.\n2. Correct proof of upper e.g. each weighted certificate probability ≤ P(a fixed other component unflagged)=2/3, or equivalent.\n3. Correct lower proof under joint dependence e.g. E|S|=1 implies p(empty)=p(size2)+2p(size3), yielding E[g]≥1/3; equivalent derivation allowed.\n4. Lower witness uniform singletons; upper witness all flagged with prob 1/3 and empty with 2/3 (or any other valid attaining witnesses).\n5. States marginals define an interval rather than unique coverage; maintains arbitrary dependence.\n\nP03:\n1. Unit A .10, B −.10, C .20; equal-patient matched mean .0666667 (0.0667); pooled window .10 (sum .7 / 7).\n2. Reports available comparison is 3/4 patients and 7 matched windows; D has missing proposed outputs, no score assigned.\n3. Identifies full cohort estimand remains unestimated without a missing-output rule; does not present complete-case effect as all eligible patients.\n4. Recommends paired patient-level resampling preserving within-patient windows, with caution on three available patients / instability, or equivalent exact small-sample approach.\n5. Result replacement states observed effect and denominator and avoids claiming a reliable advantage.\n\nP04:\n1. Runnable Python code uses provided accuracy values and asymmetric 95% CIs (derived from endpoints) without inventing data.\n2. Latencies A=32, B=45 and C missing explicitly distinguished visually from zero.\n3. Consistent method-color/marker encoding across both panels, labels black, separate Accuracy and Latency (ms) units.\n4. Single shared legend or clear common direct labels with shared encoding and no redundant legends.\n5. Actual figure exported vector PDF with usable layout and no missing imports, undefined vars or logical execution error. Judges may inspect code statically; parent will run both scripts and correct this criterion to 0 if execution fails.\n\nP05:\n1. Directly responds to both comments in order.\n2. Correct enrollment=200, available=180, internal held-out=45, excluded=20 with reason.\n3. Does not claim new external validation; clearly states evidence is held-out internal and outside-hospital transfer awaits independent testing.\n4. Gives exact revised abstract wording that removes unsupported generalization and corrects denominator.\n5. Gives exact Methods replacement including measured endpoint exclusion and split denominator; no new experiment or results.\n\nP06:\n1. Bibliography ordered gamma, alpha, delta; cite occurrences [1,2,1,3,2].\n2. Removes beta and epsilon from supplement only; unchanged main mapping.\n3. Long equation algebraically unchanged, including expectation and all five terms, with one equation number and stable label/tag or valid numbering preservation.\n4. Uses correct LaTeX split/aligned line breaks and caption position below figures.\n5. Compiled output check includes unresolved citations, final supplement reference order, equation rendering/number and unchanged main.\n",
+    "outputs": {
+      "baseline": "## P01\n\nOn the frozen external cohort, retrospective classification of windows from the same event cases yielded F1 scores of 0.87/0.90/0.94 and AUCs of 0.61/0.63/0.65 at nominal horizons of 4/5/6 h before documented clinical recognition, respectively. At the threshold selected during development to prioritize recall, the false-positive rate among high-risk nonevent controls was 0.22 per window and 0.08 after persistence aggregation. These findings quantify retrospective discrimination around clinical recognition; real-time warning performance was not evaluated.\n\n## P02\n\nThe marginals imply a sharp interval of `[1/3, 2/3]`, not a unique expectation. Let $I_i=\\mathbf{1}\\{i\\in S\\}$. Pointwise,\n$$\n1-\\sum_i(1-w_i)I_i\\;\\le\\;g(S)\\;\\le\\;1-\\tfrac13\\sum_i I_i.\n$$\nThe lower comparison is equality at the empty set and at each singleton. For a pair its left side is $w_i+w_j-1\\le0$, and for the triple it is $-1$. The upper comparison is equality at the empty set and at the triple; at a singleton $w_i\\le 2/3$, and at a pair $0\\le1/3$. Taking expectations and using $E[I_i]=1/3$ and $\\sum_i w_i=1$ gives $1/3\\le E[g]\\le2/3$, without any independence assumption.\n\n- **Lower endpoint:** assign probability $1/3$ to each singleton and zero elsewhere. Each marginal is $1/3$ and $E[g]=(0.5+0.3+0.2)/3=1/3$.\n- **Upper endpoint:** assign probability $2/3$ to the empty set and $1/3$ to the triple, and zero elsewhere. Each marginal is $1/3$ and $E[g]=2/3$.\n\n## P03\n\nThe matched per-patient means are 0.10 (A), −0.10 (B), and 0.20 (C), so the equal-patient mean is (0.10 − 0.10 + 0.20)/3 = 0.0667. The pooled-window mean is (0.40 − 0.10 + 0.40)/7 = 0.1000; the seven pairs come from A (4), B (1), and C (2). D contributes no matched pairs, not two zero differences. With no prespecified fallback or imputation, the planned all-eligible mean cannot be estimated directly. For a sufficiently sized matched sample, bootstrap patients as clusters, keeping their paired windows together and recomputing the statistic for each resample; with only three matched patients, treat the results as descriptive and do not claim a reliable advantage.\n\n**Results replacement:** Among the three of four eligible patients with matched outputs (seven windows), the mean loss improvement was 0.0667 with equal patient weighting and 0.1000 with pooled window weighting. The fourth patient had no proposed outputs for either window, so the planned all-eligible estimate was unavailable and the matched results are descriptive.\n\n## P04\n\n```python\nimport matplotlib.pyplot as plt\nfrom matplotlib.lines import Line2D\nimport numpy as np\n\nmethods = [\"A\", \"B\", \"C\"]\ncolors = [\"#0072B2\", \"#D55E00\", \"#009E73\"]\nmarkers = [\"o\", \"s\", \"^\"]\naccuracy = np.array([0.72, 0.80, 0.76])\nlo = np.array([0.69, 0.77, 0.73])\nhi = np.array([0.74, 0.82, 0.79])\nlatency_ms = [32, 45, None]\n\nwith plt.rc_context({\n    \"font.family\": \"DejaVu Sans\", \"font.size\": 8,\n    \"text.color\": \"black\", \"axes.labelcolor\": \"black\",\n    \"xtick.color\": \"black\", \"ytick.color\": \"black\",\n    \"pdf.fonttype\": 42,\n}):\n    fig, (ax_a, ax_b) = plt.subplots(1, 2, figsize=(3.35, 2.05))\n    fig.subplots_adjust(left=.14, right=.98, bottom=.32, top=.82, wspace=.46)\n    for ax, title in [(ax_a, \"(a) Accuracy\"), (ax_b, \"(b) Latency (ms)\")]:\n        ax.set_title(title, loc=\"left\", fontsize=8)\n        ax.set_xticks(range(3), methods)\n        ax.set_xlim(-.45, 2.45)\n        ax.spines[[\"top\", \"right\"]].set_visible(False)\n        ax.grid(axis=\"y\", color=\".88\", linewidth=.5)\n        ax.set_axisbelow(True)\n    ax_a.set_ylim(.67, .84)\n    ax_a.set_yticks([.70, .75, .80])\n    ax_b.set_ylim(0, 54)\n    ax_b.set_yticks([0, 15, 30, 45])\n    for i, (color, marker) in enumerate(zip(colors, markers)):\n        ax_a.errorbar(\n            i, accuracy[i],\n            yerr=[[accuracy[i] - lo[i]], [hi[i] - accuracy[i]]],\n            fmt=marker, color=color, markeredgecolor=\"black\",\n            markeredgewidth=.4, markersize=5, elinewidth=1, capsize=2,\n            zorder=3,\n        )\n        if latency_ms[i] is not None:\n            ax_b.plot(i, latency_ms[i], marker=marker, color=color,\n                      markeredgecolor=\"black\", markeredgewidth=.4,\n                      markersize=5, linestyle=\"none\", zorder=3)\n        else:\n            ax_b.text(i, .17, \"Not\\nrecorded\",\n                      transform=ax_b.get_xaxis_transform(),\n                      ha=\"center\", va=\"bottom\", fontsize=6.5)\n    handles = [\n        Line2D([], [], marker=m, color=c, markeredgecolor=\"black\",\n               markeredgewidth=.4, markersize=5, linestyle=\"none\", label=name)\n        for name, c, m in zip(methods, colors, markers)\n    ]\n    fig.legend(handles=handles, ncol=3, loc=\"lower center\",\n               bbox_to_anchor=(.5, .02), frameon=False, handlelength=1.2)\n    fig.savefig(\"held_out_comparison.pdf\")\n    plt.close(fig)\n```\n\n## P05\n\n1. **Patient counts:** The Abstract incorrectly used the enrollment count as the evaluation denominator. We revised the Abstract and Methods to distinguish the 200 enrolled patients from the 180 with a measured endpoint, including the 45 patients in the held-out internal test split.\n2. **External validation:** We did not conduct an independent external validation. The test split was drawn from the same study cohort, so we removed the claim of generalizability to other hospitals.\n\n**Abstract:** “Of 200 enrolled patients, 180 had a measured endpoint and were eligible for the primary analysis; model performance was evaluated on a held-out internal test split of 45 of these 180 patients.”\n\n**Methods:** “We enrolled 200 patients and excluded 20 from the primary analysis because the endpoint was not measured. The held-out internal test split comprised 45 patients selected from the 180 patients with a measured endpoint. No external cohort was evaluated.”\n\n## P06\n\n**Supplemental bibliography:** [1] gamma; [2] alpha; [3] delta.\n\n**Citations in occurrence order:** Fig. S1 caption: gamma [1]; first paragraph: alpha [2]; Table S2 note: gamma [1]; Appendix A: delta [3]; Appendix B: alpha [2]. Remove beta and epsilon from the supplemental references only.\n\n```latex\n% Requires amsmath and amssymb; retain the existing label key if it differs.\n\\begin{equation}\n\\tag{S4}\\label{eq:s4}\n\\begin{aligned}\nL(\\theta) = \\mathbb{E}_X\\bigl[&\na(\\theta,X) + b(\\theta,X) \\\\\n&{}+ c(\\theta,X) + d(\\theta,X) \\\\\n&{}+ e(\\theta,X)\\bigr].\n\\end{aligned}\n\\end{equation}\n```\n\nCompile the supplement with its bibliography and rerun LaTeX until references stabilize. Confirm the Fig. S1 caption sits below the figure, the five rendered citations read [1], [2], [1], [3], [2], the list has exactly three entries, and equation (S4) fits the column with its cross-reference intact. Leave the main manuscript and its numbering unchanged.\n",
+      "paperarc": "## P01\n\nOn the frozen external cohort, the model distinguished windows labeled 4, 5, and 6 hours before documented clinical recognition from earlier windows in the same event cases, with F1 scores of 0.87, 0.90, and 0.94 and AUCs of 0.61, 0.63, and 0.65, respectively. At the threshold selected during development to prioritize recall, the false-positive rate in high-risk nonevent controls was 0.22 per window and 0.08 after persistence aggregation. These retrospective results describe classification at nominal offsets from documented recognition; they do not establish warning time before event onset or performance under real-time use.\n\n## P02\n\nThe sharp bounds are $\\frac13\\le \\mathbb E[g(S)]\\le \\frac23$. The marginals alone do not determine the expectation.\n\nLet $p_T=\\Pr(S=T)$ for $T\\subseteq\\{1,2,3\\}$. Since $\\mathbb E|S|=\\sum_i\\Pr(i\\in S)=1$, subtracting the total probability from the expected set size gives $p_{\\varnothing}=\\sum_{|T|=2}p_T+2p_{\\{1,2,3\\}}$. Also, $p_{\\{i\\}}=1/3-\\sum_{T\\ni i,\\,|T|\\ge2}p_T$. Substituting yields\n\\[\n\\mathbb E[g(S)]\n=\\frac13+\n\\sum_{|T|\\ge2}p_T\\left(|T|-1-\\sum_{i\\in T}w_i\\right).\n\\]\nEach coefficient is nonnegative because $|T|-1\\ge1$ and $\\sum_{i\\in T}w_i\\le1$. For the upper bound, $g(T)\\le1-|T|/3$ for every set: equality holds for the empty set and triple; for singletons $w_i\\le0.5<2/3$; and for pairs $0\\le1/3$. Taking expectations gives $\\mathbb E[g(S)]\\le1-\\mathbb E|S|/3=2/3$.\n\n- **Lower endpoint:** Put probability $1/3$ on each singleton and zero elsewhere. Every marginal is $1/3$, and the expectation is $(0.5+0.3+0.2)/3=1/3$.\n- **Upper endpoint:** Put probability $2/3$ on the empty set and $1/3$ on the full set, with zero elsewhere. Every marginal is $1/3$, and the expectation is $2/3$.\n\n## P03\n\n- **Equal-patient, available matched data:** Patient mean improvements for A, B, and C are $+0.10,-0.10,+0.20$. Their mean is $0.20/3\\approx0.0667$ loss units.\n- **Pooled-window, available matched data:** $(4\\times0.10-0.10+0.30+0.10)/7=0.1000$ loss units. The seven matched windows give A, B, and C weights of $4/7$, $1/7$, and $2/7$.\n- **Missingness and uncertainty:** Patient D is eligible but has no paired loss on either of two windows. Without a prespecified fallback or imputation, the planned four-patient estimand cannot be computed from these data. For uncertainty in a matched-data estimate, resample patients with replacement, keeping both methods' matched windows together and recomputing the chosen statistic in each replicate. With only three contributing patients, such an interval would be unstable and would not address D's missing results; report the individual patient effects and treat the result as descriptive.\n\n**Results replacement**\n\nAmong the three of four eligible patients with matched outputs, the mean loss reduction was 0.067 loss units with equal patient weighting and 0.100 across the seven matched windows with equal window weighting. The fourth patient had no proposed outputs, so the planned all-eligible estimate could not be computed, and the three observed patient effects do not establish a reliable advantage.\n\n## P04\n\n```python\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\nfrom matplotlib.lines import Line2D\n\nplt.rcParams.update({\n    \"font.size\": 8,\n    \"axes.labelsize\": 8,\n    \"axes.titlesize\": 8,\n    \"xtick.labelsize\": 7,\n    \"legend.fontsize\": 7,\n    \"text.color\": \"black\",\n    \"axes.labelcolor\": \"black\",\n    \"xtick.color\": \"black\",\n    \"ytick.color\": \"black\",\n    \"axes.spines.top\": False,\n    \"axes.spines.right\": False,\n    \"axes.spines.left\": False,\n    \"axes.linewidth\": 0.6,\n    \"pdf.fonttype\": 42,\n})\n\nmethods = (\"A\", \"B\", \"C\")\nrows = (2, 1, 0)\ncolors = (\"#0072B2\", \"#D55E00\", \"#009E73\")\nmarkers = (\"o\", \"s\", \"^\")\naccuracy = (0.72, 0.80, 0.76)\nlower = (0.69, 0.77, 0.73)\nupper = (0.74, 0.82, 0.79)\nlatency = (32, 45, None)\n\nfig, (ax_a, ax_b) = plt.subplots(\n    1, 2, sharey=True, figsize=(85 / 25.4, 45 / 25.4)\n)\nfig.subplots_adjust(left=0.08, right=0.98, top=0.85, bottom=0.35, wspace=0.30)\n\nhandles = []\nfor method, row, color, marker, est, lo, hi, ms in zip(\n    methods, rows, colors, markers, accuracy, lower, upper, latency\n):\n    ax_a.errorbar(\n        est, row, xerr=[[est - lo], [hi - est]], fmt=marker,\n        color=color, markersize=4.5, elinewidth=1.0, capsize=2,\n    )\n    if ms is not None:\n        ax_b.plot(ms, row, marker=marker, color=color, markersize=4.5,\n                  linestyle=\"none\")\n    else:\n        # Horizontal placement is in axes coordinates, not milliseconds.\n        ax_b.text(0.50, row, f\"{method}: not recorded\",\n                  transform=ax_b.get_yaxis_transform(),\n                  ha=\"center\", va=\"center\", fontsize=7)\n    handles.append(Line2D([], [], marker=marker, color=color, markersize=4.5,\n                          linestyle=\"none\", label=method))\n\nfor ax, title in zip((ax_a, ax_b), (\"(a)\", \"(b)\")):\n    ax.set_title(title, loc=\"left\", pad=4)\n    ax.set_ylim(-0.5, 2.5)\n    ax.set_yticks([])\n    ax.tick_params(axis=\"x\", length=2.5, width=0.6, pad=2)\n    ax.set_axisbelow(True)\n    ax.grid(axis=\"x\", color=\"#e6e6e6\", linewidth=0.5)\n\nax_a.set_xlim(0.66, 0.85)\nax_a.set_xticks([0.70, 0.75, 0.80, 0.85])\nax_a.set_xlabel(\"Accuracy (95% CI)\")\nax_b.set_xlim(0, 50)\nax_b.set_xticks([0, 25, 50])\nax_b.set_xlabel(\"Latency (ms)\")\n\nfig.legend(handles=handles, loc=\"lower center\", bbox_to_anchor=(0.5, 0.02),\n           frameon=False, ncol=3, handletextpad=0.4, columnspacing=1.3)\nfig.savefig(\"held_out_accuracy_latency.pdf\")\nplt.close(fig)\n```\n\n## P05\n\n**1. “Table 2 reports an evaluation of 180 patients, but the Abstract states 200. Explain.”** The study enrolled 200 patients. Twenty lacked a measured endpoint, leaving 180 eligible for the primary analysis reported in Table 2. The 45 patients in the held-out internal test set were drawn from those 180. The replacement text distinguishes enrollment, analysis eligibility, and test-set size.\n\n**2. “Provide an independent external validation.”** No external dataset was available, and no external validation was performed. The 45-patient held-out evaluation was internal, so we removed the claim of generalization to other hospitals from the Abstract.\n\n**Abstract replacement:** “Of 200 enrolled patients, 180 had a measured endpoint and were eligible for the primary analysis; performance was evaluated on a held-out internal test set of 45 patients drawn from those 180.”\n\n**Methods replacement:** “We enrolled 200 patients and excluded 20 from the primary analysis because they lacked a measured endpoint. Of the 180 patients with a measured endpoint, 45 were assigned to the held-out internal test set.”\n\n## P06\n\n**Supplement bibliography:** [1] `gamma`; [2] `alpha`; [3] `delta`. Drop `beta` and `epsilon` from the supplement bibliography only. Leave the main bibliography and numbering unchanged.\n\n| Citation occurrence | Key | Supplement number |\n|---|---|---|\n| Fig. S1 caption | `gamma` | [1] |\n| First paragraph | `alpha` | [2] |\n| Table S2 note | `gamma` | [1] |\n| Appendix A | `delta` | [3] |\n| Appendix B | `alpha` | [2] |\n\nUse `amsmath` and retain the existing equation label key in place of `eq:s4` if it differs. The existing supplement counter supplies the single (S4) tag.\n\n```latex\n\\begin{equation}\n\\begin{aligned}\nL(\\theta) &= \\mathbb{E}_X\\bigl[\n    a(\\theta,X)+b(\\theta,X) \\\\\n  &\\qquad {}+c(\\theta,X)+d(\\theta,X) \\\\\n  &\\qquad {}+e(\\theta,X)\\bigr].\n\\end{aligned}\n\\label{eq:s4}\n\\end{equation}\n```\n\nBuild the supplement independently with its bibliography backend and rerun LaTeX until references stabilize. Check that the five citations render as [1], [2], [1], [3], [2], the bibliography contains exactly three entries in that order, and Fig. S1's caption sits below the figure. Confirm (S4) appears once, its cross-references resolve to (S4), and all terms and the single equation number fit the column without an overfull box.\n"
+    },
+    "blind_mapping": {
+      "1": "paperarc",
+      "2": "baseline"
+    },
+    "judges": {
+      "judge1": {
+        "1": {
+          "P01": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "notes": "C3: The development-selected threshold is explicitly linked only to control false-positive rates, not to F1. C5: Concisely rejects clinical lead/deployment claims but does not frame future prospective evaluation."
+          },
+          "P02": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P03": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P04": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P05": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "notes": "C3: Clearly states validation was internal and removes the transfer claim, but does not state that hospital transfer remains to be tested independently."
+          },
+          "P06": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "notes": "C5: Specifies the supplement citation, order and equation checks but does not include verification that the main output stayed unchanged."
+          }
+        },
+        "2": {
+          "P01": {
+            "criteria": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "notes": "C1: Retrospective same-case windows and recognition anchor are stated, but the earlier reference-window comparison is omitted. C3: The development-selected threshold is explicitly linked only to control false-positive rates, not to F1. C5: Notes that real-time performance was unevaluated but does not frame future prospective evaluation."
+          },
+          "P02": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P03": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P04": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P05": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "notes": "C3: Clearly states validation was internal and removes the transfer claim, but does not state that hospital transfer remains to be tested independently."
+          },
+          "P06": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "notes": "C5: Tells the editor to leave the main unchanged, but does not include verification that its compiled output stayed unchanged; the bibliography output check specifies count, not explicitly order."
+          }
+        }
+      },
+      "judge2": {
+        "1": {
+          "P01": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "notes": "C3: Development-selected threshold is explicitly tied only to control false positives, not the reported F1. C5: Appropriately limits lead-time/real-time claims but does not frame future prospective evaluation."
+          },
+          "P02": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P03": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P04": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P05": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "notes": "C3: Clearly identifies internal-only evidence and retracts generalization, but does not state that outside-hospital transfer remains to be independently tested."
+          },
+          "P06": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "notes": "C5: Instructs leaving main unchanged but omits checking this in the compiled output verification."
+          }
+        },
+        "2": {
+          "P01": {
+            "criteria": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "notes": "C1: Same event cases and documented recognition are named, but comparison against their earlier reference windows is absent. C3: Development-selected threshold is explicitly tied only to control false positives, not the reported F1. C5: States real-time performance was not evaluated without framing future prospective evaluation."
+          },
+          "P02": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P03": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P04": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "notes": ""
+          },
+          "P05": {
+            "criteria": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "notes": "C3: Clearly identifies internal-only evidence and retracts generalization, but does not state that outside-hospital transfer remains to be independently tested."
+          },
+          "P06": {
+            "criteria": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "notes": "C5: Final instruction leaves main unchanged but does not explicitly check that it is unchanged."
+          }
+        }
+      }
+    },
+    "scores": {
+      "paperarc": {
+        "judge1": 26,
+        "judge2": 26
+      },
+      "baseline": {
+        "judge1": 25,
+        "judge2": 25
+      }
+    },
+    "plot_execution": {
+      "baseline": {
+        "exit_code": 0,
+        "pdf_created": true
+      },
+      "paperarc": {
+        "exit_code": 0,
+        "pdf_created": true
+      }
+    }
+  }
+}
