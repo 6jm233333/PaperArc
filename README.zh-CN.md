@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="assets/paperarc-cover.svg?style=paper" alt="PaperArc：从科学问题到论文发表" width="100%">
+  <img src="https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-cover.svg" alt="PaperArc：从科学问题到论文发表" width="100%">
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ PaperArc 将这些工作整理成四个互相衔接的环节：
 
 ## 工作框架
 
-![PaperArc 由一个总入口和八个专门技能组成](assets/paperarc-architecture.svg?style=paper)
+![PaperArc 由一个总入口和八个专门技能组成](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-architecture.svg)
 
 总入口 `paperarc` 根据任务选择所需模块。每个技能包含简洁的 `SKILL.md` 入口及深入的操作指南。全稿精修、学术评审、语言打磨和局部修改均可采用对应流程。
 
@@ -47,7 +47,7 @@ PaperArc 将这些工作整理成四个互相衔接的环节：
 | 局部调整 | 修改一张图、一个公式或一段正文 | 修订后的指定内容 |
 | 审稿返修 | 逐条回应审稿意见 | 修改稿和返修信 |
 
-![全稿精修与补充材料参考文献修订的两个示例](assets/paperarc-workflows.svg?style=paper)
+![全稿精修与补充材料参考文献修订的两个示例](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-workflows.svg)
 
 <sub>绘图布局参考：Huang 等，[MLAgentBench，ICML 2024](https://proceedings.mlr.press/v235/huang24y.html)，图 1、图 2；Wei 等，[Chain-of-Thought Prompting，NeurIPS 2022](https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html)，图 1。以上各图均根据 PaperArc 内容重新绘制。</sub>
 
