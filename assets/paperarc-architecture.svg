@@ -1,65 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="514" viewBox="0 0 1200 514">
-<defs><marker id="arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#000"/></marker></defs>
-<rect width="1200" height="514" fill="#fff"/>
-<g font-family="Times New Roman, Liberation Serif, serif" fill="#000" stroke="none">
-<text x="18" y="29" font-size="25" text-anchor="start" fill="#000" font-weight="bold">(a)</text>
-<text x="170" y="29" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">Researcher</text>
-<text x="598" y="29" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">PaperArc agent</text>
-<text x="1030" y="29" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">Research workspace</text>
-<rect x="24" y="47" width="286" height="394" rx="0" fill="#fafafa" stroke="#000" stroke-width="1.5"/>
-<rect x="328" y="47" width="540" height="394" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
-<rect x="888" y="47" width="288" height="394" rx="0" fill="#fafafa" stroke="#000" stroke-width="1.5"/>
-<text x="167" y="80" font-size="24" text-anchor="middle" fill="#000" font-weight="bold">Request</text>
-<rect x="44" y="98" width="246" height="104" rx="0" fill="#fff" stroke="#000" stroke-width="1.25"/>
-<text x="58" y="125" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Full manuscript</text>
-<text x="58" y="153" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Scientific review</text>
-<text x="58" y="181" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Targeted revision</text>
-<text x="167" y="246" font-size="24" text-anchor="middle" fill="#000" font-weight="bold">Source materials</text>
-<rect x="44" y="264" width="246" height="132" rx="0" fill="#fff" stroke="#000" stroke-width="1.25"/>
-<text x="58" y="291" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Paper and supplement</text>
-<text x="58" y="319" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Results and code</text>
-<text x="58" y="347" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Reviewer comments</text>
-<text x="58" y="375" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Venue instructions</text>
-<path d="M310 127 L328 127" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
-<rect x="347" y="65" width="502" height="52" rx="0" fill="#e3e3e3" stroke="#000" stroke-width="1.5"/>
-<text x="598" y="97" font-size="25" text-anchor="middle" fill="#000" font-weight="bold">paperarc: Scope and skill selection</text>
-<path d="M598 117 L598 150" stroke="#000" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
-<rect x="346" y="151" width="504" height="268" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
-<text x="598" y="180" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Specialist skill library</text>
-<rect x="364" y="194" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<rect x="606" y="194" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<text x="477" y="223" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Discovery</text>
-<text x="719" y="223" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Argument</text>
-<rect x="364" y="246" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<rect x="606" y="246" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<text x="477" y="275" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Proof</text>
-<text x="719" y="275" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Evidence</text>
-<rect x="364" y="298" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<rect x="606" y="298" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<text x="477" y="327" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Narrative</text>
-<text x="719" y="327" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Visuals</text>
-<rect x="364" y="350" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<rect x="606" y="350" width="226" height="43" rx="0" fill="#efefef" stroke="#000" stroke-width="1.0"/>
-<text x="477" y="379" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Typeset</text>
-<text x="719" y="379" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Submit</text>
-<path d="M868 126 L888 126" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
-<path d="M888 375 L868 375" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
-<text x="1032" y="80" font-size="24" text-anchor="middle" fill="#000" font-weight="bold">Available tools</text>
-<rect x="907" y="98" width="250" height="29" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="1032" y="120" font-size="21" text-anchor="middle" fill="#000" font-weight="normal">Literature retrieval</text>
-<rect x="907" y="133" width="250" height="29" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="1032" y="155" font-size="21" text-anchor="middle" fill="#000" font-weight="normal">Computation</text>
-<rect x="907" y="168" width="250" height="29" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="1032" y="190" font-size="21" text-anchor="middle" fill="#000" font-weight="normal">Source editing</text>
-<rect x="907" y="203" width="250" height="29" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="1032" y="225" font-size="21" text-anchor="middle" fill="#000" font-weight="normal">Plotting and rendering</text>
-<text x="1032" y="269" font-size="24" text-anchor="middle" fill="#000" font-weight="bold">Artifacts</text>
-<rect x="907" y="285" width="250" height="111" rx="0" fill="#fff" stroke="#000" stroke-width="1.25"/>
-<text x="921" y="312" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Verified citations</text>
-<text x="921" y="336" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Checked derivations</text>
-<text x="921" y="360" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Figures and reports</text>
-<text x="921" y="384" font-size="21" text-anchor="start" fill="#000" font-weight="normal">Revised manuscript</text>
-<path d="M1032 441 V475 H168 V441" stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
-<rect x="438" y="459" width="320" height="34" rx="0" fill="#fff" stroke="#fff" stroke-width="0"/>
-<text x="598" y="482" font-size="22" text-anchor="middle" fill="#000" font-weight="normal">Researcher reviews the deliverables</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="437" viewBox="0 0 1160 437" role="img"><title>PaperArc skill architecture</title><desc>A compatible research agent selects specialists through PaperArc. Its tools access research materials and produce artifacts; no autonomous execution is implied by the skill library. Layout reference: Yang et al., SWE-agent, NeurIPS 2024, Fig. 1. Original PaperArc illustration; no source artwork copied.</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker></defs><rect width="1160" height="437" fill="white"/><g font-family="Times New Roman, Liberation Serif, serif">
+<rect x="18" y="19" width="226" height="370" rx="8" fill="#F2F4F6" stroke="#92A0A9" stroke-width="1.3"/>
+<rect x="267" y="19" width="588" height="370" rx="8" fill="#FDF9F1" stroke="#B9A889" stroke-width="1.3"/>
+<rect x="878" y="19" width="264" height="370" rx="8" fill="#F1F5EE" stroke="#91A68B" stroke-width="1.3"/>
+<text x="131" y="50" font-size="24" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">Research agent</text>
+<rect x="41" y="70" width="181" height="65" rx="5" fill="white" stroke="#A0AAB1" stroke-width="1"/>
+<text x="131" y="94" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">Author request</text>
+<text x="131" y="116" font-size="17" font-weight="400" font-style="normal" text-anchor="middle" fill="#000">Question or draft</text>
+<line x1="131" y1="135" x2="131" y2="171" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="43" y="172" width="177" height="58" rx="5" fill="#DEEAF4" stroke="#587B9D" stroke-width="1.25"/>
+<text x="131.5" y="196.63000000000002" font-size="19" font-weight="400" font-style="normal" text-anchor="middle" fill="#000">Codex / Claude</text>
+<text x="131.5" y="217.91000000000003" font-size="19" font-weight="400" font-style="normal" text-anchor="middle" fill="#000">or compatible agent</text>
+<line x1="131" y1="230" x2="131" y2="261" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="41" y="262" width="181" height="93" rx="5" fill="white" stroke="#A0AAB1" stroke-width="1"/>
+<text x="131" y="286" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">Agent tools</text>
+<text x="54" y="309" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Search · code · editing</text>
+<text x="54" y="332" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Render · calculation</text>
+<text x="561" y="50" font-size="24" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">PaperArc skill interface</text>
+<rect x="409" y="66" width="304" height="42" rx="5" fill="#F5E8D2" stroke="#A68651" stroke-width="1.25"/>
+<text x="561.0" y="93.72" font-size="21" font-weight="400" font-style="normal" text-anchor="middle" fill="#000">paperarc  ·  Coordinator</text>
+<line x1="561" y1="109" x2="561" y2="117" stroke="#333" stroke-width="1.35"/>
+<line x1="300" y1="117" x2="822" y2="117" stroke="#a98446" stroke-width="1.1"/>
+<line x1="300" y1="117" x2="300" y2="127" stroke="#333" stroke-width="1.35"/>
+<line x1="822" y1="117" x2="822" y2="127" stroke="#333" stroke-width="1.35"/>
+<text x="561" y="131" font-size="15" font-weight="400" font-style="italic" text-anchor="middle" fill="#000">Select the relevant specialists</text>
+<rect x="285" y="136" width="264" height="51" rx="4" fill="#DEEAF4" stroke="#587B9D" stroke-width="1.1"/>
+<text x="295" y="156" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">discovery</text>
+<text x="295" y="175" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Literature &amp; venues</text>
+<rect x="568" y="136" width="264" height="51" rx="4" fill="#DEEAF4" stroke="#587B9D" stroke-width="1.1"/>
+<text x="578" y="156" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">argument</text>
+<text x="578" y="175" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Question &amp; novelty</text>
+<rect x="285" y="195" width="264" height="51" rx="4" fill="#F5E8D2" stroke="#A68651" stroke-width="1.1"/>
+<text x="295" y="215" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">proof</text>
+<text x="295" y="234" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Theory &amp; algorithms</text>
+<rect x="568" y="195" width="264" height="51" rx="4" fill="#F5E8D2" stroke="#A68651" stroke-width="1.1"/>
+<text x="578" y="215" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">evidence</text>
+<text x="578" y="234" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Experiments &amp; statistics</text>
+<rect x="285" y="254" width="264" height="51" rx="4" fill="#E1ECD9" stroke="#668956" stroke-width="1.1"/>
+<text x="295" y="274" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">narrative</text>
+<text x="295" y="293" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Scientific writing</text>
+<rect x="568" y="254" width="264" height="51" rx="4" fill="#E1ECD9" stroke="#668956" stroke-width="1.1"/>
+<text x="578" y="274" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">visuals</text>
+<text x="578" y="293" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Figures &amp; tables</text>
+<rect x="285" y="313" width="264" height="51" rx="4" fill="#F5E1DD" stroke="#AD7769" stroke-width="1.1"/>
+<text x="295" y="333" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">typeset</text>
+<text x="295" y="352" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">LaTeX &amp; Word</text>
+<rect x="568" y="313" width="264" height="51" rx="4" fill="#F5E1DD" stroke="#AD7769" stroke-width="1.1"/>
+<text x="578" y="333" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">submit</text>
+<text x="578" y="352" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Review &amp; publication</text>
+<rect x="285" y="374" width="552" height="1" rx="0" fill="#C5BBA8" stroke="none" stroke-width="0"/>
+<text x="1010" y="50" font-size="24" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">Research materials</text>
+<rect x="896" y="70" width="228" height="82" rx="4" fill="white" stroke="#A9B8A5" stroke-width="1"/>
+<path d="M910,85 H941.2 L949,92.8 V136 H910 Z M941.2,85 V92.8 H949" fill="#E1ECD9" stroke="#333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="915.46" y1="100.3" x2="943.54" y2="100.3" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="107.695" x2="940.42" y2="107.695" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="115.09" x2="945.49" y2="115.09" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="122.48499999999999" x2="935.74" y2="122.48499999999999" stroke="#777" stroke-width="1"/>
+<text x="961" y="95" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">Source material</text>
+<text x="961" y="118" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Papers · notes</text>
+<text x="961" y="138" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Data · code</text>
+<rect x="896" y="166" width="228" height="82" rx="4" fill="white" stroke="#A9B8A5" stroke-width="1"/>
+<path d="M910,181 H941.2 L949,188.8 V232 H910 Z M941.2,181 V188.8 H949" fill="#E1ECD9" stroke="#333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="916.24" y1="221.8" x2="942.37" y2="221.8" stroke="#333" stroke-width="0.9"/>
+<line x1="916.24" y1="221.8" x2="916.24" y2="195.79" stroke="#333" stroke-width="0.9"/>
+<rect x="919.75" y="210.58" width="3.9000000000000004" height="11.22" rx="0" fill="#DEEAF4" stroke="#587B9D" stroke-width="0.8"/>
+<rect x="927.16" y="203.95" width="3.9000000000000004" height="17.849999999999998" rx="0" fill="#DEEAF4" stroke="#587B9D" stroke-width="0.8"/>
+<rect x="934.57" y="196.81" width="3.9000000000000004" height="24.99" rx="0" fill="#DEEAF4" stroke="#587B9D" stroke-width="0.8"/>
+<text x="961" y="191" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">Research evidence</text>
+<text x="961" y="214" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Results · proofs</text>
+<text x="961" y="234" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Tables and figures</text>
+<rect x="896" y="262" width="228" height="82" rx="4" fill="white" stroke="#A9B8A5" stroke-width="1"/>
+<path d="M910,277 H941.2 L949,284.8 V328 H910 Z M941.2,277 V284.8 H949" fill="#E1ECD9" stroke="#333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="915.46" y1="292.3" x2="943.54" y2="292.3" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="299.695" x2="940.42" y2="299.695" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="307.09" x2="945.49" y2="307.09" stroke="#777" stroke-width="1"/>
+<line x1="915.46" y1="314.485" x2="935.74" y2="314.485" stroke="#777" stroke-width="1"/>
+<text x="961" y="287" font-size="18" font-weight="700" font-style="normal" text-anchor="start" fill="#000">Publication files</text>
+<text x="961" y="310" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">LaTeX · Word · PDF</text>
+<text x="961" y="330" font-size="16" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Response letter</text>
+<line x1="221" y1="197" x2="266" y2="197" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<line x1="855" y1="197" x2="878" y2="197" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M878,309 H864 V417 H249 V309 H223" fill="none" stroke="#333" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="439" y="400" width="235" height="24" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<text x="556" y="417" font-size="16" font-weight="400" font-style="italic" text-anchor="middle" fill="#000">Evidence and artifact feedback</text>
 </g></svg>

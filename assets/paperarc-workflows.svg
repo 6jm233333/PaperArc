@@ -1,34 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
-<defs><marker id="arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#000"/></marker></defs>
-<rect width="1200" height="420" fill="#fff"/>
-<g font-family="Times New Roman, Liberation Serif, serif" fill="#000" stroke="none">
-<text x="18" y="29" font-size="25" text-anchor="start" fill="#000" font-weight="bold">(b)</text>
-<text x="302" y="30" font-size="27" text-anchor="middle" fill="#000" font-weight="bold">Whole-manuscript refinement</text>
-<text x="898" y="30" font-size="27" text-anchor="middle" fill="#000" font-weight="bold">Targeted revision</text>
-<rect x="24" y="60" width="556" height="190" rx="12" fill="#fff" stroke="#000" stroke-width="1.4"/>
-<rect x="42" y="43" width="176" height="32" rx="5" fill="#e7e7e7" stroke="#000" stroke-width="1.2"/>
-<text x="130" y="66" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Research input</text>
-<rect x="24" y="280" width="556" height="113" rx="12" fill="#fff" stroke="#000" stroke-width="1.4"/>
-<rect x="42" y="263" width="176" height="32" rx="5" fill="#e7e7e7" stroke="#000" stroke-width="1.2"/>
-<text x="130" y="286" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Expected output</text>
-<rect x="620" y="60" width="556" height="190" rx="12" fill="#fff" stroke="#000" stroke-width="1.4"/>
-<rect x="638" y="43" width="176" height="32" rx="5" fill="#e7e7e7" stroke="#000" stroke-width="1.2"/>
-<text x="726" y="66" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Research input</text>
-<rect x="620" y="280" width="556" height="113" rx="12" fill="#fff" stroke="#000" stroke-width="1.4"/>
-<rect x="638" y="263" width="176" height="32" rx="5" fill="#e7e7e7" stroke="#000" stroke-width="1.2"/>
-<text x="726" y="286" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">Expected output</text>
-<text x="43" y="105" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Request: Refine my paper for the target journal.</text>
-<text x="43" y="136" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Input: Draft manuscript, supplement and results.</text>
-<text x="43" y="169" font-size="23" text-anchor="start" fill="#000" font-weight="bold">Selected skills:</text>
-<text x="43" y="200" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Argument, Evidence, Narrative, Typeset</text>
-<text x="43" y="231" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Coordinator: paperarc</text>
-<text x="43" y="321" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Revised manuscript and supplement;</text>
-<text x="43" y="352" font-size="23" text-anchor="start" fill="#000" font-weight="normal">scientific argument, prose and layout aligned.</text>
-<text x="639" y="105" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Request: Fix the supplementary references.</text>
-<text x="639" y="136" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Input: Supplement and venue requirements.</text>
-<text x="639" y="169" font-size="23" text-anchor="start" fill="#000" font-weight="bold">Selected skill:</text>
-<text x="639" y="200" font-size="23" text-anchor="start" fill="#000" font-weight="normal">paperarc-discovery</text>
-<text x="639" y="231" font-size="22" text-anchor="start" fill="#000" font-weight="normal">Rebuild citation order and compile.</text>
-<text x="639" y="321" font-size="23" text-anchor="start" fill="#000" font-weight="normal">Corrected supplement bibliography;</text>
-<text x="639" y="352" font-size="23" text-anchor="start" fill="#000" font-weight="normal">the rest of the manuscript remains unchanged.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="357" viewBox="0 0 1160 357" role="img"><title>Three worked research examples</title><desc>Illustrative examples adapted from PaperArc’s case library, not empirical model evaluation. Layout reference: Shinn et al., Reflexion, NeurIPS 2023, Fig. 1. Original PaperArc case content and illustration; no source artwork copied.</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker></defs><rect width="1160" height="357" fill="white"/><g font-family="Times New Roman, Liberation Serif, serif">
+<text x="85" y="26" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">Cases</text>
+<rect x="163" y="6" width="312" height="30" rx="4" fill="#F1F2F3" stroke="#848484" stroke-width="0.9"/>
+<text x="319.0" y="27" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">1. Scientific argument</text>
+<rect x="489" y="6" width="312" height="30" rx="4" fill="#F1F2F3" stroke="#848484" stroke-width="0.9"/>
+<text x="645.0" y="27" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">2. Mathematical proof</text>
+<rect x="815" y="6" width="312" height="30" rx="4" fill="#F1F2F3" stroke="#848484" stroke-width="0.9"/>
+<text x="971.0" y="27" font-size="19" font-weight="700" font-style="normal" text-anchor="middle" fill="#000">3. Supplement references</text>
+<text x="137" y="89.5" font-size="19" font-weight="700" font-style="normal" text-anchor="end" fill="#000">Input</text>
+<line x1="141" y1="96.5" x2="141" y2="141.5" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="163" y="49" width="312" height="69" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="489" y="49" width="312" height="69" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="815" y="49" width="312" height="69" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<text x="137" y="160.5" font-size="19" font-weight="700" font-style="normal" text-anchor="end" fill="#000">Issue</text>
+<line x1="141" y1="167.5" x2="141" y2="199.5" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="163" y="124" width="312" height="61" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="489" y="124" width="312" height="61" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="815" y="124" width="312" height="61" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<text x="137" y="218.5" font-size="19" font-weight="700" font-style="normal" text-anchor="end" fill="#000">Specialist</text>
+<line x1="141" y1="225.5" x2="141" y2="266.0" stroke="#333" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="163" y="191" width="312" height="43" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="489" y="191" width="312" height="43" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="815" y="191" width="312" height="43" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<text x="137" y="285.0" font-size="19" font-weight="700" font-style="normal" text-anchor="end" fill="#000">Output</text>
+<rect x="163" y="240" width="312" height="78" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="489" y="240" width="312" height="78" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<rect x="815" y="240" width="312" height="78" rx="3" fill="white" stroke="#696969" stroke-width="1"/>
+<text x="173" y="69" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Recall: 0.72 → 0.77 on a</text>
+<text x="173" y="88" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">document retrieval task.</text>
+<text x="499" y="69" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">P(x=1)=P(y=1)=0.5.</text>
+<text x="499" y="88" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Claim: P(x=y=1)=0.25.</text>
+<text x="825" y="69" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Main bibliography: A, B, C, D.</text>
+<text x="825" y="88" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Supplement: B, D, B, A.</text>
+<rect x="170" y="128" width="298" height="20" rx="1" fill="#F5E1DD" stroke="none" stroke-width="0"/>
+<text x="173" y="144" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Claims general-purpose reasoning</text>
+<text x="173" y="163" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">without a matching evaluation.</text>
+<rect x="496" y="128" width="298" height="20" rx="1" fill="#F5E1DD" stroke="none" stroke-width="0"/>
+<text x="499" y="144" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Independence was not specified.</text>
+<text x="499" y="163" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">The joint probability can vary.</text>
+<rect x="822" y="128" width="298" height="20" rx="1" fill="#F5E1DD" stroke="none" stroke-width="0"/>
+<text x="825" y="144" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Independent numeric bibliography</text>
+<text x="825" y="163" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">must follow first occurrence.</text>
+<rect x="169" y="194" width="300" height="37" rx="2" fill="#DEEAF4" stroke="none" stroke-width="0"/>
+<text x="173" y="208" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">paperarc-argument</text>
+<text x="173" y="227" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">+ evidence, narrative</text>
+<rect x="495" y="194" width="300" height="37" rx="2" fill="#DEEAF4" stroke="none" stroke-width="0"/>
+<text x="499" y="208" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">paperarc-proof</text>
+<rect x="821" y="194" width="300" height="37" rx="2" fill="#DEEAF4" stroke="none" stroke-width="0"/>
+<text x="825" y="208" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">paperarc-discovery</text>
+<rect x="170" y="244" width="298" height="20" rx="1" fill="#E1ECD9" stroke="none" stroke-width="0"/>
+<text x="173" y="260" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">Retrieval improvement: +0.05.</text>
+<text x="173" y="279" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Keep task, measurements and</text>
+<text x="173" y="298" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">evidence aligned.</text>
+<rect x="496" y="244" width="298" height="20" rx="1" fill="#E1ECD9" stroke="none" stroke-width="0"/>
+<text x="499" y="260" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">Sharp feasible interval [0, 0.5].</text>
+<text x="499" y="279" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Under independence: 0.25.</text>
+<rect x="822" y="244" width="298" height="20" rx="1" fill="#E1ECD9" stroke="none" stroke-width="0"/>
+<text x="825" y="260" font-size="17" font-weight="700" font-style="normal" text-anchor="start" fill="#000">B → [1], D → [2], A → [3].</text>
+<text x="825" y="279" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">C is unused in the supplement.</text>
+<text x="825" y="298" font-size="17" font-weight="400" font-style="normal" text-anchor="start" fill="#000">Main references stay unchanged.</text>
+<text x="645" y="344" font-size="17" font-weight="400" font-style="italic" text-anchor="middle" fill="#000">Illustrative inputs and worked outputs from the PaperArc research library.</text>
 </g></svg>
