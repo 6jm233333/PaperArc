@@ -1,6 +1,6 @@
 # Research and manuscript templates
 
-These are working structures for researchers and agents. Replace bracketed fields with project evidence, remove sections that do not serve the scientific question, and follow the actual venue instructions. Use the templates as reusable decision records and draft structures; a completed manuscript should read naturally without bracketed fields.
+Fill the templates with the study’s own evidence and follow the target publication’s format. Use them to build natural, coherent manuscript sections.
 
 ## A. Formulating a research question
 
@@ -26,7 +26,7 @@ One-sentence draft: [Existing approach] addresses [task] under [condition]. We s
 | [Claim 2] | [Citation] | [Change] | [Experiment with alternative explanation] | [Location] |
 | [Claim 3] | [Citation] | [Change] | [Scope or independent validation] | [Location] |
 
-A claim is ready when the evidence directly addresses its stated scope.
+Connect each claim to its direct supporting evidence.
 
 ### T03. Literature comparison
 
@@ -125,7 +125,7 @@ Template contribution: We [establish, develop, measure] [specific advance] for [
 
 Theme: [technical line]. Earlier methods [common approach and result] ([sources]). Recent work develops [specific innovation] ([sources]). They address [scope], while [specific question] remains [unresolved or under-characterized]. The present work examines [precise distinction].
 
-Use the source for its actual result. Combine closely related studies into a comparison of ideas rather than listing papers one by one.
+Use the source for its actual result. Synthesize closely related studies as a comparison of ideas.
 
 ### T12. Methods
 
@@ -147,7 +147,7 @@ For each research question:
 4. Describe the observed pattern or failure, including trade-offs.
 5. Explain the result's scientific meaning without introducing unsupported mechanisms.
 
-If the confidence interval crosses zero, describe the estimate and uncertainty rather than asserting a reliable difference.
+If the confidence interval crosses zero, describe the estimate and its uncertainty.
 
 ### T14. Discussion and conclusion
 
@@ -200,7 +200,7 @@ Use the actual venue template for table title position, numbering and float plac
 
 **Change in manuscript:** [Section/page/line/figure/table, actual revised text or summary.]
 
-If a requested experiment has not been performed, explain the actual response and avoid reporting invented results.
+Describe completed analyses and evidence in the response.
 
 ### T19. Supplement alignment
 
@@ -222,5 +222,5 @@ Use independent numbering only when the target format calls for it. Retain the r
 - Response letter: [when revising]
 - Submission requirements: [official template, page limit, anonymity, file types]
 
-Complete the actual deliverables and inspect rendered pages; do not treat file creation alone as successful compilation.
+Compile the requested files and inspect their rendered pages.
 

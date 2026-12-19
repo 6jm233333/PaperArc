@@ -1,6 +1,6 @@
 # Worked research cases
 
-The following are original, synthetic exercises for using the skills. All example measurements are illustrative; they are not published experimental findings. The [award-paper study library](award-cases.md) gives real published examples to study, while [research templates](templates.md) provide fillable structures.
+These original exercises use illustrative measurements and give worked solutions for each skill. The [award-paper study library](award-cases.md) gives real published examples to study, while [research templates](templates.md) provide fillable structures.
 
 Each case gives a problem, a focused agent instruction, and a usable target answer or artifact. Start with the relevant specialist; combine skills only when the task requires it.
 
@@ -20,7 +20,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc for a targeted Figure 2 correction.
 
-**Worked outcome:** Call visuals only; correct the label, regenerate the figure from its source, preserve values and geometry, and verify the location in the compiled document. Do not rewrite the method or alter other figures.
+**Worked outcome:** Call visuals only; correct the label, regenerate the figure from its source, preserve values and geometry, and verify the location in the compiled document. Preserve the method and other figures.
 
 ## Discovery
 
@@ -30,7 +30,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-discovery to map related work and identify the actual difference.
 
-**Worked outcome:** Search for local attention, expressive capacity, and hybrid attention using task-specific terms. Read the verified closest papers, including [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/). Build a table comparing assumptions, objectives, and evidence. Rewrite the novelty around the verified difference instead of a first-ever claim.
+**Worked outcome:** Search for local attention, expressive capacity, and hybrid attention using task-specific terms. Read the verified closest papers, including [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/). Build a table comparing assumptions, objectives, and evidence. Rewrite the novelty around the verified difference around the verified difference.
 
 ### C04. Standalone supplement bibliography
 
@@ -38,7 +38,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-discovery to repair only the supplement bibliography.
 
-**Worked outcome:** Preserve first-occurrence order B, D, A and map to [1], [2], [1], [3]. Remove unreferenced C from this separate list. Do not change the main bibliography or reuse its numbers as supplemental numbering.
+**Worked outcome:** Preserve first-occurrence order B, D, A and map to [1], [2], [1], [3]. Remove unreferenced C from this separate list. Preserve the main bibliography and use independent numbering for the supplement.
 
 ## Argument
 
@@ -50,7 +50,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Worked outcome:** Separate established model components from the new evaluation design. Describe the contribution as a benchmark or empirical finding if the scenarios reveal previously unmeasured errors. State the exact existing evaluation limitation and map the novel cases to a measurable answer.
 
-### C06. A high average hides failure at a decision boundary
+### C06. A high average hides failure on changed decisions
 
 **Input:** In 100 matched context pairs, 90 preserve the reference decision and 10 require it to change. The system is correct on all 90 unchanged pairs and zero of 10 changed pairs.
 
@@ -84,7 +84,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-evidence to compute the equal-unit paired loss improvement and specify uncertainty.
 
-**Worked outcome:** Differences are [0.05, 0.02, 0.05]; mean improvement 0.04. Bootstrap paired units together (not individual predictions) when observations within units are dependent. Three units illustrate the estimator; they do not establish broad generalization.
+**Worked outcome:** Differences are [0.05, 0.02, 0.05]; mean improvement 0.04. Bootstrap paired units together (not individual predictions) when observations within units are dependent. The three units illustrate the estimator.
 
 ### C10. A confounded ablation
 
@@ -102,9 +102,9 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-narrative to write a concise abstract result and contribution.
 
-**Worked outcome:** “Event extraction from records requires identifying both the event and its temporal position. We introduce a time-aware extraction method and evaluate it against a matched chronology-agnostic baseline. On the held-out records, exact match increases from 0.61 to 0.68.” Extend with the actual method and dataset details when supplied; do not introduce external robustness.
+**Worked outcome:** “Event extraction from records requires identifying both the event and its temporal position. We introduce a time-aware extraction method and evaluate it against a matched chronology-agnostic baseline. On the held-out records, exact match increases from 0.61 to 0.68.” Extend with the actual method and dataset details when supplied; describe the evaluated cohort.
 
-### C12. Avoid a false trade-off in discussion
+### C12. Explain a mixed outcome
 
 **Input:** Model reduces hard-block errors from 12 to 3 but increases uncertain cases wrongly released from 4 to 9.
 
@@ -156,7 +156,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-submit to draft a response and make the smallest truthful revision.
 
-**Worked outcome:** Explain the existing split and held-out results, clarify which generalization claim they support, and revise overbroad wording. State that the external experiment has not been conducted. Do not claim a new result or a data source.
+**Worked outcome:** Explain the existing split and held-out results, clarify which generalization claim they support, and revise overbroad wording. State that the external experiment has not been conducted. Report only the available analysis.
 
 ### C18. Revision consistency across artifacts
 
@@ -164,7 +164,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-submit to reconcile the affected paper, supplement, and reviewer response using the corrected result.
 
-**Worked outcome:** 79/100 equals 79%. Update the affected claims, table references, abstract, and response letter consistently. Preserve unrelated measurements and report the specific bug correction rather than passing it off as a new experiment.
+**Worked outcome:** 79/100 equals 79%. Update the affected claims, table references, abstract, and response letter consistently. Preserve unrelated measurements and report the specific bug correction using the actual analysis.
 
 ## Apply these cases to a new manuscript
 

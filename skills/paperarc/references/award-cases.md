@@ -1,8 +1,8 @@
 # Award paper study library (2022–2026)
 
-This curated reading bank connects research-writing decisions to actual conference-awarded papers. It is a study library, not a claim that reproducing an award paper's structure will secure acceptance. Award names follow the official conference announcements. The transferable questions are PaperArc's own commentary. Open the original paper before adopting a method, claim, figure organization, or specific evaluation design.
+Study these conference-awarded papers for research framing, mathematical insight, experimental design, and communication. Award names follow official conference announcements. The reading questions and transfer suggestions are independently developed for PaperArc.
 
-For wider discovery, see [Top-Conference-Best-Papers](https://github.com/FeijiangHan/Top-Conference-Best-Papers), a community index. Verify the award and proceedings entry independently. Use the primary paper's page, figure, table, theorem, or supplement as the source anchor. Citation and award status differ from methodological relevance.
+For wider discovery, see [Top-Conference-Best-Papers](https://github.com/FeijiangHan/Top-Conference-Best-Papers), a community index. Verify the award and proceedings entry independently. Use the primary paper's page, figure, table, theorem, or supplement as the source anchor. Choose the sources that address the scientific question.
 
 ## ICLR
 
@@ -40,7 +40,7 @@ Official awards: [2022](https://blog.neurips.cc/2022/11/21/announcing-the-neurip
 | --- | --- | --- | --- |
 | 2023 Outstanding Paper | [Learning-Rate-Free Learning by D-Adaptation](https://openreview.net/forum?id=GXZ6cT5cvY) | Method with a practical constraint and analytical guarantee | Identify the unavailable tuning parameter, define the desired guarantee, and compare against properly matched tuned baselines. |
 | 2023 Outstanding Paper | [A Watermark for Large Language Models](https://openreview.net/forum?id=aX8ig9X2a7) | Statistical test plus implementable method | Specify null, alternative, detection statistic, test errors, and which information is available at deployment. |
-| 2023 Outstanding Paper | [Generalization on the Unseen, Logic Reasoning and Degree Curriculum](https://openreview.net/forum?id=3dqwXb1te4) | Controlled OOD design | Define the withheld cases before model fitting and report behavior on the intended shift rather than random test splits alone. |
+| 2023 Outstanding Paper | [Generalization on the Unseen, Logic Reasoning and Degree Curriculum](https://openreview.net/forum?id=3dqwXb1te4) | Controlled OOD design | Define the withheld cases before model fitting and report behavior on the intended distribution shift. |
 | 2026 Outstanding Paper | [The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models](https://proceedings.mlr.press/v306/ni26e.html) | Testing an appealing but unverified assumption | Formulate the assumed benefit, compare controlled alternatives, then distinguish mechanism, efficiency, and downstream outcomes. |
 | 2026 Outstanding Paper | [High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions](https://proceedings.mlr.press/v306/chen26p.html) | Tight theoretical guarantees for algorithms | State error measure, regularity assumptions and computational cost together; separate the most general result from stronger special-case results. |
 
@@ -50,7 +50,7 @@ Official awards: [2023](https://icml.cc/Conferences/2023/Awards), [2026](https:/
 
 | Year / recognition | Published paper | What to study | Apply it to your manuscript |
 | --- | --- | --- | --- |
-| 2023 Best Paper | [Do Androids Laugh at Electric Sheep? Humor “Understanding” Benchmarks from The New Yorker Caption Contest](https://aclanthology.org/2023.acl-long.41/) | Operationalizing an abstract capability | Define what a successful prediction means, use multiple complementary tasks, and avoid conflating proxy scores with the broad ability. |
+| 2023 Best Paper | [Do Androids Laugh at Electric Sheep? Humor “Understanding” Benchmarks from The New Yorker Caption Contest](https://aclanthology.org/2023.acl-long.41/) | Operationalizing an abstract capability | Define what a successful prediction means, use multiple complementary tasks, and define the relationship between proxy scores and the underlying capability. |
 | 2023 Best Paper | [What the DAAM: Interpreting Stable Diffusion Using Cross Attention](https://aclanthology.org/2023.acl-long.310/) | Method interpretation and visual explanation | Match qualitative panels to a quantitative validation question, with examples that reveal behavior as well as limitations. |
 | 2023 Best Paper | [From Pretraining Data to Language Models to Downstream Tasks: Tracking the Trails of Political Biases Leading to Unfair NLP Models](https://aclanthology.org/2023.acl-long.656/) | Multi-stage empirical analysis | Track a measurable property through data, model, and task stages, preserving units and separating association from causation. |
 | 2026 Best Paper | [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/) | Complementarity between two mechanisms | Establish which cases each method covers, exhibit non-subsumption, then evaluate the combined system under a shared setup. |
@@ -62,7 +62,7 @@ Official awards: [2023](https://2023.aclweb.org/program/best_papers/), [2026](ht
 
 | Year / recognition | Published paper | What to study | Apply it to your manuscript |
 | --- | --- | --- | --- |
-| 2024 Best Paper | [Backward Lens: Projecting Language Model Gradients into the Vocabulary Space](https://aclanthology.org/2024.emnlp-main.142/) | Mapping an internal quantity to interpretable representations | Define the projection and units; test whether the interface reveals the mechanism rather than selecting appealing examples. |
+| 2024 Best Paper | [Backward Lens: Projecting Language Model Gradients into the Vocabulary Space](https://aclanthology.org/2024.emnlp-main.142/) | Mapping model gradients to interpretable representations | Define the projection and units; use mechanism-specific comparisons. |
 | 2024 Best Paper | [Pretraining Data Detection for Large Language Models: A Divergence-based Calibration Method](https://aclanthology.org/2024.emnlp-main.300/) | Calibration of an imperfect diagnostic signal | Compare calibrated and uncalibrated decisions on fixed data; report the operating point and failure cases. |
 | 2024 Best Paper | [An image speaks a thousand words, but can everyone listen? On image transcreation for cultural relevance](https://aclanthology.org/2024.emnlp-main.573/) | Human-grounded visual evaluation | Define the target property and criteria for success; use representative qualitative panels and explicit judgment rules. |
 | 2025 Best Paper | [Infini-gram mini: Exact n-gram Search at the Internet Scale with FM-Index](https://aclanthology.org/2025.emnlp-main.1268/) | Exactness and practical scalability | Separate indexing cost from query cost, and show runtime, memory, and correctness under comparable workloads. |
@@ -96,7 +96,7 @@ Official awards: [2025](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-aw
 2. Read the abstract and introduction for question, prior assumption, gap, contribution, and evidence. Map each part to a specific passage.
 3. Read the methods and main results. Record the closest baseline, matched conditions, primary outcome, uncertainty, and negative evidence.
 4. Inspect the actual figures at publication size. Identify the information each panel encodes and its source data, not just its visual style.
-5. Extract a reusable structural principle and instantiate it with the new project's own claims, methods, and evidence. Never copy original prose, experimental numbers, or a diagram without appropriate permission and attribution.
+5. Extract a reusable structural principle, instantiate it with the project's own claims, methods and evidence, and cite any adapted material appropriately.
 
 Use [research templates](templates.md) for application, and [worked examples](examples.md) for practice. The [community index](https://github.com/FeijiangHan/Top-Conference-Best-Papers) includes many additional venues and award years, including CVPR and ECCV.
 
