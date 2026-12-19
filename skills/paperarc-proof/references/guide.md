@@ -24,3 +24,14 @@ Restate the proposition with its hypotheses and conclusion clearly separated. Ju
 Choose extremal cases relevant to the problem. Examples include zero probabilities or weights, empty sets and singletons, two objects and larger sets, identical values, tied optima, full matches and no matches, minimum and maximum budgets, and extreme dependence. For constructions that rely on sorting, normalization, independence, integrality, or available capacity, verify these requirements in every case covered by the result.
 
 Compute the total cost of each operation from its cost per call and its call count. Pay particular attention to sorting, preprocessing, implicit enumeration, input reads, solver calls, and the number of recursive states. Identify the input parameter governing each complexity claim. If the core algorithm consumes precomputed sufficient quantities, report preprocessing and core solution costs separately.
+
+
+## Standalone practice case
+
+**Input.** A theorem states every feasible solution reaches a bound, but its proof constructs only one feasible solution that reaches it.
+
+**Target response.** Separate universal validity from attainability. A single witness establishes attainability only after a proof that no feasible solution falls outside the bound.
+
+**Reusable template fields.** Object | assumptions | universal bound | attaining example | input and cost
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
