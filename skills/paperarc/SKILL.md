@@ -1,41 +1,42 @@
 ---
 name: paperarc
-description: Coordinate scholarly manuscript refinement across journal and conference submissions, from research arguments and evidence to writing, visuals, typesetting and final delivery; use for complete or multi-stage paper tasks.
+description: Coordinate scientific research and publication preparation across literature, novelty, proofs, experiments, writing, visuals, layout, and manuscript revision.
 ---
 
-# PaperArc: Research writing and publishing skills
+# PaperArc
 
-Make research contributions clear, rigorous and readable. Refine the researcher’s manuscript according to the requested task. Write in the language requested by the researcher.
+Connect the research question, argument, evidence and manuscript. Choose the relevant tasks and work with the author's current material.
 
-## Select scope first
-- **Targeted:** if the request names a paragraph, figure, formula, citation, or supplement, change only that item and directly affected content.
-- **Polish:** keep the established scientific story, method, evidence, and approved figures; fix substantiated issues.
-- **Deep refinement:** when requested, examine novelty, mathematical or empirical support, argument, prose, visual design and venue requirements in that order.
-- **Review/revision:** give evidence-based reviewer findings for review-only requests; for a revision, act on the requested points.
+## Choose a workflow
 
-## Load only relevant PaperArc skills
+- **Research development:** discover related work, establish the gap, design a method or formal result, and plan the decisive evidence.
+- **Full manuscript:** refine the scientific argument, supporting theory and experiments; write the sections, prepare figures and layout, then organize the final files.
+- **Review and revision:** identify consequential issues, prioritize concrete revisions, and respond to the requested comments.
+- **Focused task:** use the specialist for a single paragraph, formula, citation, figure, table, or supplement.
 
-| Task | Skill |
-|---|---|
-| Find literature, venue requirements, verify citations | [paperarc-discovery](../paperarc-discovery/SKILL.md) |
-| Evaluate novelty and scientific contribution | [paperarc-argument](../paperarc-argument/SKILL.md) |
-| Check proofs, definitions and algorithms | [paperarc-proof](../paperarc-proof/SKILL.md) |
-| Plan or check experiments, statistics and results | [paperarc-evidence](../paperarc-evidence/SKILL.md) |
-| Write and refine manuscript sections | [paperarc-narrative](../paperarc-narrative/SKILL.md) |
-| Design, translate or refine visual figures and tables | [paperarc-visuals](../paperarc-visuals/SKILL.md) |
-| Format formulas, algorithms and paper layout | [paperarc-typeset](../paperarc-typeset/SKILL.md) |
-| Revise, reconcile supplement and prepare final files | [paperarc-submit](../paperarc-submit/SKILL.md) |
+## Skills
 
-For a full-paper task, load the applicable skills in the order above. For a focused task, select the relevant specialist and its detailed guide. Use the available search, document, computation, plotting and rendering tools to produce the requested manuscript.
+| Task | Specialist |
+| --- | --- |
+| Literature, related work, venue and citations | [paperarc-discovery](../paperarc-discovery/SKILL.md) |
+| Scientific gap, novelty and contribution | [paperarc-argument](../paperarc-argument/SKILL.md) |
+| Definitions, proofs, bounds and algorithms | [paperarc-proof](../paperarc-proof/SKILL.md) |
+| Experimental design, baselines and statistics | [paperarc-evidence](../paperarc-evidence/SKILL.md) |
+| Academic writing | [paperarc-narrative](../paperarc-narrative/SKILL.md) |
+| Publication figures and tables | [paperarc-visuals](../paperarc-visuals/SKILL.md) |
+| Equations, LaTeX and Word layout | [paperarc-typeset](../paperarc-typeset/SKILL.md) |
+| Reviewer responses and submission package | [paperarc-submit](../paperarc-submit/SKILL.md) |
 
-## Scientific writing
-Build the paper around its principal finding. State the research object, contribution and evidence directly; integrate essential scientific conditions into the definition, method or result. Use verified research results, genuine sources and established author information. Keep the scientific meaning and approved figures intact during polishing.
+Load the specialists relevant to the task. For a whole-paper refinement, move from the contribution and evidence through expression and presentation. For each result, preserve the actual scientific meaning, source data, units, assumptions and references.
 
-Deliver the requested artifacts. Compile and inspect the actual manuscript pages for layout work; reconcile affected references, figures and values. See [example requests](references/examples.md).
+## Research library
 
-## Choose the specialist by task
-A single task such as "correct the citation numbering in the supplement" uses discovery, followed by typeset when the layout needs adjustment. "Change figure labels" needs visuals, then a rendered placement check if the source is edited. "The main result seems weak" needs argument plus evidence to decide whether there is a scientific issue; address the specific scientific question. When working on a complete paper, move from the central research claim through its evidence to expression and design.
+- [Award-winning papers](references/award-cases.md): 37 official conference-awarded examples with methodological reading questions.
+- [Research templates](references/templates.md): 20 fillable scientific writing and research structures.
+- [Worked cases](references/examples.md): 18 synthetic examples with prompts and concrete solutions.
 
-## Applied reference library
+Choose the nearest example by contribution type. Learn from the original publication's evidence, organization and figures; adapt the structure to the author's own research.
 
-For a concrete research or writing task, select the relevant [worked case](references/examples.md) and [research template](references/templates.md). For deeper research framing, choose papers of the same contribution type from the [award-paper study library](references/award-cases.md), then consult the original publication and its actual evidence. The library is organized by venue, year, award, methodological focus and transfer question. Load only the relevant entries.
+## Deliverables
+
+Complete the requested manuscript, figure, analysis, or revision. Compile or render the final artifact where its format requires it, and verify affected values, citations and layout.
