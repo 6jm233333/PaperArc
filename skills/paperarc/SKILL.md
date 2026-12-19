@@ -1,42 +1,71 @@
 ---
 name: paperarc
-description: Coordinate scientific research and publication preparation across literature, novelty, proofs, experiments, writing, visuals, layout, and manuscript revision.
+description: Develop scientific questions and refine research manuscripts from literature and theory through experiments, writing, figures, layout, review and publication. Use for whole-paper work, research plans, multi-part revisions, or routing a focused task to the relevant specialist.
 ---
 
 # PaperArc
 
-Connect the research question, argument, evidence and manuscript. Choose the relevant tasks and work with the author's current material.
+Start with the author's material and intended scientific contribution. Produce the requested research or publication artifact, using only the specialists needed for the task.
 
 ## Choose a workflow
 
-- **Research development:** discover related work, establish the gap, design a method or formal result, and plan the decisive evidence.
-- **Full manuscript:** refine the scientific argument, supporting theory and experiments; write the sections, prepare figures and layout, then organize the final files.
-- **Review and revision:** identify consequential issues, prioritize concrete revisions, and respond to the requested comments.
-- **Focused task:** use the specialist for a single paragraph, formula, citation, figure, table, or supplement.
+| Request | First action | Route |
+| --- | --- | --- |
+| Develop a research idea | Identify the object, unresolved question and closest work | discovery → argument → proof or evidence |
+| Evaluate a manuscript | Identify the central claim and decisive supporting result | argument → discovery, proof or evidence as relevant |
+| Refine a complete draft | Read the latest main text and supplement together | argument → proof/evidence → narrative → visuals/typeset → submit |
+| Respond to reviewers | Extract each reviewer request and locate its affected material | submit → relevant specialists → targeted typeset |
+| Improve a single item | Find the specified paragraph, equation, plot, table or reference list | Select the matching specialist only |
 
-## Skills
+The author's requested deliverable controls the scope. A point edit goes straight to the specified item. An assessment returns findings and exact proposed changes; a revision updates the supplied source when available.
 
-| Task | Specialist |
-| --- | --- |
-| Literature, related work, venue and citations | [paperarc-discovery](../paperarc-discovery/SKILL.md) |
-| Scientific gap, novelty and contribution | [paperarc-argument](../paperarc-argument/SKILL.md) |
-| Definitions, proofs, bounds and algorithms | [paperarc-proof](../paperarc-proof/SKILL.md) |
-| Experimental design, baselines and statistics | [paperarc-evidence](../paperarc-evidence/SKILL.md) |
-| Academic writing | [paperarc-narrative](../paperarc-narrative/SKILL.md) |
-| Publication figures and tables | [paperarc-visuals](../paperarc-visuals/SKILL.md) |
-| Equations, LaTeX and Word layout | [paperarc-typeset](../paperarc-typeset/SKILL.md) |
-| Reviewer responses and submission package | [paperarc-submit](../paperarc-submit/SKILL.md) |
+## Collect the material
 
-Load the specialists relevant to the task. For a whole-paper refinement, move from the contribution and evidence through expression and presentation. For each result, preserve the actual scientific meaning, source data, units, assumptions and references.
+- Question, contribution, target venue and intended deliverable.
+- Current manuscript, supplement, figure/table sources, reference database and recorded results, according to the task.
+- For new research, the available datasets, computational resources, closest papers and feasible evaluation.
+- For a revision, the review letter and relevant current files.
+- For a stylistic change, an accepted paper by the author or a comparable published example when available.
 
-## Research library
+Resolve ordinary missing details from the material and official sources. Ask for a decision when alternatives would change the research question, actual measurements, experiment design, or intended deliverable.
 
-- [Award-winning papers](references/award-cases.md): 37 official conference-awarded examples with methodological reading questions.
-- [Research templates](references/templates.md): 20 fillable scientific writing and research structures.
-- [Worked cases](references/examples.md): 18 synthetic examples with prompts and concrete solutions.
+## Connect the science to the paper
 
-Choose the nearest example by contribution type. Learn from the original publication's evidence, organization and figures; adapt the structure to the author's own research.
+1. **Define the question.** State the scientific object, unresolved distinction and its consequence. Identify the closest existing result and exact advance.
+2. **Choose the decisive support.** For theory, formulate the theorem and proof obligations. For an empirical claim, identify the matched comparison, unit of analysis, observed effect and uncertainty. For a dataset, specify capability, construction, evaluation and documented coverage.
+3. **Build from the support.** Write the contribution around the demonstrated result, using its actual conditions. Organize the introduction, methods, results and discussion around that contribution. Use the same symbols, denominators and terminology throughout.
+4. **Design the communication.** Give each figure or table a scientific purpose, select a comparable published layout, and render it from the relevant source. Match the venue's formatting requirements.
+5. **Finish the requested artifact.** Reconcile changed values and references across affected sections and files. Compile the manuscript, inspect the affected pages and return the usable result.
 
-## Deliverables
+For a manuscript whose science is already established, start at step 3. For an unclear or unsupported claim, work on step 2 before polishing the prose. If the requested revision uses existing evidence, derive the strongest statement that follows from it and identify any genuinely new study as future work.
 
-Complete the requested manuscript, figure, analysis, or revision. Compile or render the final artifact where its format requires it, and verify affected values, citations and layout.
+## Specialists
+
+| Skill | Load for | Main output |
+| --- | --- | --- |
+| [paperarc-discovery](../paperarc-discovery/SKILL.md) | Literature, related work, venue selection, citation lists | Closest-paper comparison and verified sources |
+| [paperarc-argument](../paperarc-argument/SKILL.md) | Scientific gap, novelty, contributions and story | Research question and claim-to-evidence map |
+| [paperarc-proof](../paperarc-proof/SKILL.md) | Definitions, theorems, bounds, algorithms | Proof, counterexample or corrected proposition |
+| [paperarc-evidence](../paperarc-evidence/SKILL.md) | Experimental design, baselines, statistics and findings | Comparison design or computed results |
+| [paperarc-narrative](../paperarc-narrative/SKILL.md) | Abstract, introduction, methods, results and discussion | Revised section or coherent draft |
+| [paperarc-visuals](../paperarc-visuals/SKILL.md) | Scientific diagrams, plots and tables | Editable figure source and publication export |
+| [paperarc-typeset](../paperarc-typeset/SKILL.md) | Equations, LaTeX, Word, cross-references and formatting | Compiled and readable manuscript |
+| [paperarc-submit](../paperarc-submit/SKILL.md) | Review, point-by-point response, supplement and final package | Revised manuscript and corresponding publication files |
+
+Carry forward the research question, selected source passages, evidence locations, key definitions and requested output when moving between specialists. Reuse existing work and tools; load only the relevant references.
+
+## Work with published examples
+
+- [Award paper library](references/award-cases.md): 37 awarded papers and focused reading routes for research design, evidence and presentation.
+- [Research templates](references/templates.md): 20 fillable structures from question to final package.
+- [Worked cases](references/examples.md): 20 worked exercises showing both focused and integrated use.
+
+Select an example by contribution type and the problem it solves. Read its primary paper and relevant figure, table, theorem or method; transfer its structural principle to the author's own research.
+
+## Example: manuscript and supplement
+
+**Request:** A retrieval manuscript reports recall rising from 0.72 to 0.77 on a fixed test collection. The abstract claims general-purpose reasoning. The supplement has repeated citations; the target requires independent numeric references.
+
+**Route:** argument → evidence → narrative; discovery → typeset for the supplement.
+
+**Result:** Center the manuscript on retrieval effectiveness in the tested collection; report the five-percentage-point recall gain, then explain the actual retrieval mechanism. Preserve the observed measurements. Renumber the supplement by its citation order and compile it independently, leaving the main bibliography unchanged.
