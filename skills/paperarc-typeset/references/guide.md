@@ -40,3 +40,14 @@ F(x) &= A(x)+B(x) \\
 Keep the equation number intact. Align line breaks at equalities or operators and preserve all symbols and mathematically equivalent intermediate definitions. Manage cross-references with `\label` and `\ref` or `\eqref`, or with template-specific commands. Place figure, table, and algorithm labels where LaTeX assigns their intended numbers.
 
 In Word, use the document's styles, native tables, column settings, and equation objects. Repeat table headers and use **Keep with next** for headings or captions as appropriate. Preserve page margins and numbering. Use a uniform caption style and automatic numbering. Align centered equations and right-aligned numbers with separate tab stops or equivalent layout controls so the center and right edge remain independent. Keep both on the same baseline. Use editable equation objects for MathType requests and identify the delivered object type. For translation or side-by-side reading, match values, labels, and symbols to the source.
+
+
+## Standalone practice case
+
+**Input.** A wide results table contains six metrics with precision up to five decimals, many zero columns and duplicated headers.
+
+**Target response.** Group comparable metrics, reduce supported presentation precision consistently, and remove duplicated headers. Retain meaningful zero values and source precision, choose spanning width if needed, then render.
+
+**Reusable template fields.** Element | target-format rule | actual issue | exact edit | rendered check
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
