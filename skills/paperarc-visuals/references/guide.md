@@ -40,3 +40,14 @@ Place legends in open space, at a clear edge, or outside the panels as a shared 
 - **Ablations:** Put the full model alongside variants that remove or replace one component at a time. Define check marks, defaults, and the metrics that explain each change. Summarize redundant zero columns in prose when useful and retain zero-error observations that support the main conclusion.
 - **Large tables:** Move secondary configurations and detailed strata to the supplement. Keep the primary comparisons and essential conditions in the paper. Group related metrics under multilevel headers and repeat headers across page breaks according to the template. Preserve units and precision through appropriate widths and grouping.
 - **Summary statistics:** Specify whether entries compare means, gains, or errors. If cells omit the percent sign, put the unit in the column header. Label mean plus or minus standard deviation and confidence intervals separately. Calculate differences from unrounded values and explain the convention in a short note.
+
+
+## Standalone practice case
+
+**Input.** Two panels compare models under different data subsets, but one uses raw counts and the other uses proportions.
+
+**Target response.** Keep explicit denominators and units. Use proportions or counts consistently only if this serves the question; separate panels and axes if distinct estimands must remain.
+
+**Reusable template fields.** Panel | scientific question | data source | encoding | labels | intended size
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
