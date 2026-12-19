@@ -1,20 +1,42 @@
 ---
 name: paperarc-discovery
-description: "Find and verify research literature, compare related methods, check target venue requirements, and fix manuscript or supplement citations and bibliographies."
+description: Find and verify scientific literature, benchmark related methods, assess publication venue fit, and prepare citations and bibliographies.
 ---
 
-# Discovery: Literature and venue fit
+# Literature and publication fit
 
-1. Identify the field, paper type, venue/track and submission stage. Check current official author instructions and authentic published PDFs. Separate rules from customary presentation; verify anonymity, page limits, reference style, supplement conventions and fees only where relevant.
-2. Search by the actual task, closest mathematical or methodological structure, and comparable data/evaluation; follow seminal papers and recent work in both citation directions. For a deep pass, target 8 to 12 relevant papers and read 3 to 5 full texts when access permits; for local edits search only what is needed.
-3. Prefer primary evidence from publishers, proceedings, DOI registries and discipline indexes. Read the actual definitions, assumptions, conclusions and comparable performance to establish novelty and support. Distinguish published, accepted and preprint status.
-4. Match each citation to the particular claim it supports. Verify author order, title, venue, year, volume, pages/article number and DOI. Deduplicate bibliography entries, retain cited works, and preserve their meaningful citations throughout the text. Align every claim with its supporting evidence.
-5. Follow the official reference style. For an independently numbered supplement, retain only cited items and number in first-appearance order. For a shared bibliography, preserve its mapping. Identify citation IDs from the bibliography commands and distinguish them from mathematical expressions. Rebuild bibliography and check the actual output if changing source.
-6. For a venue recommendation, rank topical fit and article evidence before prestige. Use current authoritative listings for indexing, rankings, fees and deadlines.
+## Search and read
 
-For concrete search strategies, comparison of accepted-paper structure, citation placement and handling main/supplement bibliographies, read [the detailed guide](references/guide.md). Use an available academic search tool, official publisher pages and accessible PDFs; no third-party named skill is required.
+Search from three complementary angles: the research task, the mathematical or methodological mechanism, and the dataset or application setting. Trace influential references and later works that cite them. For full-paper revision, select around 8–12 representative papers and read the closest 3–5 full texts where available.
 
-## Concrete search and bibliography workflow
-Build queries around (1) the exact research problem and object, (2) the mathematical or methodological mechanism and its synonyms, (3) the nearest datasets or evaluation setting. Use a general scholarly index for discovery and publisher/DOI or field-specific sources for confirmation. Refine with backward and forward citation traversal when the closest predecessor is unclear. Use relevant findings and comparable conditions to select the citations that advance the paper’s argument.
+Use direct sources such as publisher pages, conference proceedings, DOI registries, Crossref, OpenAlex, DBLP and subject indexes. Record title, authors, year, venue, DOI or stable URL. Distinguish conference papers, published journal articles and preprints. Verify the argument's key claim in the original paper's definition, method, table, figure or theorem.
 
-For BibTeX manuscripts that already compile, [scripts/bib_order.py](scripts/bib_order.py) lists ordered citation keys from an actual.aux file, including nested auxiliary files. Use it on a compiled BibTeX main or supplement build with explicit citation keys, retain the cited entries, and rebuild with the correct style. For Biber use the actual.bcf and biber output; for Word use its citation manager. For an independent numbered supplement, verify first citations after compiling. Shared styles retain the intended mapping.
+Choose papers for technical relevance. For award-winning examples, consult the coordinator's paper library if installed and open the original publication. Compare their problem framing, actual evaluation and visual composition with the current manuscript.
+
+| Reference | Task and conditions | Contribution | Evidence location | Relevance to this study |
+| --- | --- | --- | --- | --- |
+| Published work | Information and setting | New finding or mechanism | Figure/table/theorem | Direct comparison or background |
+
+## Venue fit
+
+Read the current official author instructions and templates for the submission track. Check article type, deadlines, page limit and what counts toward it, anonymity, citation style, supplement rules, figure formats and fees. Verify CAS and JCR classifications, CCF category and indexing using appropriate current sources when relevant. Match venue scope and accepted research types to the manuscript's scientific contribution and evidence.
+
+## References
+
+- Place each citation beside the claim it supports. Group representative studies by technical or scientific theme.
+- Keep citation metadata consistent. Deduplicate versions and identify the published form when available.
+- For numeric styles, number by first appearance when the venue uses citation order. For author-date styles, follow the official ordering.
+- For an independent supplement, include works cited within it and apply its own prescribed numbering; for a shared bibliography, follow the template's shared mapping.
+- Include citations in prose, captions, notes and appendices; rebuild the bibliography and inspect the compiled document.
+
+### Example
+
+A supplement cites B, D, B and A, with independent first-appearance numbering. Its bibliography is B, D, A; the citation sequence is [1], [2], [1], [3]. The main document retains its own mapping.
+
+The optional [citation order helper](bib_order.py) reads citation keys from a compiled BibTeX AUX file:
+
+```bash
+python bib_order.py supplement.aux
+```
+
+Deliver a verified comparison, venue recommendation or revised bibliography according to the request.
