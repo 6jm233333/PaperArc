@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="assets/paperarc-cover.svg" alt="PaperArc research task, coordinator, and output" width="100%">
+  <img src="assets/paperarc-cover.svg?style=paper" alt="PaperArc research task, coordinator, and output" width="100%">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ The toolkit is organized around tasks common to scientific publishing, across di
 
 ## How it works
 
-![PaperArc architecture: one coordinator and eight specialist skills across research, evidence, communication, and finalization.](assets/paperarc-architecture.svg)
+![PaperArc architecture: one coordinator and eight specialist skills across research, evidence, communication, and finalization.](assets/paperarc-architecture.svg?style=paper)
 
 The coordinator, `paperarc`, selects an appropriate scope and loads the relevant specialists. Each skill contains a concise `SKILL.md` entry point and a companion guide for in-depth procedures and examples. The same collection supports a full manuscript refinement, a scientific review, a language polish, or a precise correction.
 
@@ -45,7 +45,7 @@ The coordinator, `paperarc`, selects an appropriate scope and loads the relevant
 | Targeted edit | Fix one figure, equation, paragraph, or bibliography | The requested artifact and directly affected content |
 | Reviewer revision | Resolve revision comments using the existing evidence | Point-by-point response and updated manuscript |
 
-![Two example workflows: coordinated manuscript refinement and targeted supplemental bibliography revision.](assets/paperarc-workflows.svg)
+![Two example workflows: coordinated manuscript refinement and targeted supplemental bibliography revision.](assets/paperarc-workflows.svg?style=paper)
 
 <sub>Figure layout references: Huang et al., [MLAgentBench, ICML 2024](https://proceedings.mlr.press/v235/huang24y.html), Figs. 1–2; Wei et al., [Chain-of-Thought Prompting, NeurIPS 2022](https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html), Fig. 1. All diagrams were redrawn for PaperArc.</sub>
 
