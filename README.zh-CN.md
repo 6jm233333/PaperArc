@@ -49,6 +49,8 @@ PaperArc 将这些工作整理成四个互相衔接的环节：
 
 ![全稿精修与补充材料参考文献修订的两个示例](assets/paperarc-workflows.svg)
 
+<sub>绘图布局参考：Huang 等，[MLAgentBench，ICML 2024](https://proceedings.mlr.press/v235/huang24y.html)，图 1、图 2；Wei 等，[Chain-of-Thought Prompting，NeurIPS 2022](https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html)，图 1。以上各图均根据 PaperArc 内容重新绘制。</sub>
+
 ## 技能导航
 
 | Skill | 核心任务 | 典型成果 |

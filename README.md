@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="assets/paperarc-cover.svg" alt="PaperArc: from a research question to publication" width="100%">
+  <img src="assets/paperarc-cover.svg" alt="PaperArc research task, coordinator, and output" width="100%">
 </p>
 
 <p align="center">
@@ -46,6 +46,8 @@ The coordinator, `paperarc`, selects an appropriate scope and loads the relevant
 | Reviewer revision | Resolve revision comments using the existing evidence | Point-by-point response and updated manuscript |
 
 ![Two example workflows: coordinated manuscript refinement and targeted supplemental bibliography revision.](assets/paperarc-workflows.svg)
+
+<sub>Figure layout references: Huang et al., [MLAgentBench, ICML 2024](https://proceedings.mlr.press/v235/huang24y.html), Figs. 1–2; Wei et al., [Chain-of-Thought Prompting, NeurIPS 2022](https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html), Fig. 1. All diagrams were redrawn for PaperArc.</sub>
 
 ## Skill index
 
