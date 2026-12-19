@@ -1,32 +1,53 @@
 ---
 name: paperarc-narrative
-description: "Write or refine scholarly titles, abstracts, introductions, related work, methods, results, discussions and conclusions; improve natural scholarly language while preserving facts."
+description: Write and refine titles, abstracts, introductions, related work, methods, results, discussion, conclusions and natural academic prose.
 ---
 
-# Narrative: Scholarly writing
+# Academic narrative
 
-## Section-specific revision
-- **Title:** make the task and distinctive result/mechanism legible; remove vague adjectives and unsupported claims of novelty. Prefer short titles.
-- **Abstract:** task → existing limitation → research question → mechanism or theorem → decisive evidence under explicit conditions → what the finding enables. Respect venue length and structured format.
-- **Introduction:** enter the actual task early. Explain what exists, its specific limiting assumption, a small controlled example, the underlying obstacle and how the proposed mechanism solves it. Contributions directly answer the research question.
-- **Related work:** organize by research question or technical approach, synthesize representative findings and connect the exact remaining problem to this work. Cite at the supported claim; include genuine seminal work.
-- **Methods:** specify inputs, outputs and available information; explain the mechanism before equations and implementation. Distinguish training, inference and evaluation.
-- **Results:** lead each group with the question and primary evidence, then explain what the comparison indicates. Discuss the decisive comparison in the text. If performance trades off against safety or reliability, state both sides.
-- **Discussion:** explain mechanisms or plausible interpretations, alternative explanations, implications, limits and concrete next steps. Explain what the results mean. Separate tested mechanisms from hypotheses.
-- **Conclusion:** close the original question with the strongest demonstrated finding, and its scientific significance.
+Write around the principal scientific finding. Use direct sentences, exact technical terms and a clear logical sequence. Match the target publication's conventions and the researcher's style.
 
-## Academic voice
-Write with exact subjects, concrete verbs and stable scientific terminology. Each paragraph develops one claim or explanation. Support scientific claims with their appropriate result, figure, proof or source. Choose verbs and qualifiers that match the strength of evidence. Use commas, colons, parentheses and short sentences for punctuation; state each proposition directly and express genuine comparisons with their conditions and values. Replace empty transitions, repeated summaries and promotional language with information about the actual task, mechanism or result. Preserve the author's technical voice, facts and numerical values.
+## Manuscript sections
 
-Read [the detailed guide](references/guide.md) for paragraph-by-paragraph writing, examples of unhelpful prose and better alternatives, and section-specific structures.
+| Section | Structure |
+| --- | --- |
+| Title | Research object, action and distinctive contribution; concise and searchable |
+| Abstract | Task, specific knowledge gap, proposed mechanism, main finding and significance |
+| Introduction | Research problem, prior result, unresolved question, technical reason, contribution and evidence |
+| Related work | Organize by theme; compare the mechanisms, findings and assumptions of representative sources |
+| Methods | Define inputs, outputs and task; explain the mechanism, formalize it and specify the protocol |
+| Results | Research question, central comparison, observed effect with units and uncertainty, interpretation |
+| Discussion | What the findings reveal, plausible explanation, connections to prior work and scientific implications |
+| Conclusion | Direct answer to the central question, principal contribution and strongest finding |
 
-## Write the strongest accurate sentence
-Lead with the central finding. State the study population, information setting or mathematical conditions as part of the proposition. Place genuine unresolved scientific questions in the relevant discussion once. Express the result with the precision supported by the evidence.
+## Strengthen the scientific story
 
-Examples of direct academic sentences (illustrative):
-- Finding: “The method improved retrieval accuracy on both evaluated datasets.”
-- Mechanism: “The decoder scores candidates using the visible evidence and selects the highest-scoring feasible layout.”
-- Trade-off: “The method reduces processing time from 120 to 80 ms, with accuracy of 91% versus 92% for the baseline.”
-- Association: “The two variables were associated in the observational cohort.”
+Open the introduction with the actual problem and why it matters. Explain what earlier approaches establish and the precise remaining question. A small controlled example can make the gap tangible. Introduce the proposed mechanism as the response to that difficulty. Present the contributions as the scientific advances established by the methods and evidence.
 
-Light polishing improves the existing sentences while preserving scientific meaning. Structural revision reorganizes the argument around verified evidence. Preserve the author’s technical register, notation and meaningful qualifiers. Choose sentence structures and terms that express the actual content.
+For theory, emphasize the mathematical object, difficulty, theorem and computational implications. For empirical work, identify the population or dataset, comparison, outcome, effect, uncertainty and meaningful conditions. For system studies, connect the architecture to a measurable property and its validation.
+
+## Sentence and paragraph craft
+
+- Lead with the scientific point and follow with its evidence. Give each paragraph a coherent role.
+- Use active verbs where they clarify the mechanism; use precise scientific language familiar to the field.
+- Replace generic modifiers and stock transitions with objects, mechanisms or findings. Use full stops, commas, colons or parentheses to structure arguments.
+- Integrate study conditions into definitions, methods and results. Keep important trade-offs, uncertainty and required research disclosures at the relevant place.
+- Preserve numerical results, source citations, notation, units, terminology and meaning during editing.
+- Use consistent abbreviations, grammatical tense, scientific vocabulary and punctuation.
+
+| Weak wording | Concrete revision |
+| --- | --- |
+| With rapid progress, X has received increasing attention. | Introduce the actual scientific task and why it matters. |
+| Existing methods have many limitations. | Name the closest assumption and the unresolved case. |
+| We propose a novel and effective framework. | State the mechanism and what it contributes. |
+| Our method demonstrates superiority and robustness. | Give the observed comparator, estimate, conditions and uncertainty. |
+
+## Example
+
+An abstract spends its first half describing broad progress in AI. Open with the actual scientific object, follow with the specific prior limitation and proposed mechanism, and present the most informative result.
+
+## Working template
+
+Task → Specific gap → Mechanism → Observed or proven finding → Significance
+
+Deliver the requested sections with a coherent scientific main line.
