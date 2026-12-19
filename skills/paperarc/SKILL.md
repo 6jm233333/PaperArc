@@ -35,3 +35,7 @@ Deliver the requested artifacts. Compile and inspect the actual manuscript pages
 
 ## Choose the specialist by task
 A single task such as "correct the citation numbering in the supplement" uses discovery, followed by typeset when the layout needs adjustment. "Change figure labels" needs visuals, then a rendered placement check if the source is edited. "The main result seems weak" needs argument plus evidence to decide whether there is a scientific issue; address the specific scientific question. When working on a complete paper, move from the central research claim through its evidence to expression and design.
+
+## Applied reference library
+
+For a concrete research or writing task, select the relevant [worked case](references/examples.md) and [research template](references/templates.md). For deeper research framing, choose papers of the same contribution type from the [award-paper study library](references/award-cases.md), then consult the original publication and its actual evidence. The library is organized by venue, year, award, methodological focus and transfer question. Load only the relevant entries.
