@@ -6,6 +6,11 @@ from shutil import copytree, ignore_patterns
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
+EXPECTED_SKILLS = frozenset({
+    "paperarc", "paperarc-discovery", "paperarc-argument", "paperarc-proof",
+    "paperarc-evidence", "paperarc-narrative", "paperarc-visuals",
+    "paperarc-typeset", "paperarc-submit",
+})
 
 def available():
     return {p.name: p for p in sorted(SKILLS.iterdir())
@@ -18,6 +23,11 @@ def main():
     parser.add_argument("--list", action="store_true")
     args = parser.parse_args()
     found = available()
+    missing = EXPECTED_SKILLS - set(found)
+    unexpected = set(found) - EXPECTED_SKILLS
+    if missing or unexpected:
+        parser.error("Incomplete or unexpected PaperArc collection: missing=" +
+                     ", ".join(sorted(missing)) + "; unexpected=" + ", ".join(sorted(unexpected)))
     if args.list:
         print("\n".join(found))
         return

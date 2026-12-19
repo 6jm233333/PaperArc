@@ -5,12 +5,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
+EXPECTED_SKILLS = frozenset({
+    "paperarc", "paperarc-discovery", "paperarc-argument", "paperarc-proof",
+    "paperarc-evidence", "paperarc-narrative", "paperarc-visuals",
+    "paperarc-typeset", "paperarc-submit",
+})
 
 def main():
     errors = []
     skills = sorted(p for p in SKILLS.iterdir() if p.is_dir())
-    if not skills:
-        errors.append("No skills found")
+    found = {p.name for p in skills if (p / "SKILL.md").is_file()}
+    if found != EXPECTED_SKILLS:
+        errors.append("Skill collection mismatch: missing=" +
+                      ", ".join(sorted(EXPECTED_SKILLS - found)) +
+                      "; unexpected=" + ", ".join(sorted(found - EXPECTED_SKILLS)))
     for p in skills:
         f = p / "SKILL.md"
         if not f.is_file():
@@ -39,7 +47,8 @@ def main():
             target = (f.parent / relative).resolve()
             if not target.is_relative_to(ROOT) or not target.exists():
                 errors.append(f"{p.name}: missing or external local reference {relative}")
-    core = (SKILLS / "paperarc" / "SKILL.md").read_text(encoding="utf-8")
+    core_path = SKILLS / "paperarc" / "SKILL.md"
+    core = core_path.read_text(encoding="utf-8") if core_path.is_file() else ""
     for p in skills:
         if p.name != "paperarc" and f"../{p.name}/SKILL.md" not in core:
             errors.append(f"{p.name}: missing from the coordinator")
