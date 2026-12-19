@@ -1,127 +1,168 @@
 # PaperArc
 
-**From a scientific question to a publication-ready manuscript.**
+<p align="center">
+  <img src="assets/paperarc-cover.svg" alt="PaperArc: from a research question to publication" width="100%">
+</p>
 
-[Chinese README](README.zh-CN.md) · [Skill index](#skill-index) · [Get started](#get-started)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-20897E?style=flat-square" alt="MIT license"></a>
+  <a href="#skill-index"><img src="https://img.shields.io/badge/Agent%20Skills-9-416EAB?style=flat-square" alt="Nine Agent Skills"></a>
+  <a href="https://github.com/6jm233333/PaperArc/actions/workflows/check.yml"><img src="https://github.com/6jm233333/PaperArc/actions/workflows/check.yml/badge.svg" alt="Skill validation"></a>
+</p>
 
-PaperArc is an open-source collection of nine composable Agent Skills for scholarly papers. It combines critical research reasoning, evidence-driven writing, precise scientific graphics, and publication typography without binding researchers to one journal, conference, or discipline.
+<p align="center">
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#skill-index">Skill index</a> ·
+  <a href="#example-prompts">Examples</a>
+</p>
 
-PaperArc loads the relevant part of the scholarly workflow for each request. The coordinator routes whole-paper tasks to the appropriate skills; each specialist also works independently.
+**PaperArc is an open-source research toolkit for AI coding and writing agents, covering the scientific argument, evidence, manuscript, figures, and submission materials.** It connects nine composable Agent Skills into a single workflow. Each specialist can also be called directly for an individual research task, from a mathematical proof to a figure or a bibliography.
+
+## Why PaperArc?
+
+A compelling paper requires more than fluent prose. Its question must matter, its contribution must be clear, its claims must follow from the evidence, and its presentation must let readers see why the result matters.
+
+PaperArc gives research agents a practical workflow for tackling those questions together:
+
+- **Research reasoning:** find the closest literature, formulate a precise gap, and align contributions with the evidence.
+- **Scientific support:** check definitions, mathematical proofs, experimental design, statistics, and the interpretation of results.
+- **Manuscript craft:** build a coherent story from title to conclusion, with clear scientific language and publication-quality figures.
+- **Publication preparation:** bring equations, captions, references, supplementary material, reviewer responses, and final files into alignment.
+
+The toolkit is organized around tasks common to scientific publishing, across disciplines, journals, and conferences.
+
+## How it works
+
+![PaperArc architecture: one coordinator and eight specialist skills across research, evidence, communication, and finalization.](assets/paperarc-architecture.svg)
+
+The coordinator, `paperarc`, selects an appropriate scope and loads the relevant specialists. Each skill contains a concise `SKILL.md` entry point and a companion guide for in-depth procedures and examples. The same collection supports a full manuscript refinement, a scientific review, a language polish, or a precise correction.
+
+| Mode | Typical request | Deliverable |
+| --- | --- | --- |
+| Full manuscript | Refine a paper for a specific venue | Revised manuscript and affected supplements |
+| Scientific review | Evaluate novelty, proof, or empirical evidence | Specific findings and concrete revision priorities |
+| Targeted edit | Fix one figure, equation, paragraph, or bibliography | The requested artifact and directly affected content |
+| Reviewer revision | Resolve revision comments using the existing evidence | Point-by-point response and updated manuscript |
+
+![Two example workflows: coordinated manuscript refinement and targeted supplemental bibliography revision.](assets/paperarc-workflows.svg)
 
 ## Skill index
 
-| Skill | Use it for |
-|---|---|
-| [paperarc](skills/paperarc/SKILL.md) | Coordinate a complete or multi-stage manuscript revision |
-| [paperarc-discovery](skills/paperarc-discovery/SKILL.md) | Literature, venue fit, citations and bibliographies |
-| [paperarc-argument](skills/paperarc-argument/SKILL.md) | Research gaps, novelty, contribution and critical review |
-| [paperarc-proof](skills/paperarc-proof/SKILL.md) | Mathematical definitions, proofs, bounds and algorithms |
-| [paperarc-evidence](skills/paperarc-evidence/SKILL.md) | Experimental design, statistics, baselines and evidence |
-| [paperarc-narrative](skills/paperarc-narrative/SKILL.md) | Section-by-section writing and natural academic language |
-| [paperarc-visuals](skills/paperarc-visuals/SKILL.md) | Motivation figures, pipelines, results plots and tables |
-| [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX / Word layout, equations, captions and rendered pages |
-| [paperarc-submit](skills/paperarc-submit/SKILL.md) | Reviewer responses, supplementary materials and final files |
+| Skill | What it does | Typical outputs |
+| --- | --- | --- |
+| [**paperarc**](skills/paperarc/SKILL.md) | Coordinate research and manuscript work | A complete or multi-stage revision |
+| [paperarc-discovery](skills/paperarc-discovery/SKILL.md) | Literature discovery, venue fit, citations | Related-work map, verified bibliography, venue requirements |
+| [paperarc-argument](skills/paperarc-argument/SKILL.md) | Research gaps, novelty, contribution, critical review | Claim-to-evidence map, scientific story, review findings |
+| [paperarc-proof](skills/paperarc-proof/SKILL.md) | Definitions, proofs, bounds, complexity, pseudocode | Checked derivations, corrected theorem or algorithm |
+| [paperarc-evidence](skills/paperarc-evidence/SKILL.md) | Experimental design, baselines, ablations, statistics | Evaluation plan, effect estimates, result interpretation |
+| [paperarc-narrative](skills/paperarc-narrative/SKILL.md) | Academic writing and section-level refinement | Title, abstract, introduction, methods, results, discussion |
+| [paperarc-visuals](skills/paperarc-visuals/SKILL.md) | Motivation figures, pipelines, quantitative plots, tables | Original schematics, readable figures, consistent tables |
+| [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX and Word formatting, equations, captions, floats | Compiled and visually inspected manuscript |
+| [paperarc-submit](skills/paperarc-submit/SKILL.md) | Revision, supplementary materials, final submission package | Response letter, reconciled manuscript and source files |
 
-## Get started
+## Quick start
 
-Download or clone this project to your computer, then run the optional standard-library Python installer from the repository root:
+PaperArc follows the [Agent Skills specification](https://agentskills.io/). Use it with Codex, Claude Code, or another compatible agent.
+
+### 1. Get the repository
 
 ```bash
-# Install the whole collection into a Codex user's skill directory
-python scripts/install.py --dest ~/.codex/skills
-
-# Or install into a Claude Code user's skill directory
-python scripts/install.py --dest ~/.claude/skills
-
-# Select one specialist only
-python scripts/install.py --dest ~/.codex/skills --only paperarc-proof
-
-# List what is available
-python scripts/install.py --list
+git clone https://github.com/6jm233333/PaperArc.git
+cd PaperArc
 ```
 
-On Windows, use a destination appropriate for your agent, e.g. `$env:USERPROFILE\.codex\skills` in PowerShell. You can also copy the directories under `skills/` manually to your agent's supported skills directory. To use the coordinator, install the whole collection. Restart or refresh skill discovery if your client requires it.
+### 2. Install the skills
 
-For GitHub CLI versions with the skill installer (documented as preview in gh 2.90.0+), run this command from the repository root to install the skills into the current project:
+**Codex**
+
+```bash
+python scripts/install.py --dest ~/.codex/skills
+```
+
+**Claude Code**
+
+```bash
+python scripts/install.py --dest ~/.claude/skills
+```
+
+**Windows PowerShell (Codex)**
+
+```powershell
+python scripts/install.py --dest "$env:USERPROFILE\.codex\skills"
+```
+
+Install one specialist with `--only paperarc-proof`; list available skills with `--list`. The coordinator uses the complete collection. The installer uses the Python standard library and preserves existing skill directories. You can also copy the skill folders manually to your agent's configured directory.
+
+For GitHub CLI versions supporting the preview skill installer, from this repository root:
+
 ```bash
 gh skill install . --from-local --all --agent codex --scope project
 ```
 
-See the [GitHub CLI skill installer](https://cli.github.com/manual/gh_skill_install) for installation options.
+See the [CLI documentation](https://cli.github.com/manual/gh_skill_install). Refresh skill discovery when your client requires it. Search, computation, source editing, and document rendering use the capabilities available to the agent.
 
-PaperArc follows the Agent Skills folder convention: each skill contains a named `SKILL.md` and, when useful, a detailed English guide under `references/`. It is designed for agents that support that format. The actual search, plotting, computation, document editing, and rendering capabilities come from your agent and its environment.
+### 3. Call a skill
 
-Installation copies the self-contained skills to your selected directory. External literature lookup and file creation naturally require suitable capabilities.
+Start with the coordinator for a multi-stage task, or name a specialist for a focused request. The invocation syntax varies by client; pointing the agent to the relevant `SKILL.md` also works.
 
 ## Example prompts
 
-**Full paper**
-```text
-Use $paperarc to refine this manuscript for the target journal.
-Preserve supported results and approved graphics; compile and inspect the final paper.
-```
+| Goal | Prompt |
+| --- | --- |
+| Refine a paper | Use `$paperarc` to refine the manuscript for the target journal. Preserve the supported results and approved graphics, then compile and inspect the final paper. |
+| Assess novelty | Use `$paperarc-argument` to identify the closest prior work, the exact research gap, and the strongest supported contribution. |
+| Verify a proof | Use `$paperarc-proof` to check Theorem 1, its attaining construction, and computational complexity. Identify concrete corrections. |
+| Improve an experiment | Use `$paperarc-evidence` to check the baselines, data splits, uncertainty estimates, and the interpretation of the primary comparison. |
+| Polish the introduction | Use `$paperarc-narrative` to make the research question and methodological contribution clear while preserving the scientific meaning. |
+| Redesign a figure | Use `$paperarc-visuals` to refine Figure 3 for a two-column paper. Preserve its values and color semantics. |
+| Fix the supplement | Use `$paperarc-discovery` to update only the supplement's bibliography according to the venue's actual reference convention. |
+| Prepare a revision | Use `$paperarc-submit` to address the reviewer comments and reconcile the revised manuscript, supplement, and response letter. |
 
-**Theory**
-```text
-Use $paperarc-proof to check the theorem, attainability, and complexity.
-Give concrete fixes for genuine errors; do not invent results.
-```
+More: [coordinator examples](skills/paperarc/references/examples.md).
 
-**Targeted**
-```text
-Use $paperarc-discovery to fix only the supplementary bibliography.
-Follow the intended citation style, retain cited items, and rebuild numbering.
-```
+## Runnable helpers
 
-**Visual**
-```text
-Use $paperarc-visuals to improve Figure 3.
-Keep its underlying data and agreed color semantics; fix legibility and alignment.
-```
+Three small Python utilities support recurring research tasks. They can be used independently of the agent.
 
-Agents may support different explicit skill invocation syntax; pointing them to a skill's `SKILL.md` also works.
+| Tool | Purpose |
+| --- | --- |
+| [`bib_order.py`](skills/paperarc-discovery/scripts/bib_order.py) | Extract first-occurrence citation keys from a compiled LaTeX AUX file. |
+| [`paired_delta.py`](skills/paperarc-evidence/scripts/paired_delta.py) | Estimate an equal-unit paired difference and percentile bootstrap interval. |
+| [`interval_plot.py`](skills/paperarc-visuals/scripts/interval_plot.py) | Generate a point-and-interval plot in vector PDF and PNG from supplied estimates. |
 
-## Design principles
+Each script provides `--help`. The plotting utility requires Matplotlib. [Example inputs](examples/README.md) are synthetic demonstrations.
 
-- Scientific evidence: Ground findings in verified sources and observed results.
-- Scope-sensitive editing: a targeted fix does not trigger an unnecessary full-paper overhaul.
-- Progressive loading: concise entry points and detailed guides are separated to avoid unnecessary context.
-- Publication-specific decisions: official instructions outrank generic formatting habits.
-- Real artifacts: when the agent can edit and render, inspect the rendered document.
-
-## Repository structure
+## Repository
 
 ```text
 PaperArc/
-├── skills/             # Nine individually loadable Agent Skills
-├── scripts/            # Local installer and structural validator
-├── tests/              # Installer and package smoke tests
-├── docs/               # Skill design and usage notes
-├── examples/           # Small synthetic examples
-├── .github/workflows/  # Automated structural checks
+├── skills/              # Coordinator and eight specialists
+├── assets/              # Original vector illustrations
+├── scripts/             # Skill installer and structural validator
+├── tests/               # Installer and helper tests
+├── docs/                # Design and workflow notes
+├── examples/            # Synthetic helper inputs
+├── .github/workflows/   # Continuous integration
 ├── README.md
 ├── README.zh-CN.md
 ├── ACKNOWLEDGMENTS.md
 └── LICENSE
 ```
 
-## Runnable helpers
-
-- [Ordered BibTeX citation keys](skills/paperarc-discovery/scripts/bib_order.py): derives first-occurrence keys from a compiled .aux file.
-- [Paired effect](skills/paperarc-evidence/scripts/paired_delta.py): equal-unit paired differences with a percentile bootstrap interval, for this specific estimand.
-- [Point and interval plot](skills/paperarc-visuals/scripts/interval_plot.py): vector PDF and PNG from supplied estimates and intervals (requires Matplotlib).
-
-[Example input files](examples/README.md) are explicitly synthetic. These helpers are optional and never generate purported empirical data.
-
-Local checks:
+Validate the collection locally:
 
 ```bash
 python scripts/validate.py
 python -m unittest discover -s tests
 ```
 
-These tests validate discovery metadata, relative references and installation behavior. 
+For design details, see [docs/design.md](docs/design.md).
 
-## License
+## Contributing
 
-MIT. See [LICENSE](LICENSE). See [Acknowledgments](ACKNOWLEDGMENTS.md) for design inspiration and the skill format.
+Contributions are welcome: stronger methodological examples, useful writing and visualization workflows, clearer installation instructions, and reproducible helper improvements. Open an issue or pull request with the specific skill or workflow you want to improve.
+
+## License and acknowledgments
+
+PaperArc is released under the [MIT License](LICENSE). We thank the researchers and open-source projects that inspired its design and research methodology; see [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for attribution and source details.

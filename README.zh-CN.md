@@ -1,81 +1,168 @@
 # PaperArc
 
-**让科学问题、论证、论文表达和出版排版真正连成一条主线。**
+<p align="center">
+  <img src="assets/paperarc-cover.svg" alt="PaperArc：从科学问题到论文发表" width="100%">
+</p>
 
-[English](README.md)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-20897E?style=flat-square" alt="MIT 许可证"></a>
+  <a href="#技能导航"><img src="https://img.shields.io/badge/Agent%20Skills-9-416EAB?style=flat-square" alt="9 个科研技能"></a>
+  <a href="https://github.com/6jm233333/PaperArc/actions/workflows/check.yml"><img src="https://github.com/6jm233333/PaperArc/actions/workflows/check.yml/badge.svg" alt="技能验证"></a>
+</p>
 
-PaperArc 是一套面向期刊及会议论文的独立科研 Skills 项目，覆盖理论、方法、实证、统计、科学写作、科研绘图、公式排版及投稿前精修。适用于不同学科和出版商，各模块独立运行。
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#技能导航">技能导航</a> ·
+  <a href="#使用示例">使用示例</a>
+</p>
 
-共包含九个可以独立调用的 Skill。总入口根据任务加载专门模块；局部修改只加载相关指南，避免重做整篇论文。每个模块配有详细英文操作指南。
+**PaperArc 是一套面向 AI 智能体的开源科研技能库，覆盖从科学问题、理论与实验到论文写作、科研绘图和投稿的完整过程。**
 
-| Skill | 主要能力 |
-|---|---|
-| [paperarc](skills/paperarc/SKILL.md) | 全稿或多环节修订总入口 |
-| [paperarc-discovery](skills/paperarc-discovery/SKILL.md) | 真实文献调研、刊会规则、引文和独立附录书目 |
-| [paperarc-argument](skills/paperarc-argument/SKILL.md) | 科学问题、真实研究空白、核心创新与审稿视角 |
-| [paperarc-proof](skills/paperarc-proof/SKILL.md) | 数学定义、推导、紧界、复杂度与伪代码 |
-| [paperarc-evidence](skills/paperarc-evidence/SKILL.md) | 实验对比、消融、统计口径、数据与结果可信性 |
-| [paperarc-narrative](skills/paperarc-narrative/SKILL.md) | 标题、摘要、引言、相关工作、方法、结果、讨论、结论及语言润色 |
-| [paperarc-visuals](skills/paperarc-visuals/SKILL.md) | 动机图、Pipeline、科研结果图、案例图与表格 |
-| [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX、Word、公式、图表、编号、题注与出版版式 |
-| [paperarc-submit](skills/paperarc-submit/SKILL.md) | 逐条返修、正文补充材料一致性、编译及终稿 |
+项目包含九个可组合的 Agent Skills。总入口负责组织复杂任务，八个专门技能也可以独立调用。无论是深化一篇论文的科学贡献，还是调整一张图、核对一个定理或修正一份参考文献，都可以找到对应的工作方法。
 
-## 安装和使用
+## 为什么做 PaperArc？
 
-将仓库放到本地，在仓库目录运行：
+高质量论文既要有值得研究的问题，也要有严谨的论证、可靠的实验和清晰的表达。很多时候，真正耗费科研人员精力的是不断在文献、实验、推导、写作和排版之间切换，并确保它们围绕同一条科学主线展开。
+
+PaperArc 将这些工作整理成四个互相衔接的环节：
+
+- **研究立题：** 找到最相关的研究，明确科学问题、研究空白和创新贡献。
+- **科学论证：** 核对理论推导、实验设计、统计分析及结论的证据。
+- **论文表达：** 梳理论文故事，完善各章节，绘制清晰的高质量科研图表。
+- **投稿准备：** 统一公式、算法、题注、参考文献和补充材料，处理返修并整理终稿。
+
+这些科研任务可以跨学科、跨期刊和会议复用。
+
+## 工作框架
+
+![PaperArc 由一个总入口和八个专门技能组成](assets/paperarc-architecture.svg)
+
+总入口 `paperarc` 根据任务选择所需模块。每个技能包含简洁的 `SKILL.md` 入口及深入的操作指南。全稿精修、学术评审、语言打磨和局部修改均可采用对应流程。
+
+| 工作模式 | 典型任务 | 交付成果 |
+| --- | --- | --- |
+| 全稿精修 | 面向目标刊会打磨完整论文 | 修订稿和相关补充材料 |
+| 学术评审 | 分析创新、理论与实验的质量 | 具体问题和修订优先级 |
+| 局部调整 | 修改一张图、一个公式或一段正文 | 修订后的指定内容 |
+| 审稿返修 | 逐条回应审稿意见 | 修改稿和返修信 |
+
+![全稿精修与补充材料参考文献修订的两个示例](assets/paperarc-workflows.svg)
+
+## 技能导航
+
+| Skill | 核心任务 | 典型成果 |
+| --- | --- | --- |
+| [**paperarc**](skills/paperarc/SKILL.md) | 全稿与多环节总入口 | 跨模块论文修订方案及稿件 |
+| [paperarc-discovery](skills/paperarc-discovery/SKILL.md) | 文献调研、刊会匹配、参考文献 | 相关工作脉络、核实的文献、投稿要求 |
+| [paperarc-argument](skills/paperarc-argument/SKILL.md) | 科学问题、研究空白、创新评审 | 贡献与证据对应关系、论文主线、评审意见 |
+| [paperarc-proof](skills/paperarc-proof/SKILL.md) | 数学定义、证明、紧界、复杂度 | 核对后的推导、定理与算法 |
+| [paperarc-evidence](skills/paperarc-evidence/SKILL.md) | 实验设计、基线、消融、统计 | 实验方案、效应估计、结果分析 |
+| [paperarc-narrative](skills/paperarc-narrative/SKILL.md) | 学术写作、章节与语言打磨 | 标题、摘要、引言、方法、结果、讨论等 |
+| [paperarc-visuals](skills/paperarc-visuals/SKILL.md) | 动机图、流程图、实验图、表格 | 科研示意图、结果图与统一表格 |
+| [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX、Word、公式与出版格式 | 编译并检查后的论文稿件 |
+| [paperarc-submit](skills/paperarc-submit/SKILL.md) | 逐条返修、补充材料、终稿 | 返修信、修订稿与源文件 |
+
+## 快速开始
+
+PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/)，可用于 Codex、Claude Code 及其他兼容客户端。
+
+### 1. 下载项目
+
+```bash
+git clone https://github.com/6jm233333/PaperArc.git
+cd PaperArc
+```
+
+### 2. 安装技能
+
+**Codex**
 
 ```bash
 python scripts/install.py --dest ~/.codex/skills
 ```
 
-Windows PowerShell：
+**Claude Code**
+
+```bash
+python scripts/install.py --dest ~/.claude/skills
+```
+
+**Windows PowerShell（Codex）**
 
 ```powershell
 python scripts/install.py --dest "$env:USERPROFILE\.codex\skills"
 ```
 
-如使用其他支持 Agent Skills 的客户端，指定其对应技能目录。也可手工复制 `skills/` 下所需文件夹；总入口需配套安装全部模块。安装后按客户端要求重新发现技能。
+使用 `--only paperarc-proof` 可单独安装一个专门技能，使用 `--list` 列出技能。总入口需要配套安装完整集合。安装脚本仅使用 Python 标准库，保留已有技能目录。也可以手工复制 `skills/` 中的文件夹至客户端对应的技能目录。
 
-```text
-$paperarc 对当前论文进行投稿前精修，保持已确认的科学主线、数据与图表，修订存在实质问题的内容并生成最终论文。
-```
-
-局部任务可直接调用：
-
-```text
-$paperarc-discovery 仅修补充材料参考文献，按照目标刊会要求排序和编号，编译确认与正文其他部分无冲突。
-```
-
-更多使用示例：[总入口示例](skills/paperarc/references/examples.md)。
-
-## 科研原则
-
-以真实的理论、实验和文献支撑科学贡献。正文直接陈述研究发现，将必要条件写入相关定义、方法和结果。使用实际数据绘图，以渲染后的 PDF 检查排版。
-
-项目可使用智能体当前具备的检索、计算、绘图与文档工具；没有这些能力时，明确实际能够完成的部分。详细的英文指南按主题读取，不必在每次任务中全部加载。
-
-## 可直接运行的科研工具
-
-- [BibTeX 引文顺序](skills/paperarc-discovery/scripts/bib_order.py)：从编译得到的 .aux 中提取首次引用顺序。
-- [成对效应估计](skills/paperarc-evidence/scripts/paired_delta.py)：按独立单位等权的配对差值与 Bootstrap 区间（仅适用对应估计量）。
-- [点与区间图](skills/paperarc-visuals/scripts/interval_plot.py)：用真实输入估计值及置信区间绘制矢量 PDF 和高清 PNG（需要 Matplotlib）。
-
-[示例](examples/README.md) 中的数据均明确为模拟示例，不代表科研结论。
-
-支持 GitHub CLI 技能安装命令的用户还可在项目中安装（gh 2.90.0+ 的预览命令，见 [官方说明](https://cli.github.com/manual/gh_skill_install)）：
+支持 Skill 安装器预览功能的 GitHub CLI 版本还可在仓库根目录运行：
 
 ```bash
 gh skill install . --from-local --all --agent codex --scope project
 ```
 
+详见 [GitHub CLI 文档](https://cli.github.com/manual/gh_skill_install)。按客户端要求刷新技能列表。实际文献检索、计算、源文件编辑及文档渲染由智能体可用的工具完成。
 
-## 本地验证
+### 3. 调用技能
+
+复杂任务调用总入口，局部任务直接指定相应技能。不同客户端的调用方式可能不同，也可以直接向智能体指定对应的 `SKILL.md` 文件。
+
+## 使用示例
+
+| 目标 | 提示词 |
+| --- | --- |
+| 全稿精修 | 使用 `$paperarc` 面向目标期刊精修本文，保持有依据的结论和已确认图表，编译并检查终稿。 |
+| 评估创新 | 使用 `$paperarc-argument` 分析最接近的已有工作、研究空白及本文最有证据支撑的贡献。 |
+| 核对定理 | 使用 `$paperarc-proof` 核对定理 1、取界构造及计算复杂度，指出具体需要修正的位置。 |
+| 改进实验 | 使用 `$paperarc-evidence` 检查基线、数据划分、置信区间和主要对比的解释。 |
+| 打磨引言 | 使用 `$paperarc-narrative` 理顺科学问题、现有局限与方法贡献，保持原有科学含义。 |
+| 绘制科研图 | 使用 `$paperarc-visuals` 优化图 3，保持数值和配色含义，优化双栏排版下的可读性。 |
+| 修改附录 | 使用 `$paperarc-discovery` 仅修订补充材料参考文献，遵循目标刊会实际引用格式。 |
+| 整理返修 | 使用 `$paperarc-submit` 逐条处理审稿意见，同步核对修改稿、补充材料和返修信。 |
+
+更多示例：[总入口使用示例](skills/paperarc/references/examples.md)。
+
+## 实用脚本
+
+| 工具 | 功能 |
+| --- | --- |
+| [`bib_order.py`](skills/paperarc-discovery/scripts/bib_order.py) | 从编译后的 LaTeX AUX 文件读取引文首次出现顺序。 |
+| [`paired_delta.py`](skills/paperarc-evidence/scripts/paired_delta.py) | 计算等权配对差值及百分位 Bootstrap 区间。 |
+| [`interval_plot.py`](skills/paperarc-visuals/scripts/interval_plot.py) | 根据真实提供的估计量和区间生成矢量 PDF 和 PNG。 |
+
+各脚本提供 `--help` 说明。绘图工具需要 Matplotlib。[示例输入](examples/README.md) 均为模拟演示数据。
+
+## 项目结构
+
+```text
+PaperArc/
+├── skills/              # 总入口与八个专门技能
+├── assets/              # 原创矢量图
+├── scripts/             # 安装和结构验证
+├── tests/               # 安装及脚本测试
+├── docs/                # 设计与使用说明
+├── examples/            # 模拟示例输入
+├── .github/workflows/   # 自动化测试
+├── README.md
+├── README.zh-CN.md
+├── ACKNOWLEDGMENTS.md
+└── LICENSE
+```
+
+本地检查：
 
 ```bash
 python scripts/validate.py
 python -m unittest discover -s tests
 ```
 
-验证项目格式、文档链接和安装行为。
+更多设计细节见 [docs/design.md](docs/design.md)。
 
-许可证：[MIT](LICENSE)。项目设计参考：[ACKNOWLEDGMENTS](ACKNOWLEDGMENTS.md)。
+## 参与贡献
+
+欢迎贡献更有代表性的科研案例、方法与统计指南、学术写作流程、图表绘制经验和实用脚本。可通过 Issue 或 Pull Request 提出具体改进。
+
+## 许可与致谢
+
+PaperArc 采用 [MIT License](LICENSE) 开源。感谢为本项目研究方法和结构设计提供启发的科研工作者与开源项目，具体来源见 [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)。
