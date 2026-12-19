@@ -34,3 +34,14 @@ For layout benchmarking, read the actual templates and published PDFs. Examine t
 Read each citation in place in the main text or supplement. Check that background citations support the context, mechanism citations describe the mechanism, methodological borrowings cite their original source, and quoted statistics match the source conditions. Move a mismatched citation to a claim it supports, find an appropriate source, or revise the unsupported claim. Cite the foundational source for a classic concept and use recent work for genuine developments. Mark preprints accurately and fill in formal bibliographic fields as they become available.
 
 For a citation-order bibliography, locate the separate reference section and its citation commands. Deduplicate and order entries by first use while preserving unrelated manuscript text. Recompile and verify that every number still points to the intended author and title, every cited entry appears, and each listed entry belongs in that bibliography. Apply the venue's shared mapping or author-date style where appropriate. Use cross-references for figures, tables, appendices, key definitions, and equations. Apply citation commands and exact key mappings when updating reference numbers.
+
+
+## Standalone practice case
+
+**Input.** A paper cites “Method X (2025)” for cross-domain validation, but the source evaluates a held-out split of one dataset.
+
+**Target response.** Cite the exact internal evaluation as support for in-domain generalization; search independently for genuine cross-domain evidence before making that broader claim.
+
+**Reusable template fields.** Reference | supported claim | exact source anchor | conditions | source status
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
