@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-cover.svg" alt="PaperArc research workflow" width="100%">
+  <img src="https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-cover.svg" alt="PaperArc research workflow" width="100%">
 </p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-333333?style=flat-square" alt="MIT license"></a>
@@ -13,7 +13,7 @@
 
 ## Skills
 
-![PaperArc skill architecture](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-architecture.svg)
+![PaperArc skill architecture](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-architecture.svg)
 
 | Skill | Research task |
 | --- | --- |
@@ -53,7 +53,7 @@ PaperArc follows the [Agent Skills specification](https://agentskills.io/specifi
 
 For whole-paper work, the coordinator links the research question, closest literature, decisive evidence and manuscript. For a local edit, invoke the relevant specialist directly. The examples below show how different research problems lead to concrete outputs.
 
-![Three worked research examples](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
+![Three worked research examples](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-workflows.svg)
 
 | Task | Prompt |
 | --- | --- |

@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-cover.svg" alt="PaperArc 科研流程" width="100%">
+  <img src="https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-cover.svg" alt="PaperArc 科研流程" width="100%">
 </p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-333333?style=flat-square" alt="MIT 许可证"></a>
@@ -13,7 +13,7 @@
 
 ## 技能导航
 
-![PaperArc 科研技能体系](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-architecture.svg)
+![PaperArc 科研技能体系](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-architecture.svg)
 
 | Skill | 科研任务 |
 | --- | --- |
@@ -53,7 +53,7 @@ PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/specification)，�
 
 整篇论文由总入口串联研究问题、最近邻文献、决定性证据和稿件；局部修改直接调用对应技能。下图展示不同科研问题及其实际解决方式。
 
-![三个科研实践案例](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
+![三个科研实践案例](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-workflows.svg)
 
 | 目标 | 提示词 |
 | --- | --- |
