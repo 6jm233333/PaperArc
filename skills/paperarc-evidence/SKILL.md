@@ -1,18 +1,46 @@
 ---
 name: paperarc-evidence
-description: "Design and assess experiments, statistical comparisons, data splits, ablations, robustness, and evidence-based results in empirical, theoretical, engineering or clinical papers."
+description: Design fair experiments, select baselines and ablations, calculate statistical effects, and interpret empirical findings.
 ---
 
-# Evidence: Experimental design and statistics
+# Experimental evidence
 
-- Define the main claim, outcome, comparator, independent unit and evaluation conditions. Hold training/evaluation objects, available information, resources, tuning and calibration constant across matched comparisons. Choose strong, relevant baselines under matched evaluation conditions.
-- Put the direct experiment first, followed by mechanism-isolating ablations, robustness and external validation if warranted. Use the existing experiment results and perform additional experiments within the requested research plan.
-- Verify data provenance, eligibility, split independence, temporal cutoff, leakage, labels and evaluation units. Distinguish patients, records, windows, requests, repeated seeds and independent cases.
-- Compute differences from unrounded outcomes where available. Separate percent, percentage-point and relative improvements; macro/micro weighting; empirical performance versus theoretical bounds. Match uncertainty calculations to pairing, clustering and time dependence. Interpret the effect estimate together with its uncertainty.
-- Present aggregate performance together with the error categories and tradeoffs relevant to the research question. Distinguish association, predictive utility, causal effect and demonstrated patient or real-world benefit. Label simulations, offline replay, and real deployment separately.
-- Use applicable disciplinary reporting standards where relevant. Derive comparisons and statistics from the available observed results.
+Start with the scientific question and the observation that would answer it. Identify the primary outcome, comparator, independent unit, cohort or dataset, evaluation protocol and available evidence. Organize results by question: direct comparison, mechanism analysis, robustness, and external evaluation when applicable.
 
-Read [the detailed guide](references/guide.md) for experiment matrices by study type, comparator design, statistical pitfalls and concrete examples.
+## Experimental design
 
-## Choose the estimand, then the statistic
-Write down the measured quantity and unit before doing arithmetic. A mean across independent people and a mean across their measurement windows estimate different things. Pair observations before calculating differences when the same units are evaluated under both conditions. Use a cluster, repeated-measures or other appropriate method when individual records are dependent. If the stated estimand is an equally weighted mean of paired independent-unit differences, use [scripts/paired_delta.py](scripts/paired_delta.py) on a CSV with unit, baseline, proposed columns, averaging matched rows within unit and bootstrapping units. Positive deltas mean proposed minus baseline. For other estimands and dependent clusters, choose the corresponding statistical estimator and resampling unit. Distinguish confidence intervals from variation across random seeds and label the uncertainty convention.
+Match information cutoff, label definition, training sample, tuning and calibration procedure, compute and scoring across comparisons. Use validation data for model selection and a held-out test set for the intended estimate. Group related observations by patient, document, subject, site or source as appropriate. Examine pretraining-data overlap, duplicates and shared records.
+
+Select representative recent methods and a strong simple baseline. Ablate one factor at a time; where architecture and data volume change together, add controls to isolate each factor. Record settings, resources and random seeds sufficient for reproduction.
+
+| Study type | Focus |
+| --- | --- |
+| ML or systems | Matched inputs, compute, baseline strength, error categories, latency and throughput |
+| Clinical | Population, endpoint, sample selection, calibration, patient/site grouping and applicable TRIPOD/STROBE/CONSORT guidance |
+| Engineering or laboratory | Instruments, calibration, units, operating conditions, repeats and measurement error |
+| Theory and simulated studies | Data-generating process, parameter ranges, assumptions and comparison to attainable bounds |
+| Qualitative/review studies | Search/sampling scheme, coding criteria, reviewer agreement and interpretation |
+
+## Statistics
+
+Calculate effects from unrounded source results. Specify metric direction, unit, weighting, denominators and uncertainty. Distinguish percentage points from relative change, macro from micro averages, prediction from causal effect, and theoretical bounds from observed performance.
+
+For repeated observations, aggregate at the independent unit; resample matching observations together. Choose intervals and tests appropriate for pairing, clustering and temporal dependence. Report the primary estimate and confidence interval. Explain uncertainty and relevant comparisons when interpreting results.
+
+Evaluate error categories alongside aggregate metrics when different errors have different implications. Use measured resource costs for efficiency claims and appropriate independent data for generalization.
+
+## Example
+
+A study reports pooled-window and equal-patient performance with different results. The first weights every window equally; the second weights patients equally. Specify both estimands, choose the one that answers the scientific question and resample patient pairs.
+
+The [paired effect helper](paired_delta.py) accepts CSV columns `unit,baseline,proposed`. Example:
+
+```bash
+python paired_delta.py observations.csv --direction baseline-minus-proposed
+```
+
+The resulting difference and percentile bootstrap interval use equal weights over units.
+
+## Working template
+
+Question | Cohort | Independent unit | Baseline | Matched conditions | Primary metric | Effect | Interval | Interpretation
