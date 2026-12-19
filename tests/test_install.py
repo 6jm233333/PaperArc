@@ -1,4 +1,5 @@
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -6,7 +7,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INSTALL = ROOT / "scripts" / "install.py"
-NAMES = sorted(p.name for p in (ROOT / "skills").iterdir() if (p / "SKILL.md").is_file())
+NAMES = sorted(["paperarc", "paperarc-discovery", "paperarc-argument", "paperarc-proof",
+                "paperarc-evidence", "paperarc-narrative", "paperarc-visuals",
+                "paperarc-typeset", "paperarc-submit"])
 
 class InstallTests(unittest.TestCase):
     def run_installer(self, *args, check=True):
@@ -41,6 +44,32 @@ class InstallTests(unittest.TestCase):
             result = self.run_installer("--dest", dest, "--only", "paperarc", check=False)
             self.assertNotEqual(result.returncode, 0)
             self.assertFalse(dest.exists())
+
+    def test_incomplete_repository_fails_before_copy(self):
+        with tempfile.TemporaryDirectory() as t:
+            package = Path(t) / "source"
+            (package / "scripts").mkdir(parents=True)
+            shutil.copyfile(INSTALL, package / "scripts" / "install.py")
+            shutil.copytree(ROOT / "skills", package / "skills")
+            shutil.rmtree(package / "skills" / "paperarc-proof")
+            dest = Path(t) / "installation"
+            result = subprocess.run([sys.executable, str(package / "scripts" / "install.py"),
+                                     "--dest", str(dest)], capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("paperarc-proof", result.stderr)
+            self.assertFalse(dest.exists())
+
+    def test_validator_rejects_partial_collection(self):
+        with tempfile.TemporaryDirectory() as t:
+            package = Path(t) / "source"
+            (package / "scripts").mkdir(parents=True)
+            shutil.copyfile(ROOT / "scripts" / "validate.py", package / "scripts" / "validate.py")
+            shutil.copytree(ROOT / "skills", package / "skills")
+            shutil.rmtree(package / "skills" / "paperarc-proof")
+            result = subprocess.run([sys.executable, str(package / "scripts" / "validate.py")],
+                                    capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("paperarc-proof", result.stderr)
 
 if __name__ == "__main__":
     unittest.main()
