@@ -5,38 +5,72 @@ description: Find and verify scientific literature, benchmark related methods, a
 
 # Literature and publication fit
 
-## Search and read
+Turn a research question into a short set of verified comparisons, a ranked venue recommendation, or a corrected bibliography.
 
-Search from three complementary angles: the research task, the mathematical or methodological mechanism, and the dataset or application setting. Trace influential references and later works that cite them. For full-paper revision, select around 8–12 representative papers and read the closest 3–5 full texts where available.
+## Start from the requested outcome
 
-Use direct sources such as publisher pages, conference proceedings, DOI registries, Crossref, OpenAlex, DBLP and subject indexes. Record title, authors, year, venue, DOI or stable URL. Distinguish conference papers, published journal articles and preprints. Verify the argument's key claim in the original paper's definition, method, table, figure or theorem.
+| Request | Minimum input | Output |
+| --- | --- | --- |
+| Verify a claim | Exact sentence and any cited source | Source passage and revised wording if needed |
+| Compare related work | Research question, task, method, and a seed paper or terms | Closest comparisons and a grounded statement of what differs |
+| Choose a venue | Current abstract or manuscript, contribution type, and practical constraints | First choice, backup, and the changes each requires |
+| Repair references | Target document, bibliography, citation style, and whether the supplement is separate | Updated source and verified citation mapping |
 
-Choose papers for technical relevance. For award-winning examples, consult the coordinator's paper library if installed and open the original publication. Compare their problem framing, actual evaluation and visual composition with the current manuscript.
+Use the supplied manuscript as the working version. For a narrow request, search and revise only the affected claim, section, or file.
 
-| Reference | Task and conditions | Contribution | Evidence location | Relevance to this study |
-| --- | --- | --- | --- | --- |
-| Published work | Information and setting | New finding or mechanism | Figure/table/theorem | Direct comparison or background |
+## Find the closest work
 
-## Venue fit
+1. Write one sentence describing the task, available inputs, intended outcome, and key assumption. Extract synonyms for the task and for the methodological mechanism.
+2. Search independently by task, mechanism, and dataset or application. For each angle, start with one focused query and add terminology found in relevant abstracts.
+3. Trace references backward to foundational work and citations forward to follow-ups. Use proceedings, publisher pages, repositories, or disciplinary indexes for discovery.
+4. For a focused comparison, start with the two or three closest studies. For a full paper, collect roughly 8 to 12 representative works and read the closest 3 to 5 in full where available.
+5. Collapse preprints and published papers into one record when they describe the same work. Use the publication supporting the claim and note substantive differences between versions where relevant.
 
-Read the current official author instructions and templates for the submission track. Check article type, deadlines, page limit and what counts toward it, anonymity, citation style, supplement rules, figure formats and fees. Verify CAS and JCR classifications, CCF category and indexing using appropriate current sources when relevant. Match venue scope and accepted research types to the manuscript's scientific contribution and evidence.
+### Compare like with like
 
-## References
+| Category | Inspect in the original work | Carry forward |
+| --- | --- | --- |
+| Benchmark | Split, input visibility, label definition, metric, denominator | Which results can be compared directly |
+| Method | Required inputs, training signals, comparator, runtime setting | Whether it is runnable as a baseline under the current setup |
+| Theory | Assumptions, estimand, quantifiers, attainable cases | Exactly where the results overlap or differ |
 
-- Place each citation beside the claim it supports. Group representative studies by technical or scientific theme.
-- Keep citation metadata consistent. Deduplicate versions and identify the published form when available.
-- For numeric styles, number by first appearance when the venue uses citation order. For author-date styles, follow the official ordering.
-- For an independent supplement, include works cited within it and apply its own prescribed numbering; for a shared bibliography, follow the template's shared mapping.
-- Include citations in prose, captions, notes and appendices; rebuild the bibliography and inspect the compiled document.
+Record author, year, venue, publication status, DOI or stable URL, and the section, theorem, figure, or table supporting the relevant claim. Use titles and abstracts to screen papers; verify exact empirical or theoretical claims in the full text. When only the abstract is available, cite only what it establishes. If a source supports a narrower claim, narrow the sentence or locate stronger evidence.
 
-### Example
+When comparing numbers, check population, split, inputs, evaluation unit and metric. Mark mismatches as contextual comparisons. Use one sentence per theme to explain what earlier work establishes and which assumption or question the manuscript addresses.
 
-A supplement cites B, D, B and A, with independent first-appearance numbering. Its bibliography is B, D, A; the citation sequence is [1], [2], [1], [3]. The main document retains its own mapping.
+For article structure and visual precedents, start with the reading protocol in PaperArc’s optional award library. For example, the EMNLP cases include a calibration study for comparing operating points and a search study for separating build cost from query cost. Use the original publication to see how each comparison was presented.
 
-The optional [citation order helper](bib_order.py) reads citation keys from a compiled BibTeX AUX file:
+## Recommend a venue
+
+1. Identify the manuscript's main contribution and strongest evidence. Use the current draft to judge what it already supports.
+2. Open the current author instructions for each candidate track. Check eligibility, article type, deadlines and time zone, page accounting, anonymity, supplements, figure formats, charges, and presentation or registration requirements.
+3. Read two or three recent papers from that track that make a similar kind of contribution. Compare expected baselines, evaluations, and manuscript length.
+4. Verify requested indexing or classification with current sources. Distinguish venue classification, track status, and an institution's recognition rules.
+5. Rank one first choice and one backup. For each, state the fit, the most consequential weakness, and the smallest worthwhile revision. Distinguish mandatory costs from optional open access.
+
+## Repair citations
+
+Put each citation next to the clause it supports. Check author spelling, title, year, venue, pages or article number, and persistent identifier against a reliable record. Preserve citation locators and keys when possible.
+
+- **First-appearance numbering:** read citations in the order the document produces them, including captions, table notes, and appendices.
+- **Author-date style:** apply the venue's bibliography ordering and same-author/same-year disambiguation.
+- **Separate supplement bibliography:** include only sources cited by the supplement and number them independently if the template requires it.
+- **Shared bibliography:** preserve the shared citation mapping and apply the venue's build procedure.
+
+Rebuild with the project's bibliography tool and check the output for unresolved entries, duplicates, and references without a citation where the style excludes them. The optional [citation order helper](bib_order.py) reads citation keys from a compiled BibTeX AUX file:
 
 ```bash
 python bib_order.py supplement.aux
 ```
 
-Deliver a verified comparison, venue recommendation or revised bibliography according to the request.
+## Worked example: compare a missing-data result and repair its supplement
+
+A manuscript estimates whether a record can be uniquely identified when a source hides attribute rows. A candidate visual benchmark measures ranking accuracy on fully visible records. Inspect its protocol: every candidate attribute is supplied, so the paper can help describe the full-information setting. Seek a closer comparator by searching partial observability and interactive identification, then record which features are available at decision time. Keep leaderboard scores in the contextual column until the assumptions and metric match.
+
+The standalone supplement cites B, D, B, and A. Under independent first-appearance numbering, its bibliography becomes B, D, A and the citations become [1], [2], [1], [3]. Recompile the supplement and preserve the main document's reference numbering.
+
+In PaperArc’s optional case library, see C03 and C04 for comparison and supplement variants, and use T03 from the central templates for a reusable comparison table.
+
+## Deliver
+
+Provide the requested evidence table or corrected files. Lead with the answer: the closest comparator and what differs, the recommended venue and why, or what changed in the bibliography.
