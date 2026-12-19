@@ -33,3 +33,14 @@ Deliver the manuscript and requested attachments. If an issue still affects the 
 - **Polish a mature manuscript:** Use $paperarc to refine the manuscript for the target venue. Preserve the established argument, methods, theorems, data, authors, and figures. Address substantive errors, prose, references, and layout. Compile and inspect the final pages.
 - **Check theory:** Use $paperarc to verify the theoretical contribution, proof, optimality, attainability, and complexity. Compare the result with recent related research and revise supported claims.
 - **Edit supplement references:** Use $paperarc to clean up the standalone supplement bibliography. Follow the target style, retain cited works, update their numbering, and check the compiled supplement. Preserve the main paper and unrelated content.
+
+
+## Standalone practice case
+
+**Input.** A revised methods subsection updates the exclusion criterion. The supplement and response letter still contain the earlier wording.
+
+**Target response.** Reconcile the affected definition across all deliverables using the actual final criterion and corresponding counts; avoid rewriting unrelated sections.
+
+**Reusable template fields.** Reviewer comment | action completed | actual evidence | main/supplement location | response text
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
