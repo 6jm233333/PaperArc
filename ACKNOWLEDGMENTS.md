@@ -52,3 +52,7 @@ The worked cases, templates, benchmark questions, reference answers and scoring 
 - [Shinn et al., *Reflexion*, NeurIPS 2023, Fig. 1](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html): example-by-stage matrix and selective highlighting.
 
 All three SVGs use PaperArc-specific content and independently drawn graphical elements.
+
+## Published-paper demonstration
+
+The worked writing and plotting example adapts a short conclusion excerpt and selected Table III summary statistics from Jiaming Liu, Cheng Ding, Jian Wu, Hongxia Xu, and Daoqiang Zhang, [*In-Hospital Stroke Risk-State Classification from PPG-Derived Hemodynamic Features*](https://arxiv.org/html/2602.09328v2), arXiv:2602.09328v2 (2026), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The proposed prose and figure are PaperArc demonstration material; the original publication is unchanged.

@@ -11,6 +11,12 @@
 
 **An open-source collection of Agent Skills for scientific research and academic writing.** PaperArc connects literature discovery, scientific contribution, mathematical theory, experiments, writing, figures, typesetting and publication preparation. Use a specialist for one task or the coordinator for an entire manuscript.
 
+## See PaperArc in action
+
+[Published-paper example](skills/paperarc/references/published-demo.md): a conclusion revision and a figure redrawn from reported values of a clinical time-series paper. The example includes the original passage, revised prose, source-linked evidence and editable plotting code.
+
+[Same-model evaluation](benchmarks/comparison.md): 54 structured tasks and six practical manuscript tasks, with complete outputs and scoring details. Both configurations solved all structured cases; the practical pilot scored 25/30 without and 26/30 with PaperArc.
+
 ## Skills
 
 ![PaperArc skill architecture](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-architecture.svg)

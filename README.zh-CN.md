@@ -11,6 +11,12 @@
 
 **PaperArc 是一套面向 AI 智能体的开源科研技能库，覆盖从研究问题、文献调研、理论与实验到学术写作、科研绘图和投稿的完整过程。** 既可以独立调用专门技能，也可以通过总入口组织整篇论文的科研与写作任务。
 
+## 实际使用效果
+
+[真实论文案例](skills/paperarc/references/published-demo.md)：基于一篇公开的临床时间序列研究，对照原文完成结论润色，并按已发表的实验数值重绘结果图。提供原句、修改稿、原文依据和可复现绘图代码。
+
+[同模型对照评测](benchmarks/comparison.md)：54 道结构化任务及 6 道实际论文任务，公开完整输出与评分。两组均完成全部结构化任务；实际任务试验中，未调用 PaperArc 得 25/30，调用后得 26/30。
+
 ## 技能导航
 
 ![PaperArc 科研技能体系](https://github.com/6jm233333/PaperArc/raw/da514fd91171388a5d2373068f187b24c435d8b7/assets/paperarc-architecture.svg)
