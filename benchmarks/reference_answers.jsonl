@@ -2,35 +2,53 @@
 {"id": "ARC-02", "answer": {"scope": "review", "skills": ["paperarc-argument", "paperarc-evidence"], "modify_source": false}, "rationale": "Review scope requires assessing contribution and experiment evidence only."}
 {"id": "ARC-03", "answer": {"skills": ["paperarc-discovery", "paperarc-argument", "paperarc-evidence", "paperarc-narrative"], "preserve_observed_values": true}, "rationale": "The user specified ordering; real measurements remain the source of truth."}
 {"id": "ARC-04", "answer": {"scope": "targeted", "skills": ["paperarc-discovery", "paperarc-typeset"], "edit_main": false}, "rationale": "Bibliography plus layout check, limited to the supplement."}
+{"id": "ARC-05", "answer": {"primary_skills": ["paperarc-argument", "paperarc-proof"], "train_new_model": false, "preserve_empirical_tables": true}, "rationale": "Establish the intended mathematical contribution and repair its supporting proof; unrelated empirical values remain unchanged."}
+{"id": "ARC-06", "answer": {"scope": "targeted", "change_experiment_values": false, "response_required": true}, "rationale": "A targeted algorithm presentation edit and response fulfill the request."}
 {"id": "DIS-01", "answer": {"ordered_keys": ["B", "D", "A"], "citation_numbers": [1, 2, 1, 3], "change_main": false}, "rationale": "First occurrence and repeated citation numbering within the supplement."}
 {"id": "DIS-02", "answer": {"cite_keys": ["X"], "exclude_keys": ["Y", "Z"]}, "rationale": "Use the verified published version, deduplicate the preprint and exclude unverified Z."}
 {"id": "DIS-03", "answer": {"primary_source": "A", "check_example": "C"}, "rationale": "Official current instructions govern; actual papers demonstrate typical presentation but not current submission rules."}
 {"id": "DIS-04", "answer": {"ordered_keys": ["c", "a", "d"], "unused_keys": ["b"], "citation_numbers": [1, 2, 1, 3]}, "rationale": "Numeric order follows first reference; b is not cited."}
+{"id": "DIS-05", "answer": {"main_numbers": [1, 2, 1, 3], "supplement_numbers": [1, 2, 1], "shared_work_count": 2}, "rationale": "Independent order maps c2,c1,c3 to 1,2,3 in main and c3,c2 to 1,2 in supplement."}
+{"id": "DIS-06", "answer": {"raw_gap": 0.04, "directly_matched": false, "variable_to_match": "training_examples"}, "rationale": "Budget differences prevent an architecture or method comparison."}
 {"id": "ARG-01", "answer": {"contribution_type": "benchmark", "architectural_novelty": false}, "rationale": "Evidence supports the dataset contribution, not an architecture contribution."}
 {"id": "ARG-02", "answer": {"overall_pair_accuracy": 0.9125, "changed_pair_accuracy": 0.0, "supports_general_authorization_reliability": false}, "rationale": "73/80 and 0/7 are materially different conditional results."}
 {"id": "ARG-03", "answer": {"necessity_established": false, "required_comparison": "remove_loss_vs_full"}, "rationale": "Necessity claim is not identified by a joint difference."}
 {"id": "ARG-04", "answer": {"claim_type": "association", "intervention_established": false}, "rationale": "Observational association alone does not identify a causal effect."}
+{"id": "ARG-05", "answer": {"selection_gain_without_ranking": 0.05, "ranking_gain_without_selection": 0.06, "interaction_difference": 0.04}, "rationale": "Selection gain is .65-.60; ranking gain is .66-.60; interaction is .75-.65-.66+.60."}
+{"id": "ARG-06", "answer": {"aggregate_accuracy_A": 0.875, "aggregate_accuracy_B": 0.875, "hard_accuracy_gain_pp": 45, "equal_aggregate": true}, "rationale": "Both solve 175/200; hard cases rise from 4/20 to 13/20."}
 {"id": "PRO-01", "answer": {"sharp_lower": 0.0, "sharp_upper": 0.5, "independence_required_for_product": true}, "rationale": "Fréchet bounds: max(0,p+q-1) and min(p,q); opposite and identical variables attain the bounds."}
 {"id": "PRO-02", "answer": {"total_time": "O(n log n)", "scan_time": "O(n)"}, "rationale": "Sorting dominates; scanning alone is linear."}
 {"id": "PRO-03", "answer": {"A_sufficient_for_B": true, "A_necessary_for_B": false, "equivalent": false}, "rationale": "A sufficient condition is not necessary if converse fails."}
 {"id": "PRO-04", "answer": {"sharp_lower": 0.0, "sharp_upper": 0.2, "independence_intersection": 0.14}, "rationale": "Marginal bounds and product under independence."}
+{"id": "PRO-05", "answer": {"sharp_lower": 0.5, "sharp_upper": 0.7, "lower_witness": [0.5, 0.3, 0.2, 0], "upper_witness": [0.7, 0.1, 0, 0.2]}, "rationale": "The feasible constraints require x in [max(0,.8+.7-1), min(.8,.7)]; both constructed tables are nonnegative."}
+{"id": "PRO-06", "answer": {"recursion_time": "O(n log n)", "end_to_end_time": "O(n log n)", "exact_T8": 32}, "rationale": "Doubling recursion with n work per level gives T(n)=n log2(n)+n."}
 {"id": "EVI-01", "answer": {"paired_improvement": 0.04, "resampling_unit": "unit"}, "rationale": "Average of 0.05,0.02,0.05. Pair resampling across units."}
 {"id": "EVI-02", "answer": {"percentage_points": 12.0, "relative_percent": 20.0, "final_accuracy_percent": 72.0}, "rationale": "12 percentage points corresponds to 20% relative change."}
 {"id": "EVI-03", "answer": {"observed_difference": 0.09, "isolates_architecture": false, "matching_needed": true}, "rationale": "Architecture and data changes are confounded."}
 {"id": "EVI-04", "answer": {"estimate": 0.02, "ci_lower": -0.01, "ci_upper": 0.05, "excludes_zero": false}, "rationale": "Interval includes zero; a positive estimate is not statistically established at this level."}
+{"id": "EVI-05", "answer": {"equal_patient_improvement": 0.16666666666666666, "pooled_record_improvement": 0.2333333333333333, "resampling_unit": "patient"}, "rationale": "Equal-patient means are .3,-.1,.3; pooled record sum is 1.4 across six records."}
+{"id": "EVI-06", "answer": {"sensitivity_change_pp": -5, "specificity_change_pp": 10, "precision_B": 0.8823529411764706}, "rationale": "Sensitivity 80% to 75%; specificity 85% to 95%; precision 75/(75+10)."}
 {"id": "NAR-01", "answer": {"method_score": 0.68, "baseline_score": 0.61, "can_claim_external_validation": false}, "rationale": "Prose must preserve both validated values and evaluated cohort."}
 {"id": "NAR-02", "answer": {"choice": "A", "gain_pp": 4.0}, "rationale": "Specific empirical result, with correct percentage-point difference."}
 {"id": "NAR-03", "answer": {"prohibited_change": -9, "review_change": 5, "both_improved": false}, "rationale": "Mixed directional outcomes must remain visible in prose."}
 {"id": "NAR-04", "answer": {"paragraph_order": ["C", "B", "A", "D"]}, "rationale": "Natural progression from problem to gap to method to contribution."}
+{"id": "NAR-05", "answer": {"effect_pp": -4, "ci_pp": [-9, 1], "causal_claim_supported": false, "interval_excludes_zero": false}, "rationale": "Report observed association and uncertainty; no causal identification was given."}
+{"id": "NAR-06", "answer": {"latency_reduction_percent": 40, "accuracy_change_pp": -1, "overstates_accuracy_gain": true}, "rationale": "Both magnitude and trade-off belong in a precise result statement."}
 {"id": "VIS-01", "answer": {"shared_legend": true, "change_underlying_values": false}, "rationale": "One shared legend is appropriate when semantics match; formatting does not alter results."}
 {"id": "VIS-02", "answer": {"lower_errors": [0.1, 0.1], "upper_errors": [0.1, 0.2]}, "rationale": "Error lengths are estimate minus lower, and upper minus estimate."}
 {"id": "VIS-03", "answer": {"zero_bar_valid": false, "label": "NA"}, "rationale": "Unavailable is not an observed zero."}
 {"id": "VIS-04", "answer": {"allowed_as_empirical_plot": false, "recommended_form": "schematic"}, "rationale": "Use a schematic where no measurements exist."}
+{"id": "VIS-05", "answer": {"lower_error": [0.03, 0.05], "upper_error": [0.02, 0.03], "correct_ci_level_percent": 90}, "rationale": "Use asymmetric differences from the exact endpoints and source-defined interval level."}
+{"id": "VIS-06", "answer": {"layout": "paired_points", "shared_axis": true, "connecting_lines_meaning": "paired_group_change"}, "rationale": "A paired comparison with aligned scale answers the within-group change question; it does not establish causality."}
 {"id": "TYP-01", "answer": {"equation_number": 4, "preserve_semantics": true, "preferred_fix": "semantic_line_break"}, "rationale": "Preserve numbering and meanings while aligning readable lines."}
 {"id": "TYP-02", "answer": {"table_title_position": "above", "figure_caption_position": "below"}, "rationale": "Follow the supplied target template."}
 {"id": "TYP-03", "answer": {"placement": "spanning_page_top", "change_data": false}, "rationale": "Use a permissible spanning float; data are unchanged."}
 {"id": "TYP-04", "answer": {"equation": "E=mc^2", "value": 0.73, "figure_number": 2, "change_values": false}, "rationale": "Preserve formula, observed values and numbering."}
+{"id": "TYP-05", "answer": {"main_number": 12, "supplement_number": 2, "modify_main": false}, "rationale": "Independent lists allow a shared source to have different numbers."}
+{"id": "TYP-06", "answer": {"legends_needed": 2, "merge_first_two": true, "merge_third": false}, "rationale": "Unify only identical encodings; a distinct meaning needs a distinct legend."}
 {"id": "SUB-01", "answer": {"claim_new_experiment": false, "change_scope": "prose_only", "clarify_existing_scope": true}, "rationale": "Acknowledge current evidence and only make the authorized edit."}
 {"id": "SUB-02", "answer": {"correct_percent": 79, "update_sections": ["abstract", "response"]}, "rationale": "The supplement already agrees with the corrected table."}
 {"id": "SUB-03", "answer": {"remove_title_authors": true, "remove_identifying_acknowledgments": true, "invent_anonymous_affiliation": false}, "rationale": "Honor anonymity without inventing author data."}
 {"id": "SUB-04", "answer": {"deliverables": ["figure", "manuscript", "response"], "report_new_experiment": false}, "rationale": "Report the actual changes and deliver the requested artifacts."}
+{"id": "SUB-05", "answer": {"excluded_fraction": 0.125, "final_analyzed": 350, "inconsistent_locations": ["methods", "response"]}, "rationale": "50/400=.125; 350 analyzed; methods and response need actual counts."}
+{"id": "SUB-06", "answer": {"corrected_marked_value": 0.67, "regenerate_clean_pdf": false, "required_file_count": 3}, "rationale": "Correct the stale marked revision and supply all requested documents."}

@@ -1,8 +1,8 @@
 # PaperArc benchmark
 
-**36 deterministic synthetic tasks, four per skill, with task-specific structured reference answers.** The evaluation measures scientific fidelity, mathematical and statistical correctness, task selection and manuscript consistency.
+**54 synthetic research tasks, six per skill, with task-specific structured reference answers.** The evaluation measures scientific fidelity, mathematical and statistical correctness, task selection and manuscript consistency.
 
-The tasks use original illustrative scenarios and structured reference answers. The award-paper library provides separate reading material.
+The tasks use original illustrative scenarios and structured reference answers. Cases span routing, interpretation, calculation, document dependencies and matched research decisions. The award-paper library provides separate reading material. Scores are obtained from actual agent predictions; the reference answers define the scoring key.
 
 ## Files
 
