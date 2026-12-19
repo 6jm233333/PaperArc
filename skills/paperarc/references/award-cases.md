@@ -23,24 +23,24 @@ Official awards: [2024 press release](https://media.iclr.cc/Conferences/ICLR2024
 | Year / recognition | Published paper | What to study | Apply it to your manuscript |
 | --- | --- | --- | --- |
 | 2022 Outstanding Paper | [Is Out-of-distribution Detection Learnable?](https://proceedings.neurips.cc/paper_files/paper/2022/hash/f0e91b1314fa5eabf1d7ef6d1561ecec-Abstract-Conference.html) | Characterization and impossibility results | State the learnability question with its quantifiers; present the positive and negative regimes with different witnesses. |
-| 2022 Outstanding Paper | [Elucidating the Design Space of Diffusion-Based Generative Models](https://blog.neurips.cc/2022/11/21/announcing-the-neurips-2022-awards/) | A unified design space | Draw a component-by-component comparison under a common notation, then vary one factor at a time. |
-| 2023 Outstanding Main Track Paper | [Privacy Auditing with One (1) Training Run](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/) | Turning an expensive evaluation into a tractable estimator | Specify the observation model, estimator, assumptions, and resource cost; compare on the same target quantity. |
-| 2023 Outstanding Main Track Paper | [Are Emergent Abilities of Large Language Models a Mirage?](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/) | Metric dependence and alternative explanations | Reanalyze fixed outputs under alternative metrics before attributing a trend to a new model capability. |
-| 2023 Outstanding Main Track Runner-Up | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/) | Simplifying a workflow through an analytical reformulation | Define the original objective and transformation; explicitly separate derived equivalence from practical approximation. |
-| 2023 Outstanding Datasets and Benchmark Track Paper | [DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/) | Multidimensional benchmark construction | Define each evaluated ability, construct comparable scenarios, and report per-dimension results alongside aggregates. |
+| 2022 Outstanding Paper | [Elucidating the Design Space of Diffusion-Based Generative Models](https://proceedings.neurips.cc/paper_files/paper/2022/hash/a98846e9d9cc01cfb87eb694d946ce6b-Abstract-Conference.html) | A unified design space | Draw a component-by-component comparison under a common notation, then vary one factor at a time. |
+| 2023 Outstanding Main Track Paper | [Privacy Auditing with One (1) Training Run](https://proceedings.neurips.cc/paper_files/paper/2023/hash/9a6f6e0d6781d1cb8689192408946d73-Abstract-Conference.html) | Turning an expensive evaluation into a tractable estimator | Specify the observation model, estimator, assumptions, and resource cost; compare on the same target quantity. |
+| 2023 Outstanding Main Track Paper | [Are Emergent Abilities of Large Language Models a Mirage?](https://proceedings.neurips.cc/paper_files/paper/2023/hash/adc98a266f45005c403b8311ca7e8bd7-Abstract-Conference.html) | Metric dependence and alternative explanations | Reanalyze fixed outputs under alternative metrics before attributing a trend to a new model capability. |
+| 2023 Outstanding Main Track Runner-Up | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | Simplifying a workflow through an analytical reformulation | Define the original objective and transformation; explicitly separate derived equivalence from practical approximation. |
+| 2023 Outstanding Datasets and Benchmark Track Paper | [DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/63cb9921eecf51bfad27a99b2c53dd6d-Abstract.html) | Multidimensional benchmark construction | Define each evaluated ability, construct comparable scenarios, and report per-dimension results alongside aggregates. |
 | 2025 Best Paper (Datasets and Benchmarks Track) | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/754d5a526a5ee5a47220664a0eb92751-Abstract-Datasets_and_Benchmarks_Track.html) | Measuring a property that conventional metrics can obscure | Define diversity as a distinct evaluation target, specify the comparison unit, and show representative examples and distributions. |
 | 2026 Best Paper (Main Track) | [Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds](https://openreview.net/forum?id=evbVz4WWXN) | Metric design matched to the object being measured | Identify where standard similarity can fail; illustrate a controlled case and explain the geometry of the proposed measure. |
 | 2026 Best Paper Runner-Up (Main Track) | [Prediction Under Imperfect Compression: A Theory of Approximate MDL](https://openreview.net/forum?id=id5F8lsOvb) | Contrasting qualitatively different approximation regimes | Specify additive and multiplicative errors separately. Use examples or counterexamples to make their different consequences visible. |
 
-Official awards: [2022](https://blog.neurips.cc/2022/11/21/announcing-the-neurips-2022-awards/), [2023](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/), [2025](https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/), [2026](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/). Rows linking to an award announcement use the paper links provided on that official page.
+Official awards: [2022](https://blog.neurips.cc/2022/11/21/announcing-the-neurips-2022-awards/), [2023](https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/), [2025](https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/), [2026](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/).
 
 ## ICML
 
 | Year / recognition | Published paper | What to study | Apply it to your manuscript |
 | --- | --- | --- | --- |
-| 2023 Outstanding Paper | [Learning-Rate-Free Learning by D-Adaptation](https://openreview.net/forum?id=GXZ6cT5cvY) | Method with a practical constraint and analytical guarantee | Identify the unavailable tuning parameter, define the desired guarantee, and compare against properly matched tuned baselines. |
-| 2023 Outstanding Paper | [A Watermark for Large Language Models](https://openreview.net/forum?id=aX8ig9X2a7) | Statistical test plus implementable method | Specify null, alternative, detection statistic, test errors, and which information is available at deployment. |
-| 2023 Outstanding Paper | [Generalization on the Unseen, Logic Reasoning and Degree Curriculum](https://openreview.net/forum?id=3dqwXb1te4) | Controlled OOD design | Define the withheld cases before model fitting and report behavior on the intended distribution shift. |
+| 2023 Outstanding Paper | [Learning-Rate-Free Learning by D-Adaptation](https://proceedings.mlr.press/v202/defazio23a.html) | Method with a practical constraint and analytical guarantee | Identify the unavailable tuning parameter, define the desired guarantee, and compare against properly matched tuned baselines. |
+| 2023 Outstanding Paper | [A Watermark for Large Language Models](https://proceedings.mlr.press/v202/kirchenbauer23a.html) | Statistical test plus implementable method | Specify null, alternative, detection statistic, test errors, and which information is available at deployment. |
+| 2023 Outstanding Paper | [Generalization on the Unseen, Logic Reasoning and Degree Curriculum](https://proceedings.mlr.press/v202/abbe23a.html) | Controlled OOD design | Define the withheld cases before model fitting and report behavior on the intended distribution shift. |
 | 2026 Outstanding Paper | [The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models](https://proceedings.mlr.press/v306/ni26e.html) | Testing an appealing but unverified assumption | Formulate the assumed benefit, compare controlled alternatives, then distinguish mechanism, efficiency, and downstream outcomes. |
 | 2026 Outstanding Paper | [High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions](https://proceedings.mlr.press/v306/chen26p.html) | Tight theoretical guarantees for algorithms | State error measure, regularity assumptions and computational cost together; separate the most general result from stronger special-case results. |
 
@@ -82,13 +82,40 @@ Official awards: [2025](https://2025.naacl.org/blog/best-papers/).
 
 ## AAAI
 
-| Year / recognition | Published paper or official award entry | What to study | Apply it to your manuscript |
+| Year / recognition | Published paper | What to study | Apply it to your manuscript |
 | --- | --- | --- | --- |
-| 2025 Outstanding Paper | [Every Bit Helps: Achieving the Optimal Distortion with a Few Queries](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) | Trade-off between query budget and approximation | Define permitted queries, response model, distortion, and behavior at small budgets; distinguish upper and lower bounds. |
-| 2025 Outstanding Paper | [Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies by Abductive Reflection](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) | Defining and correcting an inconsistency | Describe the detectable error, proposed correction, and how to measure fidelity and efficiency separately. |
+| 2025 Outstanding Paper | [Every Bit Helps: Achieving the Optimal Distortion with a Few Queries](https://ojs.aaai.org/index.php/AAAI/article/download/33507/35662) | Trade-off between query budget and approximation | Define permitted queries, response model, distortion, and behavior at small budgets; distinguish upper and lower bounds. |
+| 2025 Outstanding Paper | [Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies by Abductive Reflection](https://ojs.aaai.org/index.php/AAAI/article/download/33905/36060) | Defining and correcting an inconsistency | Describe the detectable error, proposed correction, and how to measure fidelity and efficiency separately. |
 | 2025 Outstanding Paper (AI for Social Alignment Track) | [DivShift: Exploring Domain-Specific Distribution Shifts in Large-Scale, Volunteer-Collected Biodiversity Datasets](https://ojs.aaai.org/index.php/AAAI/article/download/35060/37215) | Domain-specific distribution shifts | Specify the sampling mechanism and shift types; report performance by domain and describe how cohort construction affects conclusions. |
 
 Official awards: [2025](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/).
+
+## Reading routes by contribution
+
+Open two or three papers in the matching row before developing or restructuring a study. Use the linked conference tables for the full citations.
+
+| Research problem | First paper | Complementary reading | Transfer to the new study |
+| --- | --- | --- | --- |
+| Characterize a failure | Vision Transformers Need Registers | Are Emergent Abilities a Mirage? | Define the failure at the sample or condition level, then vary the proposed explanation. |
+| Establish a theoretical guarantee | Learning-Rate-Free Learning by D-Adaptation | Every Bit Helps | State the unavailable information and feasible class; connect upper and lower arguments. |
+| Isolate an architectural effect | Never Train from Scratch | Elucidating the Design Space of Diffusion-Based Generative Models | Match data and training conditions; separate design choices and their effects. |
+| Create a benchmark | DecodingTrust | The BiGGen Bench, PeerQA | Operationalize capabilities, ground reference answers, and report per-capability results. |
+| Explain a mechanism visually | What the DAAM | Vision Transformers Need Registers | Use a fixed input with aligned visual comparisons and quantitative evidence. |
+| Quantify resource and quality trade-offs | Infini-gram mini | Every Bit Helps | Distinguish construction, query, compute, memory and correctness costs. |
+
+## Close reading: seven transferable designs
+
+These study notes locate the useful result in the original paper and describe an exercise for a different study.
+
+| Paper and source location | Design to examine | PaperArc exercise |
+| --- | --- | --- |
+| [Vision Transformers Need Registers, Fig. 1](https://proceedings.iclr.cc/paper_files/paper/2024/file/0b408293619f725fd30162af057e531a-Paper-Conference.pdf#page=1) | A representative visual comparison makes a specific model artifact visible. | Place the same input beside baseline and modified outputs; use a shared scale and evaluate the failure across a defined sample. |
+| [Never Train from Scratch, abstract and experiments](https://proceedings.iclr.cc/paper_files/paper/2024/file/07cf32cf61224da628157b7ed0ce994a-Paper-Conference.pdf) | Pretraining changes conclusions about sequence architecture comparisons. | Cross architecture with initialization on the same tasks, then report the effects separately. |
+| [Are Emergent Abilities a Mirage?, Fig. 8](https://papers.nips.cc/paper_files/paper/2023/file/adc98a266f45005c403b8311ca7e8bd7-Paper-Conference.pdf#page=9) | Alternative metrics can produce dramatically different apparent scale trends. | Recompute two suitable metrics over fixed model predictions and explain the metric-specific pattern. |
+| [What the DAAM, Fig. 1](https://aclanthology.org/2023.acl-long.310.pdf#page=1) | Attribution maps for different words share one generated scene, enabling aligned comparison. | Use aligned crops with a common legend; tie the visual explanation to a quantitative localization measure. |
+| [Learning-Rate-Free Learning by D-Adaptation, abstract and main paper](https://proceedings.mlr.press/v202/defazio23a.html) | A practical tuning obstacle motivates a precise rate result and evaluated optimizer. | State the unknown parameter, prove the guarantee in the stated class, and compare against well-tuned alternatives. |
+| [Every Bit Helps, Theorem 4 and Algorithm 1](https://ojs.aaai.org/index.php/AAAI/article/download/33507/35662#page=4) | Limited utility queries motivate a concrete distortion guarantee and a constructive algorithm. | Express the information budget explicitly; prove a feasible guarantee, then compare it with the applicable lower bound. |
+| [Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies, Fig. 2](https://ojs.aaai.org/index.php/AAAI/article/download/33905/36060#page=3) | The correction mechanism singles out potentially incorrect elements before reasoning. | Diagram the initial response, detected errors, corrective operation and output; measure correction fidelity and cost. |
 
 ## A reading protocol for a new project
 

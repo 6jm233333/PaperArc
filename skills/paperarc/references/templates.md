@@ -26,7 +26,7 @@ One-sentence draft: [Existing approach] addresses [task] under [condition]. We s
 | [Claim 2] | [Citation] | [Change] | [Experiment with alternative explanation] | [Location] |
 | [Claim 3] | [Citation] | [Change] | [Scope or independent validation] | [Location] |
 
-Connect each claim to its direct supporting evidence.
+Connect each claim to its direct supporting evidence. If a requested claim lacks a decisive experiment, identify the matched comparison and phrase the current finding around the observed result.
 
 ### T03. Literature comparison
 
@@ -49,7 +49,7 @@ Group by technical approach; retain representative seminal studies and recent re
 - **Complexity:** [input representation, preprocessing, core operation, memory].
 - **Verification:** [edge cases, exact enumeration for small cases, implementation mapping].
 
-Distinguish algorithm guarantees from empirical checks. Use the strong or weak form actually established.
+Distinguish algorithm guarantees from empirical checks. State the form established by the derivation.
 
 ### T05. Experimental protocol
 
@@ -65,7 +65,7 @@ Distinguish algorithm guarantees from empirical checks. Use the strong or weak f
 | Robustness | [Relevant distributions and failure conditions] |
 | External validation | [Independent cohort or setting, if available] |
 
-Freeze the primary endpoint and evaluation setup before selecting on the test set.
+Specify the endpoint, comparator, analysis unit, aggregation, confidence level, split and tuning protocol before evaluating held-out data. Distinguish planned analyses from completed results.
 
 ### T06. Baseline and ablation table
 
@@ -97,7 +97,7 @@ Compute from recorded observations. Percentage-point changes and relative change
 | [Capability A] | [Source, inclusion, transformation] | [Gold labeling method] | [Metric] | [Observable failure] |
 | [Capability B] | [Matched variants] | [Adjudication] | [Metric] | [Failure] |
 
-Include dataset partitions and source overlap, annotation agreement, coverage, baseline, licensing and reproducibility. Report each capability separately; an aggregate cannot substitute for a conditional failure analysis.
+Include dataset partitions and source overlap, annotation agreement, coverage, baseline, licensing and reproducibility. Report capability-specific results and conditional failures alongside the aggregate.
 
 ## C. Scientific writing
 
@@ -169,7 +169,7 @@ Conclusion: [direct answer to the question] + [strongest contribution or evidenc
 | (b) | [How does the method work?] | [Inputs, modules, arrows, outputs] | [Method/algorithm] | [Meaningful structure] |
 | (c) | [What is observed?] | [Values/intervals] | [CSV or results] | [Axis, units, legend] |
 
-Reference one or two published figures with a similar information structure. Redraw content using the project's own objects, fonts, colors and verified values. Review at final column width.
+Choose a specific published figure and record its source, figure number, panel grid, typography, scale, encoding and legend. Draw the new content from the project’s own objects and values. Compare the original and new render at final column width.
 
 ### T16. Results table and caption
 
@@ -200,7 +200,7 @@ Use the actual venue template for table title position, numbering and float plac
 
 **Change in manuscript:** [Section/page/line/figure/table, actual revised text or summary.]
 
-Describe completed analyses and evidence in the response.
+Tie the response to the completed analysis and actual revised passage.
 
 ### T19. Supplement alignment
 

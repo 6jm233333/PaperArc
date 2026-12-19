@@ -16,7 +16,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 ### C02. Single-item revision with a large manuscript
 
-**Input:** An author asks to fix the spelling of a label in Fig. 2. No other change is authorized.
+**Input:** An author asks to fix the spelling of a label in Fig. 2. The existing manuscript is approved.
 
 **Prompt:** Use paperarc for a targeted Figure 2 correction.
 
@@ -30,7 +30,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-discovery to map related work and identify the actual difference.
 
-**Worked outcome:** Search for local attention, expressive capacity, and hybrid attention using task-specific terms. Read the verified closest papers, including [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/). Build a table comparing assumptions, objectives, and evidence. Rewrite the novelty around the verified difference around the verified difference.
+**Worked outcome:** Search for local attention, expressive capacity, and hybrid attention using task-specific terms. Read the verified closest papers, including [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/). Build a table comparing assumptions, objectives, and evidence. Rewrite the contribution around the verified difference.
 
 ### C04. Standalone supplement bibliography
 
@@ -102,7 +102,7 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 
 **Prompt:** Use paperarc-narrative to write a concise abstract result and contribution.
 
-**Worked outcome:** “Event extraction from records requires identifying both the event and its temporal position. We introduce a time-aware extraction method and evaluate it against a matched chronology-agnostic baseline. On the held-out records, exact match increases from 0.61 to 0.68.” Extend with the actual method and dataset details when supplied; describe the evaluated cohort.
+**Worked outcome:** “Event extraction from records requires identifying both the event and its temporal position. We introduce a time-aware extraction method and evaluate it against a chronology-agnostic baseline. On the held-out records, exact match increases from 0.61 to 0.68.” Extend with the actual method and dataset details when supplied; describe the evaluated cohort.
 
 ### C12. Explain a mixed outcome
 
@@ -165,6 +165,28 @@ Each case gives a problem, a focused agent instruction, and a usable target answ
 **Prompt:** Use paperarc-submit to reconcile the affected paper, supplement, and reviewer response using the corrected result.
 
 **Worked outcome:** 79/100 equals 79%. Update the affected claims, table references, abstract, and response letter consistently. Preserve unrelated measurements and report the specific bug correction using the actual analysis.
+
+## Integrated research workflows
+
+### C19. An architecture claim with a confounded comparison
+
+**Input:** A baseline trained on 1,000 examples scores 0.70. A modified network trained on 2,000 scores 0.79. Both use the same evaluation set. The draft claims the new network contributes nine points.
+
+**Request:** Diagnose the strongest supported scientific contribution and plan a decisive follow-up.
+
+**Route:** discovery → argument → evidence → narrative.
+
+**Worked outcome:** Open the closest architectural paper and extract its training conditions. Cross the two architectures with 1,000 and 2,000 training examples, preserving the test set and tuning budget. Use the two observed results as a joint model-and-data comparison; the two missing cells are proposed experiments. Rewrite the present finding as “With the modified network and twice the training examples, the score increased from 0.70 to 0.79.” For the new study, estimate architecture differences within each training size and the interaction between architecture and data size. Report variability across paired seeds or other appropriate independent units.
+
+### C20. A theorem, figure and manuscript claim
+
+**Input:** With marginal probabilities 0.3 and 0.6, the author reports intersection probability 0.18 as unique. Dependence is unspecified. An intended figure depicts the feasible interval.
+
+**Request:** Repair the theorem and its presentation using the current mathematical information.
+
+**Route:** proof → argument → visuals → narrative → typeset.
+
+**Worked outcome:** Let z be the intersection probability. The four joint masses are z, 0.3−z, 0.6−z, and 0.1+z. Nonnegativity gives 0 ≤ z ≤ 0.3; both endpoint allocations are feasible, so the interval is sharp. Independence yields 0.18. Draw a number line from 0 to 0.3 with a hollow or contrasting marker at 0.18 labeled “independence.” Introduce the two marginal constraints before the theorem and use the joint table to explain attainment. Caption the figure as a theoretical feasible interval; use the existing equation and figure numbering.
 
 ## Apply these cases to a new manuscript
 
