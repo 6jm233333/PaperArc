@@ -44,3 +44,11 @@ PaperArc's package license is provided in [LICENSE](LICENSE). Each referenced pr
 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Reference for lightweight Markdown workflow design and reproducible research iterations |
 
 The worked cases, templates, benchmark questions, reference answers and scoring code are independently authored. The paper library links to original publications and official award announcements.
+
+## Figure layout references
+
+- [Lu et al., *Towards end-to-end automation of AI research*, Nature 651, 914–919 (2026), Fig. 1a](https://doi.org/10.1038/s41586-026-10265-5): cover workflow layout adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); labels, graphic elements, typography and colors redrawn for PaperArc.
+- [Yang et al., *SWE-agent*, NeurIPS 2024, Fig. 1](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html): three-part agent/interface/workspace composition.
+- [Shinn et al., *Reflexion*, NeurIPS 2023, Fig. 1](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html): example-by-stage matrix and selective highlighting.
+
+All three SVGs use PaperArc-specific content and independently drawn graphical elements.

@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-cover.svg" alt="PaperArc 科研流程" width="100%">
+  <img src="https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-cover.svg" alt="PaperArc 科研流程" width="100%">
 </p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-333333?style=flat-square" alt="MIT 许可证"></a>
@@ -13,7 +13,7 @@
 
 ## 技能导航
 
-![PaperArc 科研技能体系](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-architecture.svg)
+![PaperArc 科研技能体系](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-architecture.svg)
 
 | Skill | 科研任务 |
 | --- | --- |
@@ -51,7 +51,7 @@ PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/specification)，�
 
 ## 使用示例
 
-![全稿修订与局部修改示例](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-workflows.svg)
+![三个科研实践案例](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
 
 | 目标 | 提示词 |
 | --- | --- |
@@ -63,7 +63,7 @@ PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/specification)，�
 | 修改参考文献 | 使用 $paperarc-discovery 整理补充材料引用。 |
 | 逐条返修 | 使用 $paperarc-submit 修改相关章节和返修信。 |
 
-<sub>图的布局参考：Huang 等，<a href="https://proceedings.mlr.press/v235/huang24y.html">MLAgentBench，ICML 2024</a> 图 1、图 2；Wei 等，<a href="https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html">Chain-of-Thought Prompting，NeurIPS 2022</a> 图 1。各图根据 PaperArc 科研流程原创绘制。</sub>
+<sub>绘图参考：<a href="https://doi.org/10.1038/s41586-026-10265-5">Lu 等，Nature 2026，图 1a</a>（流程图构图改绘，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）；<a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html">Yang 等，SWE-agent，NeurIPS 2024，图 1</a>（技能体系）；<a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html">Shinn 等，Reflexion，NeurIPS 2023，图 1</a>（科研案例）。图中内容和图形元素均依据 PaperArc 重新绘制。</sub>
 
 ## 科研案例与模板
 

@@ -1,7 +1,7 @@
 # PaperArc
 
 <p align="center">
-  <img src="https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-cover.svg" alt="PaperArc research workflow" width="100%">
+  <img src="https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-cover.svg" alt="PaperArc research workflow" width="100%">
 </p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-333333?style=flat-square" alt="MIT license"></a>
@@ -13,7 +13,7 @@
 
 ## Skills
 
-![PaperArc skill architecture](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-architecture.svg)
+![PaperArc skill architecture](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-architecture.svg)
 
 | Skill | Research task |
 | --- | --- |
@@ -51,7 +51,7 @@ PaperArc follows the [Agent Skills specification](https://agentskills.io/specifi
 
 ## Example requests
 
-![Whole-manuscript and targeted revision examples](https://github.com/6jm233333/PaperArc/raw/0808b9613580118f4260ff6e93be17e208b018bf/assets/paperarc-workflows.svg)
+![Three worked research examples](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
 
 | Task | Prompt |
 | --- | --- |
@@ -63,7 +63,7 @@ PaperArc follows the [Agent Skills specification](https://agentskills.io/specifi
 | Correct a bibliography | Use $paperarc-discovery to organize references in the supplementary material. |
 | Respond to reviewers | Use $paperarc-submit to revise the relevant sections and prepare the response letter. |
 
-<sub>Figure layouts: Huang et al., <a href="https://proceedings.mlr.press/v235/huang24y.html">MLAgentBench, ICML 2024</a>, Figs. 1–2; Wei et al., <a href="https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html">Chain-of-Thought Prompting, NeurIPS 2022</a>, Fig. 1. Drawings are original PaperArc diagrams.</sub>
+<sub>Figure layout references: <a href="https://doi.org/10.1038/s41586-026-10265-5">Lu et al., Nature 2026, Fig. 1a</a> (cover; adapted layout, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>); <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html">Yang et al., SWE-agent, NeurIPS 2024, Fig. 1</a> (skill architecture); <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html">Shinn et al., Reflexion, NeurIPS 2023, Fig. 1</a> (worked examples). All content and graphical elements were redrawn for PaperArc.</sub>
 
 ## Research library
 
