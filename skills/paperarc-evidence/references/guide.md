@@ -52,3 +52,14 @@ Select baselines for the task: a simple interpretable benchmark, strong establis
 | A theoretical upper bound is compared with observed accuracy | Define and present the upper bound, identifiability, theoretical optimum, and implemented algorithm's results separately. |
 
 The numerical example illustrates reporting conventions with hypothetical values.
+
+
+## Standalone practice case
+
+**Input.** A paired comparison reports both pooled-window and equal-patient results. Patients have unequal numbers of windows.
+
+**Target response.** Specify each estimand and its weights; do not interpret the difference as an arithmetic contradiction. Choose the primary metric by prespecified scientific question and bootstrap patient pairs.
+
+**Reusable template fields.** Comparison | unit | weights | metric | matched variables | effect | interval
+
+When the complete PaperArc collection is installed, the coordinator also provides the detailed award-paper reading library, research templates, and eighteen worked cases.
