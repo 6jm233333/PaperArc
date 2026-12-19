@@ -27,7 +27,7 @@
 | [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX, Word, equations and typography |
 | [paperarc-submit](skills/paperarc-submit/SKILL.md) | Reviewer responses, supplements and final manuscript files |
 
-Each specialist contains its complete working method and an example in one `SKILL.md`. The optional Python tools are grouped with the specialists that use them.
+Each specialist is independently usable and contains a task-specific method, decision rules and a worked example. The coordinator connects these methods through the research question and supporting evidence. The optional Python tools live with their respective specialists.
 
 ## Quick start
 
@@ -51,6 +51,8 @@ PaperArc follows the [Agent Skills specification](https://agentskills.io/specifi
 
 ## Example requests
 
+For whole-paper work, the coordinator links the research question, closest literature, decisive evidence and manuscript. For a local edit, invoke the relevant specialist directly. The examples below show how different research problems lead to concrete outputs.
+
 ![Three worked research examples](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
 
 | Task | Prompt |
@@ -69,13 +71,13 @@ PaperArc follows the [Agent Skills specification](https://agentskills.io/specifi
 
 | Resource | Contents |
 | --- | --- |
-| [Award-winning papers](skills/paperarc/references/award-cases.md) | 37 awarded papers (2022–2026) from ICLR, NeurIPS, ICML, ACL, EMNLP, NAACL and AAAI |
+| [Award-winning papers](skills/paperarc/references/award-cases.md) | 37 awarded papers (2022–2026), six reading routes and seven close-reading notes |
 | [Research templates](skills/paperarc/references/templates.md) | 20 reusable structures for research, theory, experiment, writing, figures and revision |
-| [Worked cases](skills/paperarc/references/examples.md) | 18 full exercises and solutions, with eight additional examples included in the specialist skills |
+| [Worked cases](skills/paperarc/references/examples.md) | 20 full exercises and solutions, with eight additional examples included in the specialist skills |
 
 ## Benchmark
 
-[PaperArc Benchmark](benchmarks/README.md) provides 36 research tasks, 91 answer fields, a reference-answer set, an offline evaluator and artifact-quality criteria. Run agents on the same tasks, then score their exported JSONL answers:
+[PaperArc Benchmark](benchmarks/README.md) provides 54 research tasks, 148 answer fields, a reference-answer set, an offline evaluator and artifact-quality criteria. Run agents on the same tasks, then score their exported JSONL answers:
 
 ```bash
 python benchmarks/evaluate.py --predictions predictions.jsonl --output evaluation.json

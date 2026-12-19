@@ -27,7 +27,7 @@
 | [paperarc-typeset](skills/paperarc-typeset/SKILL.md) | LaTeX、Word、公式及出版排版 |
 | [paperarc-submit](skills/paperarc-submit/SKILL.md) | 逐条返修、补充材料与论文终稿 |
 
-每个专门技能由一个 `SKILL.md` 提供完整工作方法和示例。相关实用脚本与技能放在一起。
+每个专门技能均可独立使用，包含针对科研任务的工作方法、判断规则和示范案例。总入口以研究问题和支撑证据串联整个流程，相关实用脚本与对应技能放在一起。
 
 ## 快速开始
 
@@ -51,6 +51,8 @@ PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/specification)，�
 
 ## 使用示例
 
+整篇论文由总入口串联研究问题、最近邻文献、决定性证据和稿件；局部修改直接调用对应技能。下图展示不同科研问题及其实际解决方式。
+
 ![三个科研实践案例](https://github.com/6jm233333/PaperArc/raw/ee88893b95665fb027e324b618f899068cd727b6/assets/paperarc-workflows.svg)
 
 | 目标 | 提示词 |
@@ -69,13 +71,13 @@ PaperArc 遵循 [Agent Skills 规范](https://agentskills.io/specification)，�
 
 | 资源 | 内容 |
 | --- | --- |
-| [顶会获奖论文库](skills/paperarc/references/award-cases.md) | 37 篇 2022–2026 年 ICLR、NeurIPS、ICML、ACL、EMNLP、NAACL、AAAI 获奖论文 |
+| [顶会获奖论文库](skills/paperarc/references/award-cases.md) | 37 篇 2022–2026 年顶会获奖论文、6 条分类阅读路线、7 个原论文深读案例 |
 | [科研与写作模板](skills/paperarc/references/templates.md) | 20 套涵盖科研立题、证明、实验、论文各章节、图表与返修的实用模板 |
-| [科研实践案例](skills/paperarc/references/examples.md) | 18 个完整案例及示范解法，八个专门技能各有独立示例 |
+| [科研实践案例](skills/paperarc/references/examples.md) | 20 个完整案例及示范解法，八个专门技能各有独立示例 |
 
 ## Benchmark
 
-[PaperArc Benchmark](benchmarks/README.md) 包含 36 道科研任务、91 个答案字段、参考答案和可执行评分程序，以及成果质量评分标准。让不同智能体处理相同任务，导出 JSONL 答案后运行：
+[PaperArc Benchmark](benchmarks/README.md) 包含 54 道科研任务、148 个答案字段、参考答案和可执行评分程序，以及成果质量评分标准。让不同智能体处理相同任务，导出 JSONL 答案后运行：
 
 ```bash
 python benchmarks/evaluate.py --predictions predictions.jsonl --output evaluation.json
