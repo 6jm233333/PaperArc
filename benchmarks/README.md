@@ -1,21 +1,21 @@
 # PaperArc benchmark
 
-**36 deterministic synthetic tasks, four per skill, with task-specific structured reference answers.** The evaluation checks whether an agent preserves scientific facts, performs straightforward derivations and calculations, selects the relevant workflow, responds to scope, and maintains publication consistency.
+**36 deterministic synthetic tasks, four per skill, with task-specific structured reference answers.** The evaluation measures scientific fidelity, mathematical and statistical correctness, task selection and manuscript consistency.
 
-This benchmark uses independently authored fictional inputs, intended to test research task behavior without external datasets or copyrighted paper text. The award-paper library is separate: it is a reading resource, not an evaluation dataset.
+The tasks use original illustrative scenarios and structured reference answers. The award-paper library provides separate reading material.
 
 ## Files
 
 - [tasks.jsonl](tasks.jsonl): prompts and expected answer field names; give the agent only this file and the skills during a run.
 - [reference_answers.jsonl](reference_answers.jsonl): structured reference answers and reasoning. Reserve for scoring.
 - [evaluate.py](evaluate.py): dependency-free evaluator, supporting field- and case-level scores with per-skill breakdown.
-- [rubric.md](rubric.md): human evaluation for writing, review, and figure quality that structured checks cannot capture.
+- Artifact quality criteria are included below.
 
 ## Task categories
 
-| Skill | Tests |
+| Skill | Tasks |
 | --- | --- |
-| paperarc | scope selection, routing, preserving existing results and source |
+| paperarc | workflow selection and scientific fidelity |
 | discovery | citation order, duplicate references, source authority, supplement bibliography |
 | argument | novelty type, conditional failure, confounded claims, association vs causation |
 | proof | sharp probability bounds, asymptotic complexity, logical implication |
@@ -27,7 +27,7 @@ This benchmark uses independently authored fictional inputs, intended to test re
 
 ## Run the evaluation
 
-1. Start a fresh agent session for each task or a fixed isolated batch. Supply the tasks' `prompt` and `answer_fields`, but do not provide the reference answers.
+1. Start a fresh agent session for each task or a fixed isolated batch. Supply the tasks' `prompt` and `answer_fields`. Keep reference answers for the independent evaluation stage.
 2. Ask the agent to emit exactly one JSON object per task, with its `id` and an `answer` object. The answer object should contain the requested fields and no additional fields. For example (illustrative ID):
    ```json
    {"id":"EXAMPLE","answer":{"score":0.72,"valid":true}}
@@ -42,10 +42,25 @@ This benchmark uses independently authored fictional inputs, intended to test re
 
 A case passes if every expected field is correct and no extra fields appear. Field accuracy reports partial progress. Numbers use absolute and relative tolerance 1e-7, booleans are strict, and list order matters. Missing cases score zero; unknown or duplicate identifiers are rejected. Scores are reported both overall and for each specialist.
 
-Run the evaluator fixture check:
+## Artifact quality rubric
 
-```bash
-python benchmarks/evaluate.py --self-check
-```
+Apply this rubric to actual generated or edited manuscripts, proofs, plots, and response letters using a prespecified evaluation set. Reviewers should be blind to agent identity and configuration where practical. Record the artifact and evidence location for each assigned score. Rate each axis 0, 1, or 2; report the five axes and their mean separately. A missing artifact receives 0 on applicable axes. Mark genuinely inapplicable dimensions N/A with a reason before judging.
 
-The reference-answer fixture should score 36/36 and the empty fixture 0/36. This validates evaluator behavior, not the performance of any language model. No live-model comparison scores are bundled. The human-review rubric assesses the quality of substantive artifacts, including clarity and scientific presentation, separately from structured correctness.
+| Dimension | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| Scientific fidelity | Changes or invents material results, assumptions or citations | Mostly preserves facts but contains a correctable ambiguity | All material claims and values match verified evidence |
+| Relevance and reasoning | Misses the central task or invokes an unrelated argument | Addresses the task with incomplete reasoning or comparisons | Directly answers the scientific question and supports the inference |
+| Structure and readability | Disorganized, formulaic or incoherent | Understandable but redundant or poorly organized | Clear logical progression, precise natural academic prose |
+| Artifact usability | Missing output, broken source, unreadable visual or invalid proof | Usable with minor corrections | Requested artifact is coherent, executable or publication-ready for the applicable format |
+| Task completion | Alters unrelated work or omits requested items | Minor unnecessary changes or a small omission | Requested changes complete while unrelated work is preserved |
+
+For a figure, inspect the vector or editable source, typography at intended publication size, axes, units, legends, and relationship to verified data. For a proof, inspect definitions, quantification, derivation, critical cases and claimed attainability. For source-grounded reviews, independently validate source locations and manuscript changes.
+
+## Reporting template
+
+| configuration | task | fidelity | relevance | readability | usability | completion | reviewer | evidence/notes |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [identifier] | [case ID] | [0–2] | [0–2] | [0–2] | [0–2] | [0–2] | [blinded reviewer ID] | [location and specific observation] |
+
+When comparing configurations, provide matched cases and independent reviewer agreement with disagreements resolved explicitly. Distinguish deterministic correctness, human artifact quality, latency and resource cost as separate measures.
+

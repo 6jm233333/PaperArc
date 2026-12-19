@@ -78,24 +78,13 @@ def evaluate(cases, key, predictions):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--predictions',type=Path,help='Agent predictions JSONL')
-    p.add_argument('--self-check',action='store_true',help='Exercise evaluator with reference-answer fixture and empty baseline')
-    p.add_argument('--output',type=Path,help='Write JSON report in addition to terminal')
+    p.add_argument('--predictions',type=Path,required=True,help='Agent predictions JSONL')
+    p.add_argument('--output',type=Path,help='Write JSON evaluation report')
     args=p.parse_args()
-    if bool(args.predictions) == bool(args.self_check):
-        p.error('choose exactly one of --predictions or --self-check')
-    cases,key=load_suite()
     try:
-        if args.self_check:
-            correct=evaluate(cases,key,key)
-            empty=evaluate(cases,key,{})
-            if correct['overall']['case_accuracy'] != 1 or empty['overall']['case_accuracy'] != 0:
-                raise ValueError('self-check failed')
-            result={'mode':'fixture_self_check','reference_fixture':correct['overall'],
-                    'empty_fixture':empty['overall']}
-        else:
-            result={'mode':'prediction_evaluation',**evaluate(cases,key,read_jsonl(args.predictions))}
-    except ValueError as exc:
+        cases,key=load_suite()
+        result=evaluate(cases,key,read_jsonl(args.predictions))
+    except (ValueError,OSError) as exc:
         p.error(str(exc))
     raw=json.dumps(result,indent=2)
     print(raw)

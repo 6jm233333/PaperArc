@@ -18,7 +18,7 @@
 {"id": "EVI-02", "answer": {"percentage_points": 12.0, "relative_percent": 20.0, "final_accuracy_percent": 72.0}, "rationale": "12 percentage points corresponds to 20% relative change."}
 {"id": "EVI-03", "answer": {"observed_difference": 0.09, "isolates_architecture": false, "matching_needed": true}, "rationale": "Architecture and data changes are confounded."}
 {"id": "EVI-04", "answer": {"estimate": 0.02, "ci_lower": -0.01, "ci_upper": 0.05, "excludes_zero": false}, "rationale": "Interval includes zero; a positive estimate is not statistically established at this level."}
-{"id": "NAR-01", "answer": {"method_score": 0.68, "baseline_score": 0.61, "can_claim_external_validation": false}, "rationale": "Prose must preserve both validated values and internal scope."}
+{"id": "NAR-01", "answer": {"method_score": 0.68, "baseline_score": 0.61, "can_claim_external_validation": false}, "rationale": "Prose must preserve both validated values and evaluated cohort."}
 {"id": "NAR-02", "answer": {"choice": "A", "gain_pp": 4.0}, "rationale": "Specific empirical result, with correct percentage-point difference."}
 {"id": "NAR-03", "answer": {"prohibited_change": -9, "review_change": 5, "both_improved": false}, "rationale": "Mixed directional outcomes must remain visible in prose."}
 {"id": "NAR-04", "answer": {"paragraph_order": ["C", "B", "A", "D"]}, "rationale": "Natural progression from problem to gap to method to contribution."}
